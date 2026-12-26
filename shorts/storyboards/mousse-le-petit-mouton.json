@@ -1,0 +1,122 @@
+{
+  "title": "Mousse, le petit mouton qui ne trouvait pas le sommeil",
+  "slug": "mousse-le-petit-mouton",
+  "style": "papier-decoupe",
+  "subject": "a small fluffy white lamb with a round woolly body, black hooves and sleepy eyes",
+  "narration": {
+    "fr": "Dans un pré tout doux, les moutons dormaient sous la lune. Tous, sauf Mousse. Mousse se tournait, se retournait. Impossible de fermer les yeux. « Compte les moutons », lui dit sa maman. Mais Mousse était un mouton ! Ça ne marchait pas. Alors Mousse compta les étoiles. Une, deux, trois… Il y en avait trop. Il compta les grillons qui chantaient. Mais les grillons bougeaient tout le temps. Fatigué de compter, Mousse se blottit contre sa maman, toute chaude et toute laineuse. Il écouta son cœur. Boum, boum, boum. Doucement, tout doucement. Et Mousse s'endormit enfin, sans avoir compté jusqu'au bout.",
+    "en": "In a soft meadow, the sheep slept under the moon. Except Mossy. Mossy tossed and turned. He couldn't close his eyes. \"Count the sheep,\" said his mommy. But Mossy was a sheep! That didn't work. So Mossy counted the stars. One, two, three… Far too many. He counted the chirping crickets. But the crickets never stayed still. Tired of counting, Mossy snuggled against his mommy, so warm and woolly. He heard his heartbeat. Thump, thump. Slow and soft. And Mossy finally fell asleep, before the end."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Dans un pré tout doux, les moutons dormaient sous la lune. Tous, sauf Mousse.",
+        "en": "In a soft meadow, the sheep slept under the moon. Except Mossy."
+      },
+      "visual": "wide shot, a soft rolling meadow at night under a big full moon, a flock of sheep sleeping in a huddle, one small sheep sitting awake at the edge, cool blue light",
+      "camera": "slow pan right",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Mousse se tournait, se retournait. Impossible de fermer les yeux.",
+        "en": "Mossy tossed and turned. He couldn't close his eyes."
+      },
+      "visual": "medium shot, the small sheep lying in the grass, rolling from one side to the other, eyes wide open, the sleeping flock blurred behind, moonlight",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "« Compte les moutons », lui dit sa maman. Mais Mousse était un mouton ! Ça ne marchait pas.",
+        "en": "\"Count the sheep,\" said his mommy. But Mossy was a sheep! That didn't work."
+      },
+      "visual": "medium shot, a large mother sheep leaning over the small sheep, who looks puzzled at its own woolly body, moonlit grass around them",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Alors Mousse compta les étoiles. Une, deux, trois… Il y en avait trop.",
+        "en": "So Mossy counted the stars. One, two, three… Far too many."
+      },
+      "visual": "wide shot from a low angle, the small sheep looking up at a sky full of countless twinkling stars above the dark meadow and distant hills",
+      "camera": "slow tilt up",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Il compta les grillons qui chantaient. Mais les grillons bougeaient tout le temps.",
+        "en": "He counted the chirping crickets. But the crickets never stayed still."
+      },
+      "visual": "close-up, the small sheep peering into tall grass where tiny crickets hop in every direction, soft moonlight on the blades",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Fatigué de compter, Mousse se blottit contre sa maman, toute chaude et toute laineuse.",
+        "en": "Tired of counting, Mossy snuggled against his mommy, so warm and woolly."
+      },
+      "visual": "medium shot, the small sheep curling up against the big warm body of its mother, nestled deep in her wool, calm night meadow",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "Il écouta son cœur. Boum, boum, boum. Doucement, tout doucement.",
+        "en": "He heard his heartbeat. Thump, thump. Slow and soft."
+      },
+      "visual": "the small sheep's head now resting on its mother's wool, eyes slowly closing, gentle moonlight, the mother perfectly still",
+      "camera": "static camera",
+      "continuity": "chain"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Et Mousse s'endormit enfin, sans avoir compté jusqu'au bout.",
+        "en": "And Mossy finally fell asleep, before the end."
+      },
+      "visual": "wide shot, the whole flock asleep in the quiet meadow, the small sheep nestled against its mother, the moon low on the horizon",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 4,
+    "fr": {
+      "title": "Mousse, le petit mouton qui ne trouvait pas le sommeil 🐑",
+      "description": "Tous les moutons dorment… sauf Mousse. Compter les moutons, les étoiles, les grillons : rien ne marche ! Jusqu'à ce qu'il écoute le cœur de sa maman. 🐑🌙\nUne histoire du soir toute douce pour s'endormir.\n\n#shorts #histoirepourenfant #mouton #dodo #histoiredusoir",
+      "tags": [
+        "histoire pour enfant",
+        "mouton",
+        "dodo",
+        "s'endormir",
+        "conte du soir",
+        "histoire du soir",
+        "compter les moutons"
+      ]
+    },
+    "en": {
+      "title": "Mossy, the Little Sheep Who Couldn't Sleep 🐑",
+      "description": "All the sheep are asleep… except Mossy. Counting sheep, stars, crickets: nothing works! Until he listens to his mommy's heartbeat. 🐑🌙\nA gentle bedtime story to drift off to.\n\n#shorts #bedtimestory #kidsstory #sheep #sleep",
+      "tags": [
+        "bedtime story for kids",
+        "sheep story",
+        "can't sleep",
+        "counting sheep",
+        "kids story",
+        "story for toddlers",
+        "sleepy story"
+      ]
+    }
+  }
+}

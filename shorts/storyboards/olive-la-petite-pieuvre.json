@@ -1,0 +1,122 @@
+{
+  "title": "Olive, la petite pieuvre qui aidait tout le monde",
+  "slug": "olive-la-petite-pieuvre",
+  "style": "papier-decoupe",
+  "subject": "a small round pink octopus with eight curly arms and big gentle eyes",
+  "narration": {
+    "fr": "Au fond de la mer, dans un jardin de coraux, vivait Olive, une petite pieuvre. Olive avait huit bras, et elle aidait tout le monde. Un bras pour porter les coquillages du crabe. Un bras pour coiffer l'anémone. Un bras pour bercer les bébés hippocampes. Et ainsi de suite, toute la journée. Le soir, Olive était si fatiguée qu'elle n'arrivait plus à nager. Alors ses amis s'approchèrent. Le crabe, l'anémone, les hippocampes… tous ensemble. Ils la portèrent doucement jusqu'à son rocher, et la bordèrent de sable fin. Huit bras, c'est beaucoup. Mais des amis, c'est encore mieux. Olive s'endormit en souriant.",
+    "en": "Deep in the sea, in a coral garden, lived Olive, a little octopus. Olive had eight arms, and she helped everyone. One arm carried the crab's shells. One arm brushed the anemone. One arm rocked the baby seahorses. And so on, all day long. By evening, Olive was far too tired to swim. Then her friends came. Crab, anemone, seahorses… all together. They gently carried her to her rock, tucked in soft sand. Eight arms are a lot. Friends are even better. Olive slept, smiling."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Au fond de la mer, dans un jardin de coraux, vivait Olive, une petite pieuvre.",
+        "en": "Deep in the sea, in a coral garden, lived Olive, a little octopus."
+      },
+      "visual": "wide shot, a bright coral garden on the sea floor, colourful corals and swaying sea plants, the small octopus floating in the middle, sunlight rays through blue water",
+      "camera": "slow drift right",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Olive avait huit bras, et elle aidait tout le monde.",
+        "en": "Olive had eight arms, and she helped everyone."
+      },
+      "visual": "medium shot, the small octopus spreading all eight arms wide among the corals, little fish gathering around, soft blue light",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "Un bras pour porter les coquillages du crabe. Un bras pour coiffer l'anémone.",
+        "en": "One arm carried the crab's shells. One arm brushed the anemone."
+      },
+      "visual": "medium shot, the small octopus lifting a pile of shells for a small crab with one arm while another arm combs a tall sea anemone, busy coral garden",
+      "camera": "slow pan left",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Un bras pour bercer les bébés hippocampes. Et ainsi de suite, toute la journée.",
+        "en": "One arm rocked the baby seahorses. And so on, all day long."
+      },
+      "visual": "medium shot, the small octopus gently rocking a cluster of tiny seahorses in one arm while its other arms reach in every direction, the water slowly dimming toward evening",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Le soir, Olive était si fatiguée qu'elle n'arrivait plus à nager.",
+        "en": "By evening, Olive was far too tired to swim."
+      },
+      "visual": "wide shot, the coral garden in dim evening light, the small octopus drooping on the sandy floor, all arms limp, exhausted",
+      "camera": "slow tilt down",
+      "continuity": "cut"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Alors ses amis s'approchèrent. Le crabe, l'anémone, les hippocampes… tous ensemble.",
+        "en": "Then her friends came. Crab, anemone, seahorses… all together."
+      },
+      "visual": "a crab, a sea anemone and a line of tiny seahorses gathering around the resting small octopus on the sand, dark blue evening water",
+      "camera": "static camera",
+      "continuity": "chain"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "Ils la portèrent doucement jusqu'à son rocher, et la bordèrent de sable fin.",
+        "en": "They gently carried her to her rock, tucked in soft sand."
+      },
+      "visual": "medium shot, the sea friends carrying the small octopus together through the water toward a smooth rock, fine sand drifting, deep blue light",
+      "camera": "slow drift left",
+      "continuity": "cut"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Huit bras, c'est beaucoup. Mais des amis, c'est encore mieux. Olive s'endormit en souriant.",
+        "en": "Eight arms are a lot. Friends are even better. Olive slept, smiling."
+      },
+      "visual": "wide shot, the small octopus asleep on its rock in the quiet coral garden, its friends resting nearby, a few bubbles rising, night-blue water with faint moonlight",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 1,
+    "fr": {
+      "title": "Olive, la petite pieuvre qui aidait tout le monde 🐙",
+      "description": "Olive a huit bras et elle aide tout le monde au fond de la mer. Mais le soir, elle est si fatiguée qu'elle ne peut plus nager… Heureusement, ses amis sont là. 🐙💙\nUne histoire du soir sur l'entraide et l'amitié.\n\n#shorts #histoirepourenfant #pieuvre #amitié #histoiredusoir",
+      "tags": [
+        "histoire pour enfant",
+        "pieuvre",
+        "amitié",
+        "entraide",
+        "conte du soir",
+        "histoire du soir",
+        "fond de la mer"
+      ]
+    },
+    "en": {
+      "title": "Olive, the Little Octopus Who Helped Everyone 🐙",
+      "description": "Olive has eight arms and helps everyone in the coral garden. But by evening she is too tired to swim… Luckily, her friends are there. 🐙💙\nA gentle bedtime story about kindness and friendship.\n\n#shorts #bedtimestory #kidsstory #octopus #friendship",
+      "tags": [
+        "bedtime story for kids",
+        "octopus story",
+        "friendship",
+        "kindness",
+        "kids story",
+        "story for toddlers",
+        "under the sea"
+      ]
+    }
+  }
+}

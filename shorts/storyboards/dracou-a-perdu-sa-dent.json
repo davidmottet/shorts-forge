@@ -1,0 +1,120 @@
+{
+ "title": "Dracou a perdu sa dent",
+ "slug": "dracou-a-perdu-sa-dent",
+ "style": "papier-decoupe",
+ "subject": "a tiny cute vampire boy with a black cape with red lining and a big smile",
+ "narration": {
+  "fr": "Dans un petit château vivait Dracou, un tout petit vampire. Un soir, en croquant une pomme, crac ! Sa petite dent tomba. « Oh non ! Un vampire sans dent, ce n’est pas un vrai vampire ! » Papa Vampire sourit. « C’est une dent de lait, Dracou. Ça veut dire que tu grandis ! » Dracou mit la dent sous son oreiller, dans son petit lit douillet. Pendant la nuit, une petite souris se faufila dans sa chambre. Au réveil, sous l’oreiller, il y avait une pièce d’or toute brillante ! Dracou souriait de toutes ses dents. Enfin, presque toutes !",
+  "en": "In a little castle lived Dracou, a tiny vampire. One evening, biting an apple, crack! His little tooth fell out. \"Oh no! A vampire with no tooth isn't a real vampire!\" Papa Vampire smiled. \"It's a baby tooth, Dracou. It means you're growing up!\" Dracou put the tooth under his pillow, in his cozy little bed. During the night, a little mouse crept into his room. When he woke up, under the pillow, there was a shiny gold coin! Dracou smiled with all his teeth. Well, almost all!"
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Dans un petit château vivait Dracou, un tout petit vampire.",
+    "en": "In a little castle lived Dracou, a tiny vampire."
+   },
+   "visual": "wide shot, a small cute castle on a hill under a full moon, warm glowing windows",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Un soir, en croquant une pomme, crac ! Sa petite dent tomba.",
+    "en": "One evening, biting an apple, crack! His little tooth fell out."
+   },
+   "visual": "close-up, the little vampire biting a red apple, surprised",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "« Oh non ! Un vampire sans dent, ce n’est pas un vrai vampire ! »",
+    "en": "\"Oh no! A vampire with no tooth isn't a real vampire!\""
+   },
+   "visual": "medium shot, the little vampire holding a tiny tooth in his hand, worried, in a candlelit room",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Papa Vampire sourit. « C’est une dent de lait, Dracou. Ça veut dire que tu grandis ! »",
+    "en": "Papa Vampire smiled. \"It's a baby tooth, Dracou. It means you're growing up!\""
+   },
+   "visual": "medium shot, a tall smiling father vampire kneeling beside the little vampire",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Dracou mit la dent sous son oreiller, dans son petit lit douillet.",
+    "en": "Dracou put the tooth under his pillow, in his cozy little bed."
+   },
+   "visual": "close-up, the little vampire placing a tiny tooth under a pillow in a cozy bed at night",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Pendant la nuit, une petite souris se faufila dans sa chambre.",
+    "en": "During the night, a little mouse crept into his room."
+   },
+   "visual": "medium shot, a tiny mouse sneaking across a dark bedroom floor in moonlight",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Au réveil, sous l’oreiller, il y avait une pièce d’or toute brillante !",
+    "en": "When he woke up, under the pillow, there was a shiny gold coin!"
+   },
+   "visual": "close-up, a shiny gold coin under a pillow, morning light",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Dracou souriait de toutes ses dents. Enfin, presque toutes !",
+    "en": "Dracou smiled with all his teeth. Well, almost all!"
+   },
+   "visual": "close-up, the little vampire smiling wide with a gap in his teeth, holding a gold coin",
+   "camera": "static camera",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 8,
+  "fr": {
+   "title": "Dracou, le petit vampire qui a perdu sa dent 🧛",
+   "description": "Crac ! Dracou a perdu sa première dent… Un vampire sans dent, c'est grave ? Pas du tout : la petite souris arrive ! 🐭✨\nUne histoire d'Halloween pour les enfants qui perdent leurs dents de lait.\n\n#shorts #halloween #dentdelait #petitesouris",
+   "tags": [
+    "dent de lait",
+    "petite souris",
+    "halloween enfant",
+    "vampire",
+    "grandir",
+    "histoire pour enfant"
+   ]
+  },
+  "en": {
+   "title": "Dracou, the Little Vampire Who Lost His Tooth 🧛",
+   "description": "Little Dracou the vampire loses his first tooth and thinks he's not a real vampire anymore. But Papa Vampire has some good news… 🦷✨\nA gentle Halloween bedtime story about losing baby teeth and growing up.\n\n#shorts #bedtimestory #kidsstory #halloween #toothfairy",
+   "tags": [
+    "halloween story for kids",
+    "vampire story",
+    "losing a baby tooth",
+    "tooth fairy",
+    "bedtime story",
+    "kids story"
+   ]
+  }
+ }
+}

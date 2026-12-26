@@ -1,0 +1,131 @@
+{
+  "title": "Dong, la vieille horloge d'Halloween",
+  "slug": "dong-la-vieille-horloge",
+  "style": "papier-decoupe",
+  "subject": "a tall old wooden grandfather clock with a round golden face and a brass pendulum",
+  "narration": {
+    "fr": "Dans le salon de Mamie Rose vivait Dong, une vieille horloge en bois. Chaque Halloween, à sept heures, Dong sonnait l'heure de la tournée des bonbons. Mais cette année, à sept heures, il ne sortit qu'un tout petit « dong ». Les enfants attendaient, déguisés, devant la porte. « Il est quelle heure ? » Nina, la plus petite, ouvrit l'horloge. Sa cloche était toute poussiéreuse ! Elle souffla tout doucement, puis la frotta avec son écharpe rouge. Et soudain : DONG ! DONG ! DONG ! Sept coups clairs et joyeux. « C'est l'heure ! » crièrent les enfants, en courant dans la nuit. Et Dong, tout propre et tout fier, battit la mesure jusqu'au coucher.",
+    "en": "In Granny Rose's living room lived Bong, an old wooden clock. Every Halloween at seven o'clock, Bong chimed to start the trick-or-treating. But this year, at seven, only a tiny \"bong\" came out. Costumed children waited at the door. \"What time is it?\" Little Nina opened the clock. The bell was dusty! She blew softly and polished it with her scarf. And suddenly: BONG! BONG! BONG! Seven clear, happy chimes. \"It's time!\" the children cheered, running into the night. And Bong, all clean and proud, ticked happily until bedtime."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Dans le salon de Mamie Rose vivait Dong, une vieille horloge en bois.",
+        "en": "In Granny Rose's living room lived Bong, an old wooden clock."
+      },
+      "visual": "wide shot, a cosy old living room at dusk, an armchair, a rug and a carved pumpkin on the table, the clock standing tall against flowered wallpaper",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Chaque Halloween, à sept heures, Dong sonnait l'heure de la tournée des bonbons.",
+        "en": "Every Halloween at seven o'clock, Bong chimed to start the trick-or-treating."
+      },
+      "visual": "medium shot, the clock with its pendulum swinging and its hands pointing to seven, children in costumes peeking excitedly through the window outside",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "Mais cette année, à sept heures, il ne sortit qu'un tout petit « dong ».",
+        "en": "But this year, at seven, only a tiny \"bong\" came out."
+      },
+      "visual": "close-up of the clock's round golden face with its hands on seven, a tiny puff of dust coming out, the brass pendulum barely moving",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Les enfants attendaient, déguisés, devant la porte. « Il est quelle heure ? »",
+        "en": "Costumed children waited at the door. \"What time is it?\""
+      },
+      "visual": "wide shot, the front porch at night, children in Halloween costumes waiting by the door with empty buckets, looking at each other puzzled, porch light",
+      "camera": "slow pan left",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Nina, la plus petite, ouvrit l'horloge. Sa cloche était toute poussiéreuse !",
+        "en": "Little Nina opened the clock. The bell was dusty!"
+      },
+      "visual": "medium shot, a little girl in a ladybug costume opening the small glass door of the clock, revealing a brass bell covered in grey dust",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Elle souffla tout doucement, puis la frotta avec son écharpe rouge.",
+        "en": "She blew softly and polished it with her scarf."
+      },
+      "visual": "close-up, the dusty brass bell inside the clock, the girl's small hand rubbing it with a red scarf, lamplight",
+      "camera": "static camera",
+      "continuity": "flf",
+      "end_visual": "same close-up, the brass bell now clean and gleaming golden, sparkling in the lamplight, the red scarf pulled away"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "Et soudain : DONG ! DONG ! DONG ! Sept coups clairs et joyeux.",
+        "en": "And suddenly: BONG! BONG! BONG! Seven clear, happy chimes."
+      },
+      "visual": "medium shot, the clock chiming joyfully, its pendulum swinging wide and golden light glowing from its face, the little girl jumping back in delight",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "« C'est l'heure ! » crièrent les enfants, en courant dans la nuit.",
+        "en": "\"It's time!\" the children cheered, running into the night."
+      },
+      "visual": "wide shot, the village street at night, children in costumes running happily out of the house with their buckets, pumpkins glowing on every doorstep",
+      "camera": "slow pan right",
+      "continuity": "cut"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "Et Dong, tout propre et tout fier, battit la mesure jusqu'au coucher.",
+        "en": "And Bong, all clean and proud, ticked happily until bedtime."
+      },
+      "visual": "wide shot, the quiet living room late in the evening, the clock ticking calmly, a gentle grandmother asleep in the armchair, moonlight through the window",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 8,
+    "fr": {
+      "title": "Dong, la vieille horloge d'Halloween 🕰️",
+      "description": "Chaque Halloween, c'est Dong la vieille horloge qui sonne l'heure des bonbons. Mais cette année, il ne sort qu'un tout petit « dong »… Heureusement, la petite Nina a une idée. 🕰️🎃\nUne histoire d'Halloween toute douce, pleine d'entraide.\n\n#shorts #halloween #histoirepourenfant #contedusoir",
+      "tags": [
+        "halloween",
+        "histoire pour enfant",
+        "horloge",
+        "entraide",
+        "bonbons",
+        "conte du soir"
+      ]
+    },
+    "en": {
+      "title": "Bong, the Old Halloween Clock 🕰️",
+      "description": "Every Halloween, Bong the old clock chimes to start the trick-or-treating. But this year, only a tiny \"bong\" comes out… Luckily, little Nina has an idea. 🕰️🎃\nA cosy Halloween bedtime story about helping each other.\n\n#shorts #halloween #bedtimestory #kidsstory",
+      "tags": [
+        "halloween story for kids",
+        "grandfather clock",
+        "trick or treat",
+        "helping",
+        "bedtime story",
+        "kids story"
+      ]
+    }
+  }
+}

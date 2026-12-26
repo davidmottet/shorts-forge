@@ -1,0 +1,39 @@
+name: contes
+networks:
+  tools_default:        # réseau de la stack tools : shorts-runner (POST /tales) et n8n (webhook contes-lancer) ; n8n lit http://contes:8000/config
+    external: true
+  proxy:                # Caddy -> https://contes.lan.example.com
+    external: true
+
+services:
+  contes:               # pilotage des contes du jour (prompt, thème, pause, lancement, essais, exemples) ; aucun port publié
+    build: .
+    image: forge/contes:local
+    user: '1000:1000'                          # data/ et prompt.md au nom de david
+    env_file: ['.env', '../clips/.env']         # CONTES_TOKEN ; GRIST_API_KEY partagée avec la stack clips (garder / jeter un conte = Statut dans Grist)
+    environment:
+      TZ: Europe/Paris
+      RUNNER_URL: http://shorts-runner:8000
+      N8N_WEBHOOK_URL: http://n8n:5678/webhook/contes-lancer
+      N8N_IMPORT_WEBHOOK_URL: http://n8n:5678/webhook/contes-importer
+      GRIST_SHORTS_URL: https://grist.lan.example.com/o/docs/GRIST_DOC_ID/Shorts
+      GRIST_URL: http://grist:8484                         # API de Grist par le réseau tools_default (écriture du Statut)
+      GRIST_HOST: grist.lan.example.com                # en-tête Host exigé par Grist
+      GRIST_DOC: GRIST_DOC_ID                    # document « Shorts », table Shorts
+      SHORTS_OUT: /app/out
+    volumes:
+      - ./data:/app/data                                   # config.json, runs.json, sauvegardes du prompt
+      - /srv/stack/shorts/contes:/app/shorts-contes        # prompt.md (lu par contes_api.py dans le runner)
+      - /srv/stack/shorts/storyboards:/app/storyboards:ro  # contes écrits à la main (liste des héros déjà faits)
+      - /srv/data/shorts/contes:/app/archive               # contes produits (API ou import du Mac), un dossier par jour
+      - /srv/stack/shorts/bin:/app/shorts-bin:ro           # contes_api.check() + storyboard.load : vérification des contes importés
+      - /srv/stack/tools/grist/docs:/app/grist:ro          # lecture directe du .grist (titres et slugs de la table Shorts)
+      - /srv/data/shorts:/app/out:ro                       # vidéos et miniatures des contes rendus (page par projet : /media, /thumb, zip)
+    healthcheck:
+      test: ['CMD', 'python', '-c', 'import urllib.request; urllib.request.urlopen("http://127.0.0.1:8000/health", timeout=5)']
+      interval: 60s
+      timeout: 10s
+      retries: 3
+    labels: ['diun.enable=false']              # image construite localement
+    networks: [tools_default, proxy]
+    restart: unless-stopped

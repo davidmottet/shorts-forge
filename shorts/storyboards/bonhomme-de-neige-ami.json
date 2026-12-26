@@ -1,0 +1,131 @@
+{
+ "title": "Le bonhomme de neige qui voulait un ami",
+ "slug": "bonhomme-de-neige-ami",
+ "style": "papier-decoupe",
+ "subject": "a snowman with a carrot nose, coal eyes and a red scarf",
+ "narration": {
+  "fr": "Au milieu d'un grand champ blanc, il y avait un bonhomme de neige. Il avait un nez en carotte et une écharpe rouge. Mais il était tout seul. Le jour, il regardait le paysage. La nuit, il regardait les étoiles. Et il se disait : « J'aimerais tant avoir un ami. » Un soir, il fit un vœu en regardant la lune. Puis la neige se mit à tomber. Toute la nuit. Le lendemain matin… surprise ! Juste à côté de lui, il y avait un tout petit bonhomme de neige. Avec un bonnet bleu. Et un grand sourire. Le bonhomme de neige n'était plus seul. Un ami, c'est le plus beau des cadeaux.",
+  "en": "In the middle of a big white field, there stood a snowman. He had a carrot nose and a red scarf. But he was all alone. By day, he watched the fields. By night, he watched the stars. And he thought, \"I wish I had a friend.\" One evening, he made a wish on the moon. Then the snow began to fall. All night long. The next morning… surprise! Right beside him stood a tiny little snowman. With a blue hat. And a big smile. The snowman was not alone anymore. A friend is the best gift of all."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Au milieu d'un grand champ blanc, il y avait un bonhomme de neige.",
+    "en": "In the middle of a big white field, there stood a snowman."
+   },
+   "visual": "wide shot, a huge snowy white field under a pale sky, one snowman standing alone in the middle",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Il avait un nez en carotte et une écharpe rouge. Mais il était tout seul.",
+    "en": "He had a carrot nose and a red scarf. But he was all alone."
+   },
+   "visual": "medium shot, the snowman alone in the snow, looking a little lonely, empty white field behind",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Le jour, il regardait le paysage. La nuit, il regardait les étoiles.",
+    "en": "By day, he watched the fields. By night, he watched the stars."
+   },
+   "visual": "wide shot, the snowman in the snowy field on a bright winter day, hills and trees in the distance",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same snowman in the same snowy field at night under a sky full of stars"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Et il se disait : « J'aimerais tant avoir un ami. »",
+    "en": "And he thought, \"I wish I had a friend.\""
+   },
+   "visual": "close-up of the snowman at night, looking wistful, stars reflected in its eyes",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Un soir, il fit un vœu en regardant la lune.",
+    "en": "One evening, he made a wish on the moon."
+   },
+   "visual": "medium shot, the snowman looking up at a big round full moon, hopeful",
+   "camera": "slow tilt up",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Puis la neige se mit à tomber. Toute la nuit.",
+    "en": "Then the snow began to fall. All night long."
+   },
+   "visual": "wide shot, heavy snow falling at night around the snowman in the white field",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Le lendemain matin… surprise ! Juste à côté de lui, il y avait un tout petit bonhomme de neige.",
+    "en": "The next morning… surprise! Right beside him stood a tiny little snowman."
+   },
+   "visual": "wide shot, a sunny morning in the snowy field, the snowman with a tiny new snowman standing right beside it",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Avec un bonnet bleu. Et un grand sourire.",
+    "en": "With a blue hat. And a big smile."
+   },
+   "visual": "close-up of a tiny snowman with a blue knitted hat and a big smile",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 9,
+   "narration": {
+    "fr": "Le bonhomme de neige n'était plus seul. Un ami, c'est le plus beau des cadeaux.",
+    "en": "The snowman was not alone anymore. A friend is the best gift of all."
+   },
+   "visual": "medium shot, the two snowmen side by side in the sunny snowy field, both smiling, calm",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 7,
+  "fr": {
+   "title": "Le bonhomme de neige qui voulait un ami ⛄",
+   "description": "Un bonhomme de neige se sent bien seul au milieu de son champ. Un soir, il fait un vœu en regardant la lune… ❄️🌙\nUne histoire d'hiver sur l'amitié, toute douce pour les petits.\n\n#shorts #hiver #amitie #histoirepourenfant",
+   "tags": [
+    "histoire hiver enfant",
+    "bonhomme de neige",
+    "amitié",
+    "conte pour enfant",
+    "histoire de Noël",
+    "histoire du soir"
+   ]
+  },
+  "en": {
+   "title": "The Lonely Snowman Who Wished for a Friend ☃️",
+   "description": "A snowman stands all alone in a big white field and wishes for a friend. One snowy night, his wish comes true… ❄️\nA gentle winter bedtime story about friendship.\n\n#shorts #bedtimestory #kidsstory #snowman #friendship",
+   "tags": [
+    "bedtime story for kids",
+    "snowman story",
+    "friendship",
+    "winter story",
+    "kids story",
+    "story for toddlers"
+   ]
+  }
+ }
+}

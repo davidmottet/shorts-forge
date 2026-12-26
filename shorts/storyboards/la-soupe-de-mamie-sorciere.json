@@ -1,0 +1,121 @@
+{
+ "title": "La soupe de Mamie Sorcière",
+ "slug": "la-soupe-de-mamie-sorciere",
+ "style": "papier-decoupe",
+ "subject": "a kind old grandma witch with a green shawl, round glasses and a big black cauldron",
+ "narration": {
+  "fr": "Ce soir, c’est Halloween. Mamie Sorcière prépare sa soupe magique. Compte avec elle ! Une citrouille, plouf ! Deux carottes, plouf, plouf ! Trois pommes rouges, plouf, plouf, plouf ! Quatre champignons, et cinq petites étoiles qui brillent ! Mamie Sorcière tourne, tourne, tourne avec sa grande cuillère. La soupe devient toute dorée et toute pétillante ! Les enfants tendent leurs bols. Combien d’ingrédients en tout ? Quinze ! Bravo !",
+  "en": "Tonight is Halloween. Granny Witch is making her magic soup. Count with her! One pumpkin, plop! Two carrots, plop, plop! Three red apples, plop, plop, plop! Four mushrooms, and five little shining stars! Granny Witch stirs, stirs, stirs with her big spoon. The soup turns all golden and fizzy! Kids hold out their bowls. How many in all? Fifteen! Well done!"
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Ce soir, c’est Halloween. Mamie Sorcière prépare sa soupe magique. Compte avec elle !",
+    "en": "Tonight is Halloween. Granny Witch is making her magic soup. Count with her!"
+   },
+   "visual": "wide shot, a cozy witch kitchen at night with a big cauldron and shelves of jars",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Une citrouille, plouf !",
+    "en": "One pumpkin, plop!"
+   },
+   "visual": "close-up, one orange pumpkin falling into a cauldron with a splash",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Deux carottes, plouf, plouf !",
+    "en": "Two carrots, plop, plop!"
+   },
+   "visual": "close-up, two orange carrots falling into a cauldron",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Trois pommes rouges, plouf, plouf, plouf !",
+    "en": "Three red apples, plop, plop, plop!"
+   },
+   "visual": "close-up, three red apples falling into a cauldron",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Quatre champignons, et cinq petites étoiles qui brillent !",
+    "en": "Four mushrooms, and five little shining stars!"
+   },
+   "visual": "close-up, four brown mushrooms and five tiny glowing stars falling into a cauldron",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Mamie Sorcière tourne, tourne, tourne avec sa grande cuillère.",
+    "en": "Granny Witch stirs, stirs, stirs with her big spoon."
+   },
+   "visual": "medium shot, the grandma witch stirring the cauldron with a big wooden spoon, orange steam swirling",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "La soupe devient toute dorée et toute pétillante !",
+    "en": "The soup turns all golden and fizzy!"
+   },
+   "visual": "close-up, the cauldron full of thick orange soup",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same cauldron full of glowing golden sparkling soup with tiny stars"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Les enfants tendent leurs bols. Combien d’ingrédients en tout ? Quinze ! Bravo !",
+    "en": "Kids hold out their bowls. How many in all? Fifteen! Well done!"
+   },
+   "visual": "wide shot, children in costumes holding bowls around the cauldron, the grandma witch serving, warm light",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 7,
+  "fr": {
+   "title": "La soupe de Mamie Sorcière 🎃 Compter jusqu'à 5",
+   "description": "Une citrouille, deux carottes, trois pommes… Compte avec Mamie Sorcière pendant qu'elle prépare sa soupe magique d'Halloween ! 🥕🍎⭐\nUne histoire pour apprendre à compter en s'amusant.\n\n#shorts #halloween #apprendreacompter #maternelle",
+   "tags": [
+    "apprendre à compter",
+    "compter jusqu'à 5",
+    "halloween enfant",
+    "maternelle",
+    "sorcière",
+    "éveil tout-petit"
+   ]
+  },
+  "en": {
+   "title": "Granny Witch's Magic Soup 🎃🥣",
+   "description": "It's Halloween, and Granny Witch is cooking her magic soup! Count the ingredients with her, from one to five. 🔢\nA fun Halloween counting story for little ones.\n\n#shorts #halloween #kidsstory #counting",
+   "tags": [
+    "halloween counting",
+    "count to five",
+    "learning for toddlers",
+    "witch soup",
+    "halloween story for kids",
+    "kids story"
+   ]
+  }
+ }
+}

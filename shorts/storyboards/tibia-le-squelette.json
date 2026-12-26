@@ -1,0 +1,120 @@
+{
+ "title": "Tibia, le squelette qui adorait danser",
+ "slug": "tibia-le-squelette",
+ "style": "papier-decoupe",
+ "subject": "a friendly cartoon skeleton with a round head and a big smile, wearing a little orange scarf",
+ "narration": {
+  "fr": "Tibia était un squelette très gentil. Et ce qu’il préférait, c’était danser ! D’abord, il bougeait la tête : oui, oui, non, non ! Puis il agitait les bras, tout en haut, tout en bas ! Il tapait des mains : clap, clap, clap ! Puis il levait une jambe, et l’autre, comme un petit pantin. Les enfants déguisés le regardaient. « Nous aussi, on veut danser ! » Alors tout le monde dansa avec Tibia : la tête, les bras, les mains, les jambes ! Et toi, tu danses avec Tibia ? Allez, on bouge la tête, et on recommence !",
+  "en": "Tibia was a very kind skeleton. And what he loved most was dancing! First, he moved his head: yes, yes, no, no! Then he waved his arms, way up high, way down low! He clapped his hands: clap, clap, clap! Then he lifted one leg, then the other, like a puppet. The children in costumes watched him. \"We want to dance too!\" So everyone danced with Tibia: heads, arms, hands, legs! And you, will you dance with Tibia? Come on, move your head, and again!"
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Tibia était un squelette très gentil. Et ce qu’il préférait, c’était danser !",
+    "en": "Tibia was a very kind skeleton. And what he loved most was dancing!"
+   },
+   "visual": "wide shot, a party room with pumpkins and paper garlands, the skeleton waving hello",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "D’abord, il bougeait la tête : oui, oui, non, non !",
+    "en": "First, he moved his head: yes, yes, no, no!"
+   },
+   "visual": "close-up, the skeleton nodding and shaking its head, smiling",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Puis il agitait les bras, tout en haut, tout en bas !",
+    "en": "Then he waved his arms, way up high, way down low!"
+   },
+   "visual": "medium shot, the skeleton waving its arms up high and down low",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Il tapait des mains : clap, clap, clap !",
+    "en": "He clapped his hands: clap, clap, clap!"
+   },
+   "visual": "medium shot, the skeleton clapping its hands happily",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Puis il levait une jambe, et l’autre, comme un petit pantin.",
+    "en": "Then he lifted one leg, then the other, like a puppet."
+   },
+   "visual": "medium shot, the skeleton lifting one leg then the other like a puppet",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Les enfants déguisés le regardaient. « Nous aussi, on veut danser ! »",
+    "en": "The children in costumes watched him. \"We want to dance too!\""
+   },
+   "visual": "wide shot, children in costumes watching the skeleton, excited",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Alors tout le monde dansa avec Tibia : la tête, les bras, les mains, les jambes !",
+    "en": "So everyone danced with Tibia: heads, arms, hands, legs!"
+   },
+   "visual": "wide shot, children and the skeleton dancing together under orange lanterns",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Et toi, tu danses avec Tibia ? Allez, on bouge la tête, et on recommence !",
+    "en": "And you, will you dance with Tibia? Come on, move your head, and again!"
+   },
+   "visual": "close-up, the skeleton winking and holding out its hand, inviting",
+   "camera": "static camera",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 7,
+  "fr": {
+   "title": "Danse avec Tibia le squelette 💀 La tête, les bras, les jambes !",
+   "description": "Tibia le squelette adore danser ! Il bouge la tête, les bras, les mains, les jambes… Danse avec lui ! 🕺\nUne histoire d'Halloween pour bouger et apprendre les parties du corps.\n\n#shorts #halloween #partiesducorps #maternelle",
+   "tags": [
+    "parties du corps",
+    "danse enfant",
+    "halloween enfant",
+    "squelette",
+    "maternelle",
+    "éveil tout-petit"
+   ]
+  },
+  "en": {
+   "title": "Dance with Tibia the Skeleton 💀 Head, Arms, Legs!",
+   "description": "Tibia is a very kind skeleton who loves to dance. Head, arms, hands, legs: move along with him! 🕺\nA fun Halloween dance story for little ones.\n\n#shorts #kidsstory #halloween #kidsdance #toddlers",
+   "tags": [
+    "halloween dance for kids",
+    "skeleton dance",
+    "body parts for toddlers",
+    "kids movement song",
+    "halloween for toddlers",
+    "kids story"
+   ]
+  }
+ }
+}

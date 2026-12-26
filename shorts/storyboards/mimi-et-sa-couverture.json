@@ -1,0 +1,120 @@
+{
+ "title": "Mimi et sa petite couverture",
+ "slug": "mimi-et-sa-couverture",
+ "style": "cartoon-pastel",
+ "subject": "a small fluffy grey kitten with big green eyes and a little blue blanket",
+ "narration": {
+  "fr": "Mimi était un petit chaton. Et Mimi avait un trésor : sa petite couverture bleue. Il ne s'endormait jamais sans elle. Mais ce soir-là, impossible de la trouver ! Mimi chercha sous les feuilles du jardin. Pas de couverture. Il chercha dans le panier de pelotes. Pas de couverture. Il chercha derrière les pots de fleurs. Toujours rien. Mimi avait le cœur gros. Il retourna se coucher, tout triste. Et là… surprise ! Sa couverture était dans son lit, bien pliée. Elle l'attendait depuis le début. Mimi se blottit dedans en ronronnant. Bonne nuit, Mimi.",
+  "en": "Mimi was a little kitten. And Mimi had a treasure: his little blue blanket. He never fell asleep without it. But that night, he couldn't find it! Mimi looked under the leaves in the garden. No blanket. He looked in the basket of yarn. No blanket. He looked behind the flowerpots. Still nothing. Mimi felt very sad. He went back to bed. And then… surprise! His blanket was right in his bed, neatly folded, waiting for him. Mimi snuggled into it, purring. Good night, Mimi."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Mimi était un petit chaton. Et Mimi avait un trésor : sa petite couverture bleue.",
+    "en": "Mimi was a little kitten. And Mimi had a treasure: his little blue blanket."
+   },
+   "visual": "medium shot, the kitten cuddling its little blue blanket in a cozy living room, warm lamp light",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Il ne s'endormait jamais sans elle. Mais ce soir-là, impossible de la trouver !",
+    "en": "He never fell asleep without it. But that night, he couldn't find it!"
+   },
+   "visual": "medium shot, the kitten next to its empty little basket bed in the evening, looking around worried",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Mimi chercha sous les feuilles du jardin. Pas de couverture.",
+    "en": "Mimi looked under the leaves in the garden. No blanket."
+   },
+   "visual": "medium shot, a garden at dusk, the kitten peeking under big green leaves",
+   "camera": "slow drift right",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Il chercha dans le panier de pelotes. Pas de couverture.",
+    "en": "He looked in the basket of yarn. No blanket."
+   },
+   "visual": "close-up of the kitten looking into a wicker basket full of colorful balls of yarn",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Il chercha derrière les pots de fleurs. Toujours rien.",
+    "en": "He looked behind the flowerpots. Still nothing."
+   },
+   "visual": "medium shot, the kitten looking behind a row of flowerpots on a windowsill, evening light",
+   "camera": "slow pan left",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Mimi avait le cœur gros. Il retourna se coucher, tout triste.",
+    "en": "Mimi felt very sad. He went back to bed."
+   },
+   "visual": "medium shot, the sad kitten walking slowly down a dim hallway toward its bedroom, head low",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Et là… surprise ! Sa couverture était dans son lit, bien pliée. Elle l'attendait depuis le début.",
+    "en": "And then… surprise! His blanket was right in his bed, neatly folded, waiting for him."
+   },
+   "visual": "close-up of the kitten's little basket bed with the blue blanket neatly folded inside, the kitten surprised beside it",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Mimi se blottit dedans en ronronnant. Bonne nuit, Mimi.",
+    "en": "Mimi snuggled into it, purring. Good night, Mimi."
+   },
+   "visual": "close-up of the kitten snuggled up asleep in its blue blanket in the basket bed, soft night light, peaceful",
+   "camera": "static camera",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 8,
+  "fr": {
+   "title": "Mimi a perdu son doudou 🐱 Histoire du soir",
+   "description": "Ce soir, Mimi le petit chaton ne trouve plus sa couverture préférée… Et sans elle, impossible de dormir ! Où peut-elle bien être ? 💙\nUne histoire du soir toute douce pour les petits qui adorent leur doudou.\n\n#shorts #histoiredusoir #doudou #histoirepourenfant",
+   "tags": [
+    "doudou perdu",
+    "histoire du soir",
+    "chaton",
+    "histoire pour s'endormir",
+    "tout-petit",
+    "conte pour enfant"
+   ]
+  },
+  "en": {
+   "title": "Mimi and His Little Blanket 🐱💙",
+   "description": "Mimi the kitten can't sleep without his little blue blanket… but tonight it's gone! Where could it be? 🌙\nA cozy bedtime story for little ones who love their blankie.\n\n#shorts #bedtimestory #kidsstory #kitten #goodnight",
+   "tags": [
+    "bedtime story for kids",
+    "kitten story",
+    "security blanket",
+    "goodnight story",
+    "kids story",
+    "story for toddlers"
+   ]
+  }
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "id": "ShortsContesImporter",
+ "name": "Shorts : contes importés (Mac)",
+ "settings": {
+  "executionOrder": "v1",
+  "timezone": "Europe/Paris",
+  "errorWorkflow": "ErreurN8nNtfy",
+  "saveManualExecutions": true
+ },
+ "nodes": [
+  {
+   "name": "Depuis le site",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    0,
+    0
+   ],
+   "webhookId": "c0ntes-1mp0rt-0001-0001-000000000002",
+   "parameters": {
+    "httpMethod": "POST",
+    "path": "contes-importer",
+    "responseMode": "onReceived",
+    "options": {}
+   }
+  },
+  {
+   "name": "Lignes Grist",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    250,
+    0
+   ],
+   "parameters": {
+    "jsCode": "// Contes déjà vérifiés par le site (POST /import) : une ligne Shorts par conte (Titre + Storyboard), Statut/Langues/Style vides.\nconst inp = $input.first().json || {};\nif ((inp.headers || {})['x-contes-token'] !== '__CONTES_TOKEN__') { console.log('contes-importer : jeton invalide'); return []; }\nconst b = inp.body || {};\nconst tales = b.tales || [];\nif (!tales.length) return [];\nreturn [{ json: { records: tales.map(t => ({ fields: { Titre: t.title, Storyboard: JSON.stringify(t, null, 2) } })), titles: tales.map(t => t.title), rejected: b.rejected || [], source: b.source || 'mac', note: b.note || '' } }];"
+   }
+  },
+  {
+   "id": "d13",
+   "name": "Ajouter à Grist",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    500,
+    0
+   ],
+   "parameters": {
+    "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/Shorts/records",
+    "options": {},
+    "method": "POST",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ records: $json.records }) }}"
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "CRED_GRIST",
+     "name": "Grist"
+    }
+   }
+  },
+  {
+   "name": "Bilan",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    750,
+    0
+   ],
+   "parameters": {
+    "jsCode": "const l = $('Lignes Grist').first().json;\nconst lignes = [`${l.titles.length} conte(s) ajouté(s) pour cette nuit (écrits par ${l.source === 'mac' ? 'le Mac, forfait' : l.source})`];\nfor (const t of l.titles) lignes.push('• ' + t);\nfor (const r of l.rejected) lignes.push(`✗ rejeté : ${r.title} (${(r.issues || []).slice(0, 2).join(' ; ')})`);\nif (l.note) lignes.push(l.note);\nreturn [{ json: { titre: `Contes du Mac : ${l.titles.length} ajouté(s)`, message: lignes.join('\\n'), tags: l.rejected.length ? 'warning' : 'books' } }];"
+   }
+  },
+  {
+   "id": "d15",
+   "name": "Notifier",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1000,
+    0
+   ],
+   "parameters": {
+    "url": "http://ntfy:80/journal",
+    "options": {},
+    "method": "POST",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendHeaders": true,
+    "headerParameters": {
+     "parameters": [
+      {
+       "name": "Title",
+       "value": "={{ $json.titre }}"
+      },
+      {
+       "name": "Tags",
+       "value": "={{ $json.tags }}"
+      },
+      {
+       "name": "Click",
+       "value": "https://contes.lan.example.com"
+      }
+     ]
+    },
+    "sendBody": true,
+    "contentType": "raw",
+    "rawContentType": "text/plain; charset=utf-8",
+    "body": "={{ $json.message }}"
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "CRED_NTFY",
+     "name": "Header Auth account"
+    }
+   }
+  }
+ ],
+ "connections": {
+  "Depuis le site": {
+   "main": [
+    [
+     {
+      "node": "Lignes Grist",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Lignes Grist": {
+   "main": [
+    [
+     {
+      "node": "Ajouter à Grist",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Ajouter à Grist": {
+   "main": [
+    [
+     {
+      "node": "Bilan",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Bilan": {
+   "main": [
+    [
+     {
+      "node": "Notifier",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ }
+}

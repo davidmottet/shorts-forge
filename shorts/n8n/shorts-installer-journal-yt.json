@@ -1,0 +1,58 @@
+{
+  "id": "ShortsInstallerJournalYT",
+  "name": "Shorts : table JournalYouTube dans Grist",
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "connections": {
+    "Lancer à la main": {
+      "main": [
+        [
+          {
+            "node": "Créer la table",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "nodes": [
+    {
+      "name": "Lancer à la main",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "name": "Créer la table",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        220,
+        0
+      ],
+      "parameters": {
+        "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/",
+        "method": "POST",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"tables\": [{\"id\": \"JournalYouTube\", \"columns\": [{\"id\": \"Quand\", \"fields\": {\"label\": \"Quand\", \"type\": \"Text\"}}, {\"id\": \"Jour_Pacifique\", \"fields\": {\"label\": \"Jour_Pacifique\", \"type\": \"Text\"}}, {\"id\": \"Chaine\", \"fields\": {\"label\": \"Chaine\", \"type\": \"Text\"}}, {\"id\": \"Appel\", \"fields\": {\"label\": \"Appel\", \"type\": \"Text\"}}, {\"id\": \"Short\", \"fields\": {\"label\": \"Short\", \"type\": \"Text\"}}, {\"id\": \"Resultat\", \"fields\": {\"label\": \"Resultat\", \"type\": \"Text\"}}, {\"id\": \"Code\", \"fields\": {\"label\": \"Code\", \"type\": \"Text\"}}, {\"id\": \"Raison\", \"fields\": {\"label\": \"Raison\", \"type\": \"Text\"}}, {\"id\": \"Message\", \"fields\": {\"label\": \"Message\", \"type\": \"Text\"}}, {\"id\": \"Brut\", \"fields\": {\"label\": \"Brut\", \"type\": \"Text\"}}, {\"id\": \"Video\", \"fields\": {\"label\": \"Video\", \"type\": \"Text\"}}, {\"id\": \"Execution\", \"fields\": {\"label\": \"Execution\", \"type\": \"Text\"}}]}]}",
+        "options": {}
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "CRED_GRIST",
+          "name": "Grist"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+ "title": "Boum, le petit volcan en colère",
+ "slug": "boum-le-volcan",
+ "style": "papier-decoupe",
+ "subject": "a small round cute volcano with a rounded top and soft brown slopes",
+ "narration": {
+  "fr": "Boum était un petit volcan. Quand quelque chose ne lui plaisait pas, il se mettait en colère. Il grondait. Il fumait. Et parfois… il crachait de la lave ! Après, tout autour de lui était abîmé. Et Boum était triste. Un jour, un vieux nuage lui confia un secret. « Quand tu sens la colère monter, respire. » Le lendemain, Boum sentit la colère arriver. Il se mit à gronder. Puis il se souvint. Il inspira très fort par le nez. Et souffla tout doucement. Une fois. Deux fois. Trois fois. La colère s'en alla. Toi aussi, essaie avec Boum. Inspire… et souffle.",
+  "en": "Boom was a little volcano. When something went wrong, he got very angry. He rumbled. He smoked. And sometimes… he spat out lava! Afterwards, everything around him was broken. And Boom felt sad. One day, an old cloud told him a secret. \"When you feel anger rising, breathe.\" The next day, Boom felt the anger coming. He started to rumble. Then he remembered. He breathed in deeply through his nose. And blew out gently. Once. Twice. Three times. The anger went away. Try it with Boom. Breathe in… and out."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Boum était un petit volcan. Quand quelque chose ne lui plaisait pas, il se mettait en colère.",
+    "en": "Boom was a little volcano. When something went wrong, he got very angry."
+   },
+   "visual": "wide shot, the small volcano standing in a green landscape with trees, frowning, blue sky",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Il grondait. Il fumait. Et parfois… il crachait de la lave !",
+    "en": "He rumbled. He smoked. And sometimes… he spat out lava!"
+   },
+   "visual": "medium shot, the volcano shaking and rumbling, dark smoke rising from its top, orange lava spurting out",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Après, tout autour de lui était abîmé. Et Boum était triste.",
+    "en": "Afterwards, everything around him was broken. And Boom felt sad."
+   },
+   "visual": "wide shot, the volcano sad and quiet, the trees around it burnt and the ground grey, a little smoke left",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Un jour, un vieux nuage lui confia un secret. « Quand tu sens la colère monter, respire. »",
+    "en": "One day, an old cloud told him a secret. \"When you feel anger rising, breathe.\""
+   },
+   "visual": "medium shot, a big old white cloud with a kind face leaning down over the small volcano, speaking softly",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Le lendemain, Boum sentit la colère arriver. Il se mit à gronder.",
+    "en": "The next day, Boom felt the anger coming. He started to rumble."
+   },
+   "visual": "close-up of the volcano frowning, its top starting to smoke, small sparks, tense",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Puis il se souvint. Il inspira très fort par le nez. Et souffla tout doucement.",
+    "en": "Then he remembered. He breathed in deeply through his nose. And blew out gently."
+   },
+   "visual": "the volcano closes its eyes and breathes in deeply, the smoke above it becoming thinner and lighter",
+   "camera": "static camera",
+   "continuity": "chain"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Une fois. Deux fois. Trois fois. La colère s'en alla.",
+    "en": "Once. Twice. Three times. The anger went away."
+   },
+   "visual": "close-up of the volcano with its eyes closed and a thin wisp of smoke, breathing slowly",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same volcano smiling calmly, no smoke at all, small flowers growing on its slopes, bright blue sky"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Toi aussi, essaie avec Boum. Inspire… et souffle.",
+    "en": "Try it with Boom. Breathe in… and out."
+   },
+   "visual": "wide shot, the calm smiling volcano in a green meadow full of flowers under a blue sky, peaceful",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 5,
+  "fr": {
+   "title": "Boum, le petit volcan en colère 🌋 Respire avec lui !",
+   "description": "Boum se met souvent en colère… et ça fait des dégâts ! Mais un vieux nuage va lui apprendre un secret tout simple pour se calmer. ☁️\nUne histoire pour aider les enfants à gérer leur colère, avec un petit exercice de respiration à faire ensemble.\n\n#shorts #colere #histoirepourenfant #emotions",
+   "tags": [
+    "gérer la colère enfant",
+    "respiration enfant",
+    "émotions enfant",
+    "volcan",
+    "histoire pour enfant",
+    "calmer un enfant"
+   ]
+  },
+  "en": {
+   "title": "Boom, the Little Angry Volcano 🌋 Breathe with him!",
+   "description": "Boom the little volcano gets angry and rumbles… until an old cloud teaches him a secret. Breathe in, breathe out, and try it together! 🌋💨\n\n#shorts #bedtimestory #kidsstory #emotions #calm",
+   "tags": [
+    "bedtime story for kids",
+    "anger for kids",
+    "breathing exercise",
+    "emotions",
+    "calm down",
+    "kids story"
+   ]
+  }
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "title": "Mirabelle, l'abeille gourmande",
+ "slug": "mirabelle-l-abeille",
+ "style": "cartoon-pastel",
+ "subject": "a small round fluffy bee with yellow and black stripes and tiny translucent wings",
+ "narration": {
+  "fr": "Mirabelle était une petite abeille. Elle aimait le miel plus que tout. Un jour, elle trouva un champ rempli de fleurs. Elle remplit les petites corbeilles de ses pattes. « Tout ça, c'est pour moi ! » Elle ne dit rien aux autres abeilles. Mais elle avait tant de pollen qu'elle pouvait à peine voler. Elle n'arrivait plus à rentrer à la ruche. Alors, elle se mit à danser. Chez les abeilles, la danse sert à montrer le chemin des fleurs. Ses amies la virent et arrivèrent toutes. Ensemble, elles rapportèrent le pollen à la ruche. Le soir, il y avait du miel pour tout le monde. Partager, c'est encore meilleur.",
+  "en": "Mirabelle was a little bee. She loved honey more than anything. One day, she found a field full of flowers. She filled the little baskets on her legs. \"All of this is for me!\" She told the other bees nothing. But she had so much pollen she could barely fly. She couldn't get back to the hive. So she began to dance. For bees, a dance shows the way to the flowers. Her friends saw her and all came flying. Together, they carried the pollen home. That night, there was honey for everyone. Sharing makes it even sweeter."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Mirabelle était une petite abeille. Elle aimait le miel plus que tout.",
+    "en": "Mirabelle was a little bee. She loved honey more than anything."
+   },
+   "visual": "medium shot, the bee in front of a round wooden beehive with golden honey dripping from it, sunny garden",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Un jour, elle trouva un champ rempli de fleurs.",
+    "en": "One day, she found a field full of flowers."
+   },
+   "visual": "wide shot, a huge meadow full of colorful flowers under a blue sky, the bee flying in from the side",
+   "camera": "slow pan right",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Elle remplit les petites corbeilles de ses pattes. « Tout ça, c'est pour moi ! »",
+    "en": "She filled the little baskets on her legs. \"All of this is for me!\""
+   },
+   "visual": "close-up of the bee on a big flower, its legs loaded with round yellow balls of pollen, looking greedy and happy",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Elle ne dit rien aux autres abeilles. Mais elle avait tant de pollen qu'elle pouvait à peine voler.",
+    "en": "She told the other bees nothing. But she had so much pollen she could barely fly."
+   },
+   "visual": "medium shot, the bee flying very low and wobbly above the flowers, weighed down by huge balls of pollen on its legs",
+   "camera": "slow drift right",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Elle n'arrivait plus à rentrer à la ruche. Alors, elle se mit à danser.",
+    "en": "She couldn't get back to the hive. So she began to dance."
+   },
+   "visual": "the bee keeps hovering above the flowers, then starts swaying from side to side in the air, dancing",
+   "camera": "static camera",
+   "continuity": "chain"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Chez les abeilles, la danse sert à montrer le chemin des fleurs.",
+    "en": "For bees, a dance shows the way to the flowers."
+   },
+   "visual": "wide shot, the bee dancing in the air above the flower meadow, tracing loops, warm sunlight",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Ses amies la virent et arrivèrent toutes. Ensemble, elles rapportèrent le pollen à la ruche.",
+    "en": "Her friends saw her and all came flying. Together, they carried the pollen home."
+   },
+   "visual": "wide shot, a group of bees flying together carrying pollen from the meadow toward a beehive in a tree",
+   "camera": "slow pan left",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Le soir, il y avait du miel pour tout le monde. Partager, c'est encore meilleur.",
+    "en": "That night, there was honey for everyone. Sharing makes it even sweeter."
+   },
+   "visual": "inside the beehive in warm evening light, golden honeycomb, many bees gathered around sharing honey",
+   "camera": "static camera",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 6,
+  "fr": {
+   "title": "Mirabelle, la petite abeille qui ne voulait pas partager 🐝",
+   "description": "Mirabelle a trouvé un champ plein de fleurs… et elle veut tout garder pour elle ! Mais une petite abeille toute seule ne peut pas tout porter. 🌸\nUne histoire sur le partage, avec un vrai secret des abeilles à découvrir.\n\n#shorts #histoirepourenfant #partage #abeille",
+   "tags": [
+    "apprendre à partager",
+    "abeille",
+    "histoire pour enfant",
+    "conte pour enfant",
+    "nature enfant",
+    "histoire courte enfant"
+   ]
+  },
+  "en": {
+   "title": "Mirabelle, the Little Bee Who Didn't Want to Share 🐝",
+   "description": "Mirabelle the bee keeps a whole field of flowers to herself… until she is too heavy to fly home. A sweet story about sharing and friendship. 🐝🌼\n\n#shorts #bedtimestory #kidsstory #sharing #bees",
+   "tags": [
+    "bedtime story for kids",
+    "bee story",
+    "sharing",
+    "friendship",
+    "kids story",
+    "story for toddlers"
+   ]
+  }
+ }
+}

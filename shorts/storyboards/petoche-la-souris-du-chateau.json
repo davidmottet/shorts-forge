@@ -1,0 +1,130 @@
+{
+  "title": "Pétoche, la souris du château",
+  "slug": "petoche-la-souris-du-chateau",
+  "style": "papier-decoupe",
+  "subject": "a tiny grey mouse with big round pink ears and a long thin tail",
+  "narration": {
+    "fr": "Dans un grand château tout noir vivait une petite souris nommée Pétoche. Chaque nuit d'Halloween, le château faisait des bruits étranges. Des « Hou-hou » dans les couloirs. Des « Boum » dans l'escalier. Pétoche tremblait sous son lit de coton. « C'est sûrement un fantôme ! » Mais cette nuit-là, il prit sa petite bougie et alla voir. Le « Hou-hou », c'était le vent qui soufflait dans une vieille cheminée. Et le « Boum », c'était une grosse citrouille qui roulait dans l'escalier ! Pétoche éclata de rire. Il n'y avait pas de fantôme, juste un château qui s'amusait. Il retourna dans son lit et s'endormit, bercé par la chanson du vent.",
+    "en": "In a dark old castle lived a mouse named Jitters. Every Halloween night, the castle made strange noises. \"Whooo\" in the halls. \"Boom\" on the stairs. Jitters hid in bed. \"It must be a ghost!\" That night, he took a candle and went looking. The \"Whooo\" was the wind in an old chimney. The \"Boom\" was a pumpkin bouncing down the stairs! Jitters laughed and laughed. No ghost at all, just a castle having fun. He went back to bed, lulled to sleep by the wind."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Dans un grand château tout noir vivait une petite souris nommée Pétoche.",
+        "en": "In a dark old castle lived a mouse named Jitters."
+      },
+      "visual": "wide shot, a dark old stone castle on a hill under a full moon, glowing carved pumpkins at the gate, a tiny mouse hole at the base of a wall",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Chaque nuit d'Halloween, le château faisait des bruits étranges.",
+        "en": "Every Halloween night, the castle made strange noises."
+      },
+      "visual": "medium shot inside a long castle corridor at night, flickering torches on stone walls, old suits of armor and heavy curtains swaying in a draft",
+      "camera": "slow pan right",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "Des « Hou-hou » dans les couloirs. Des « Boum » dans l'escalier.",
+        "en": "\"Whooo\" in the halls. \"Boom\" on the stairs."
+      },
+      "visual": "wide shot of a grand stone staircase in the dark castle, shadows dancing on the walls, dust drifting in a beam of moonlight",
+      "camera": "slow tilt down",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Pétoche tremblait sous son lit de coton. « C'est sûrement un fantôme ! »",
+        "en": "Jitters hid in bed. \"It must be a ghost!\""
+      },
+      "visual": "close-up inside a tiny mouse hole bedroom, the mouse hiding under a cotton ball blanket, only its eyes and ears peeking out, wide with fear",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Mais cette nuit-là, il prit sa petite bougie et alla voir.",
+        "en": "That night, he took a candle and went looking."
+      },
+      "visual": "medium shot, the mouse stepping out of its hole into the dark corridor holding a tiny lit candle, its small shadow stretching across the stone floor",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Le « Hou-hou », c'était le vent qui soufflait dans une vieille cheminée.",
+        "en": "The \"Whooo\" was the wind in an old chimney."
+      },
+      "visual": "wide shot, a huge old stone fireplace in the castle hall, the wind blowing through it and swirling ash and dry leaves, the mouse watching from the hearth",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "Et le « Boum », c'était une grosse citrouille qui roulait dans l'escalier !",
+        "en": "The \"Boom\" was a pumpkin bouncing down the stairs!"
+      },
+      "visual": "wide shot of the grand staircase, a round orange pumpkin bouncing down the stone steps, the mouse watching from the top with its candle",
+      "camera": "slow tilt down",
+      "continuity": "cut"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Pétoche éclata de rire. Il n'y avait pas de fantôme, juste un château qui s'amusait.",
+        "en": "Jitters laughed and laughed. No ghost at all, just a castle having fun."
+      },
+      "visual": "close-up, the mouse sitting on a stone step laughing and holding its belly, the tiny candle beside it, warm flickering light",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "Il retourna dans son lit et s'endormit, bercé par la chanson du vent.",
+        "en": "He went back to bed, lulled to sleep by the wind."
+      },
+      "visual": "wide shot of the quiet castle on the hill at night, all calm, the moon low in the sky, a warm tiny glow in the mouse hole at the base of the wall",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 7,
+    "fr": {
+      "title": "Pétoche, la souris du château 🐭",
+      "description": "Chaque nuit d'Halloween, le vieux château fait des « Hou-hou » et des « Boum ». Pétoche la petite souris est sûre que c'est un fantôme… jusqu'à ce qu'il aille voir. 🐭🎃\nUne histoire d'Halloween pour apprivoiser les bruits de la nuit.\n\n#shorts #halloween #histoirepourenfant #contedusoir",
+      "tags": [
+        "halloween",
+        "histoire pour enfant",
+        "souris",
+        "château",
+        "peur",
+        "conte du soir"
+      ]
+    },
+    "en": {
+      "title": "Jitters, the Castle Mouse 🐭",
+      "description": "Every Halloween night, the old castle goes \"Whooo\" and \"Boom.\" Jitters the little mouse is sure it's a ghost, until he goes to look. 🐭🎃\nA cosy Halloween bedtime story about the noises of the night.\n\n#shorts #halloween #bedtimestory #kidsstory",
+      "tags": [
+        "halloween story for kids",
+        "mouse story",
+        "castle",
+        "bedtime story",
+        "not scary halloween",
+        "kids story"
+      ]
+    }
+  }
+}

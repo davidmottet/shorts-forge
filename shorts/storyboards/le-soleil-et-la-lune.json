@@ -1,0 +1,121 @@
+{
+ "title": "Le Soleil et la Lune",
+ "slug": "le-soleil-et-la-lune",
+ "style": "papier-decoupe",
+ "subject": "a warm smiling golden sun and a soft pale crescent moon",
+ "narration": {
+  "fr": "Le Soleil et la Lune étaient les meilleurs amis du monde. Mais ils avaient un problème. Ils ne se voyaient presque jamais. Le matin, le Soleil se levait pour éclairer la journée. Le soir, il allait se coucher. Et c'est là que la Lune se réveillait, pour veiller sur la nuit. Chacun son tour. « Tu me manques », soufflait la Lune. Alors ils trouvèrent une idée. Certains matins, la Lune reste un peu dans le ciel. Juste pour dire bonjour au Soleil. Regarde bien demain matin ! Tu pourras peut-être les voir tous les deux en même temps. Quand on s'aime, on trouve toujours un moyen de se dire bonjour.",
+  "en": "The Sun and the Moon were best friends. But they had a problem. They almost never saw each other. Each morning, the Sun rose to light the day. Each evening, he went to sleep. And that's when the Moon woke up, to watch over the night. Each in turn. \"I miss you,\" whispered the Moon. So they came up with an idea. Some mornings, the Moon lingers in the sky, just to say hello to the Sun. Look closely tomorrow morning! Maybe you'll see them both at the same time. When you love someone, you always find a way to say hello."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Le Soleil et la Lune étaient les meilleurs amis du monde. Mais ils avaient un problème.",
+    "en": "The Sun and the Moon were best friends. But they had a problem."
+   },
+   "visual": "wide shot, a sky split in two, a bright day side with the sun and a dark night side with the moon, smiling at each other across the sky",
+   "camera": "slow pan right",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Ils ne se voyaient presque jamais.",
+    "en": "They almost never saw each other."
+   },
+   "visual": "medium shot, the sun alone in a bright blue day sky over green hills, no moon anywhere",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Le matin, le Soleil se levait pour éclairer la journée. Le soir, il allait se coucher.",
+    "en": "Each morning, the Sun rose to light the day. Each evening, he went to sleep."
+   },
+   "visual": "wide shot, the sun rising over green hills and a small village in soft morning light",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same hills and village at sunset, the sun setting low on the horizon, orange and pink sky"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Et c'est là que la Lune se réveillait, pour veiller sur la nuit. Chacun son tour.",
+    "en": "And that's when the Moon woke up, to watch over the night. Each in turn."
+   },
+   "visual": "wide shot, the crescent moon rising over the sleeping village at night, stars, dark blue sky",
+   "camera": "slow tilt up",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "« Tu me manques », soufflait la Lune. Alors ils trouvèrent une idée.",
+    "en": "\"I miss you,\" whispered the Moon. So they came up with an idea."
+   },
+   "visual": "close-up of the crescent moon in the starry sky, looking a little sad, then thoughtful",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Certains matins, la Lune reste un peu dans le ciel. Juste pour dire bonjour au Soleil.",
+    "en": "Some mornings, the Moon lingers in the sky, just to say hello to the Sun."
+   },
+   "visual": "wide shot, a morning sky over the hills with the sun rising on one side and the pale moon still visible on the other",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Regarde bien demain matin ! Tu pourras peut-être les voir tous les deux en même temps.",
+    "en": "Look closely tomorrow morning! Maybe you'll see them both at the same time."
+   },
+   "visual": "the sun rises a little higher while the pale moon stays in the sky, both smiling at each other",
+   "camera": "slow tilt up",
+   "continuity": "chain"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Quand on s'aime, on trouve toujours un moyen de se dire bonjour.",
+    "en": "When you love someone, you always find a way to say hello."
+   },
+   "visual": "wide shot, a calm morning over the green hills, the sun and the pale moon both in the sky, birds flying",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 6,
+  "fr": {
+   "title": "Le Soleil et la Lune, les meilleurs amis du ciel ☀️🌙",
+   "description": "Le Soleil et la Lune s'adorent, mais ils ne se voient presque jamais… Sauf certains matins, quand la Lune reste un peu pour dire bonjour ! 🌅\nUne histoire pour expliquer le jour et la nuit aux enfants, et leur donner envie de lever les yeux au ciel.\n\n#shorts #jouretnuit #histoirepourenfant #histoiredusoir",
+   "tags": [
+    "le jour et la nuit enfant",
+    "soleil et lune",
+    "histoire pour enfant",
+    "amitié",
+    "conte pour enfant",
+    "sciences enfant"
+   ]
+  },
+  "en": {
+   "title": "The Sun and the Moon ☀️🌙",
+   "description": "The Sun and the Moon are best friends, but they almost never see each other. So they find a lovely way to say hello… 💛\nA gentle story about day, night and friendship.\n\n#shorts #bedtimestory #kidsstory #sunandmoon #friendship",
+   "tags": [
+    "sun and moon story",
+    "bedtime story for kids",
+    "day and night for kids",
+    "friendship story",
+    "kids story",
+    "story for toddlers"
+   ]
+  }
+ }
+}

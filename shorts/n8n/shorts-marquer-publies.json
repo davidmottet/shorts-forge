@@ -1,0 +1,94 @@
+{
+ "id": "ShortsMarquerPublies",
+ "name": "Shorts : marquer publiés dans Grist (ponctuel)",
+ "settings": {
+  "executionOrder": "v1"
+ },
+ "active": false,
+ "nodes": [
+  {
+   "parameters": {},
+   "name": "Lancer à la main",
+   "type": "n8n-nodes-base.manualTrigger",
+   "typeVersion": 1,
+   "position": [
+    0,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "method": "PATCH",
+    "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/Shorts/columns",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "{\"columns\": [{\"id\": \"Statut\", \"fields\": {\"widgetOptions\": \"{\\\"widget\\\": \\\"TextBox\\\", \\\"choices\\\": [\\\"à faire\\\", \\\"en cours\\\", \\\"planche prête\\\", \\\"fait\\\", \\\"publié\\\", \\\"échec\\\", \\\"brouillon\\\"], \\\"alignment\\\": \\\"left\\\", \\\"choiceOptions\\\": {}}\"}}]}",
+    "options": {}
+   },
+   "name": "Choix de Statut",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    250,
+    0
+   ],
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "CRED_GRIST",
+     "name": "Grist"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "method": "PATCH",
+    "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/Shorts/records",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "{\"records\": [{\"id\": 5, \"fields\": {\"Statut\": \"publié\"}}, {\"id\": 6, \"fields\": {\"Statut\": \"publié\"}}, {\"id\": 7, \"fields\": {\"Statut\": \"publié\"}}, {\"id\": 8, \"fields\": {\"Statut\": \"publié\"}}, {\"id\": 9, \"fields\": {\"Statut\": \"publié\"}}, {\"id\": 10, \"fields\": {\"Statut\": \"publié\"}}, {\"id\": 11, \"fields\": {\"Statut\": \"publié\"}}, {\"id\": 12, \"fields\": {\"Statut\": \"publié\"}}, {\"id\": 13, \"fields\": {\"Statut\": \"publié\"}}, {\"id\": 14, \"fields\": {\"Statut\": \"publié\"}}, {\"id\": 15, \"fields\": {\"Statut\": \"publié\"}}, {\"id\": 16, \"fields\": {\"Statut\": \"publié\"}}, {\"id\": 17, \"fields\": {\"Statut\": \"publié\"}}, {\"id\": 18, \"fields\": {\"Statut\": \"publié\"}}, {\"id\": 19, \"fields\": {\"Statut\": \"publié\"}}, {\"id\": 20, \"fields\": {\"Statut\": \"publié\"}}, {\"id\": 21, \"fields\": {\"Statut\": \"publié\"}}, {\"id\": 22, \"fields\": {\"Statut\": \"publié\"}}, {\"id\": 23, \"fields\": {\"Statut\": \"publié\"}}, {\"id\": 24, \"fields\": {\"Statut\": \"publié\"}}, {\"id\": 25, \"fields\": {\"Statut\": \"publié\"}}, {\"id\": 26, \"fields\": {\"Statut\": \"publié\"}}, {\"id\": 27, \"fields\": {\"Statut\": \"publié\"}}, {\"id\": 28, \"fields\": {\"Statut\": \"publié\"}}, {\"id\": 29, \"fields\": {\"Statut\": \"publié\"}}, {\"id\": 30, \"fields\": {\"Statut\": \"publié\"}}]}",
+    "options": {}
+   },
+   "name": "Statut publié",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    500,
+    0
+   ],
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "CRED_GRIST",
+     "name": "Grist"
+    }
+   }
+  }
+ ],
+ "connections": {
+  "Lancer à la main": {
+   "main": [
+    [
+     {
+      "node": "Choix de Statut",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Choix de Statut": {
+   "main": [
+    [
+     {
+      "node": "Statut publié",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,132 @@
+{
+  "title": "Pistache, le petit lutin qui s'endormait partout",
+  "slug": "pistache-le-petit-lutin",
+  "style": "papier-decoupe",
+  "subject": "a small elf with pointy ears, a green hat, rosy cheeks and sleepy eyes",
+  "narration": {
+    "fr": "Au pays des lutins, l'atelier bourdonnait jour et nuit avant Noël. Tous les lutins travaillaient vite. Tous, sauf Pistache. Pistache s'endormait partout. Sur une pile de cadeaux. Dans un bonnet. Même dans un pot de colle ! « Pistache, réveille-toi ! » grondaient les autres. Pistache rougissait et baillait encore. La veille de Noël, un paquet manquait. Le dernier. Celui du bébé. Personne ne le trouvait. Alors Pistache ferma les yeux, juste pour réfléchir un peu. Et il rêva du paquet. Sous l'escalier, derrière les sapins, tout au fond. Il se réveilla en criant : « Je sais ! » Le paquet était bien là. Depuis, quand on cherche quelque chose, on laisse Pistache faire la sieste.",
+    "en": "In Elf Land, the workshop hummed day and night. The elves worked fast. Except Pistachio. He slept everywhere. On a pile of presents. In a hat. In the glue pot! \"Pistachio, wake up!\" they grumbled. He blushed and yawned. On Christmas Eve, one present was missing. The baby's one. No one could find it. So Pistachio closed his eyes to think. He dreamed of the present. Under the stairs, behind the trees. He woke up shouting: \"I know!\" And there it was. Now, when something's lost, they let Pistachio take a nap."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Au pays des lutins, l'atelier bourdonnait jour et nuit avant Noël.",
+        "en": "In Elf Land, the workshop hummed day and night."
+      },
+      "visual": "wide shot, a snowy elf village at night, a big wooden workshop with glowing windows, smoke from the chimneys, sparkling lights strung between the roofs",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Tous les lutins travaillaient vite. Tous, sauf Pistache. Pistache s'endormait partout.",
+        "en": "The elves worked fast. Except Pistachio. He slept everywhere."
+      },
+      "visual": "medium shot, inside the busy workshop, elves hurrying with toys and ribbons along long tables, the little elf slumped asleep on a stool, warm lamplight",
+      "camera": "slow pan right",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "Sur une pile de cadeaux. Dans un bonnet. Même dans un pot de colle !",
+        "en": "On a pile of presents. In a hat. In the glue pot!"
+      },
+      "visual": "close-up, the little elf fast asleep inside a big red hat on the workbench, a tipped-over glue pot and brushes beside him, warm lamplight",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "« Pistache, réveille-toi ! » grondaient les autres. Pistache rougissait et baillait encore.",
+        "en": "\"Pistachio, wake up!\" they grumbled. He blushed and yawned."
+      },
+      "visual": "two older elves with hands on their hips lean over him, the little elf sits up in the hat, blushing and yawning with a big stretch",
+      "camera": "static camera",
+      "continuity": "chain"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "La veille de Noël, un paquet manquait. Le dernier. Celui du bébé.",
+        "en": "On Christmas Eve, one present was missing. The baby's one."
+      },
+      "visual": "wide shot, the workshop on Christmas Eve, a huge sack almost full, elves checking a long shelf, one empty spot on it, worried faces, candlelight",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Personne ne le trouvait. Alors Pistache ferma les yeux, juste pour réfléchir un peu.",
+        "en": "No one could find it. So Pistachio closed his eyes to think."
+      },
+      "visual": "medium shot, elves searching under tables and inside boxes in a panic, while the little elf sits quietly in a corner with his eyes closed, soft lamplight",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "Et il rêva du paquet. Sous l'escalier, derrière les sapins, tout au fond.",
+        "en": "He dreamed of the present. Under the stairs, behind the trees."
+      },
+      "visual": "close-up, the little elf's sleeping face with a dreamy glow around him, a faint image of a small wrapped present tucked under a wooden staircase behind stacked fir trees",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Il se réveilla en criant : « Je sais ! » Le paquet était bien là.",
+        "en": "He woke up shouting: \"I know!\" And there it was."
+      },
+      "visual": "medium shot, the little elf jumping up wide awake and pointing, elves pulling a small present out from under the wooden staircase, everyone cheering",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "Depuis, quand on cherche quelque chose, on laisse Pistache faire la sieste.",
+        "en": "Now, when something's lost, they let Pistachio take a nap."
+      },
+      "visual": "wide shot, the quiet workshop after Christmas, the little elf napping in a cosy armchair by the stove, elves tiptoeing around him with smiles, soft morning light",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 1,
+    "fr": {
+      "title": "Pistache, le petit lutin qui s'endormait partout 🧝",
+      "description": "Pistache est un petit lutin qui s'endort partout : sur les cadeaux, dans un bonnet, même dans la colle ! Mais la veille de Noël, un paquet manque, et sa sieste va sauver la nuit. 🧝🎁\nUne histoire du soir de Noël, drôle et douce.\n\n#shorts #histoirepourenfant #noel #lutin #histoiredusoir",
+      "tags": [
+        "histoire pour enfant",
+        "conte de noël",
+        "petit lutin",
+        "atelier du père noël",
+        "histoire du soir",
+        "sieste",
+        "histoire de noël"
+      ]
+    },
+    "en": {
+      "title": "Pistachio, the Little Elf Who Fell Asleep Everywhere 🧝",
+      "description": "Pistachio is a little elf who falls asleep everywhere: on the presents, in a hat, even in the glue! But on Christmas Eve a present goes missing, and his nap saves the night. 🧝🎁\nA funny, gentle Christmas bedtime story.\n\n#shorts #bedtimestory #christmas #elf #kidsstory",
+      "tags": [
+        "bedtime story for kids",
+        "christmas story",
+        "little elf",
+        "santa's workshop",
+        "kids story",
+        "nap time",
+        "story for toddlers"
+      ]
+    }
+  }
+}

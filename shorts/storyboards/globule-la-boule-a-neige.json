@@ -1,0 +1,132 @@
+{
+  "title": "Globule, la boule à neige qui rêvait de vraie neige",
+  "slug": "globule-la-boule-a-neige",
+  "style": "papier-decoupe",
+  "subject": "a round glass snow globe on a wooden base, a tiny village inside, gentle eyes",
+  "narration": {
+    "fr": "Sur la cheminée, entre deux bougies, vivait une boule à neige. Globule. Dedans, un village minuscule, et une neige qui tombait quand on la secouait. Mais Globule le savait : sa neige était en plastique. Elle rêvait de vraie neige. Un soir, par la fenêtre, elle vit de gros flocons descendre du ciel. « Oh ! » soupira-t-elle. « Comme j'aimerais être là-bas, dehors, moi aussi ! » Le petit Marius l'entendit. Il la prit délicatement dans ses deux mains. Il la posa sur le rebord de la fenêtre, tout contre la vitre. Dehors, la neige tombait. Dedans, Marius secoua tout doucement. Et les deux neiges tombèrent ensemble, la grande et la petite, jusqu'au matin.",
+    "en": "On the mantel, between candles, lived a snow globe. Flurry. Inside, a tiny village, and snow that fell with a shake. But Flurry knew: her snow was plastic. She dreamed of real snow. One evening, through the window, she saw big flakes drifting down. \"Oh!\" she sighed. \"If only I were outside!\" Little Max heard. He lifted her gently in both hands. He set her on the windowsill, right up against the glass. Outside, snow fell. Inside, Max shook her gently. And the two snows fell together, big and small, until morning."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Sur la cheminée, entre deux bougies, vivait une boule à neige. Globule.",
+        "en": "On the mantel, between candles, lived a snow globe. Flurry."
+      },
+      "visual": "wide shot, a cosy living room, a mantelpiece above a crackling fire, two tall candles, the snow globe between them, garlands of holly, warm evening light",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Dedans, un village minuscule, et une neige qui tombait quand on la secouait.",
+        "en": "Inside, a tiny village, and snow that fell with a shake."
+      },
+      "visual": "close-up, the glass snow globe with a tiny village and church inside, a hand shaking it, white flakes swirling and settling, candlelight glinting on the glass",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "Mais Globule le savait : sa neige était en plastique. Elle rêvait de vraie neige.",
+        "en": "But Flurry knew: her snow was plastic. She dreamed of real snow."
+      },
+      "visual": "close-up, the snow globe resting still, the plastic flakes lying in a thin layer over the tiny roofs, the globe turned toward the window, soft firelight",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Un soir, par la fenêtre, elle vit de gros flocons descendre du ciel.",
+        "en": "One evening, through the window, she saw big flakes drifting down."
+      },
+      "visual": "medium shot, from the mantelpiece, the dark window across the room, big snowflakes drifting down outside under a streetlamp, the fire's glow on the floor",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "« Oh ! » soupira-t-elle. « Comme j'aimerais être là-bas, dehors, moi aussi ! »",
+        "en": "\"Oh!\" she sighed. \"If only I were outside!\""
+      },
+      "visual": "close-up, the snow globe tilted toward the window, falling snowflakes reflected on its glass, candle flames flickering beside it",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Le petit Marius l'entendit. Il la prit délicatement dans ses deux mains.",
+        "en": "Little Max heard. He lifted her gently in both hands."
+      },
+      "visual": "medium shot, a little boy in pajamas standing on tiptoe at the mantelpiece, lifting the snow globe carefully with both hands, firelight on his face",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "Il la posa sur le rebord de la fenêtre, tout contre la vitre.",
+        "en": "He set her on the windowsill, right up against the glass."
+      },
+      "visual": "the boy carries the snow globe across the room and places it on the windowsill, pressing it gently against the cold glass, snow falling outside",
+      "camera": "static camera",
+      "continuity": "chain"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Dehors, la neige tombait. Dedans, Marius secoua tout doucement.",
+        "en": "Outside, snow fell. Inside, Max shook her gently."
+      },
+      "visual": "close-up, the snow globe against the window, the boy's hand giving it a gentle shake, flakes swirling inside while real snowflakes fall behind the glass",
+      "camera": "static camera",
+      "continuity": "chain"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "Et les deux neiges tombèrent ensemble, la grande et la petite, jusqu'au matin.",
+        "en": "And the two snows fell together, big and small, until morning."
+      },
+      "visual": "wide shot, the quiet window at dawn, the snow globe on the sill with its tiny village, thick snow on the sill outside, pale morning light, the boy asleep on the sofa",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 9,
+    "fr": {
+      "title": "Globule, la boule à neige qui rêvait de vraie neige ❄️",
+      "description": "Globule est une boule à neige posée sur la cheminée. Sa neige est en plastique, et elle rêve de la vraie. Un soir, le petit Marius l'entend… ❄️🏠\nUne histoire du soir de Noël, toute douce, pour s'endormir sous la neige.\n\n#shorts #histoirepourenfant #noel #neige #histoiredusoir",
+      "tags": [
+        "histoire pour enfant",
+        "conte de noël",
+        "boule à neige",
+        "neige",
+        "histoire du soir",
+        "hiver",
+        "histoire de noël"
+      ]
+    },
+    "en": {
+      "title": "Flurry, the Snow Globe Who Dreamed of Real Snow ❄️",
+      "description": "Flurry is a snow globe on the mantelpiece. Her snow is plastic, and she dreams of the real thing. One evening, little Max hears her… ❄️🏠\nA soft Christmas bedtime story to fall asleep to while the snow falls.\n\n#shorts #bedtimestory #christmas #snow #kidsstory",
+      "tags": [
+        "bedtime story for kids",
+        "christmas story",
+        "snow globe",
+        "snow",
+        "kids story",
+        "winter",
+        "story for toddlers"
+      ]
+    }
+  }
+}

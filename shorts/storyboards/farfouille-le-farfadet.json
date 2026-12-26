@@ -1,0 +1,130 @@
+{
+  "title": "Farfouille, le farfadet grand comme une noisette",
+  "slug": "farfouille-le-farfadet",
+  "style": "papier-decoupe",
+  "subject": "a tiny forest elf with pointy ears, rosy cheeks and a tall red pointed hat",
+  "narration": {
+    "fr": "Dans une forêt d'automne vivait Farfouille, un farfadet pas plus grand qu'une noisette. Le soir d'Halloween, il vit des enfants frapper aux portes pour des bonbons. « Moi aussi ! » cria-t-il. Mais la première porte était immense. Il frappa de toutes ses forces. Tic, tic. Personne n'entendit. Alors Farfouille grimpa, grimpa, le long du lierre, jusqu'à la sonnette. Il sauta dessus à pieds joints, de toutes ses forces. Ding, dong ! Une grand-mère ouvrit la porte. Elle chercha partout… puis vit le minuscule farfadet. « Oh ! Mon plus petit visiteur ! » Elle lui donna un bonbon tout rond. Farfouille rentra chez lui, son bonbon dans les bras, fier comme un géant.",
+    "en": "In the woods lived Pippin, an elf small as a nut. On Halloween night, he saw children knocking on doors for treats. \"Me too!\" he cried. The door was huge. He knocked with all his might. Tap. Nobody heard. Pippin climbed and climbed the ivy, up to the bell. He jumped on it with both feet, really hard. Ding-dong! A grandma opened up, looked around, and spotted the tiny elf. \"Oh! My smallest visitor!\" She gave him a little round candy. Pippin went home hugging his candy, as proud as a giant."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Dans une forêt d'automne vivait Farfouille, un farfadet pas plus grand qu'une noisette.",
+        "en": "In the woods lived Pippin, an elf small as a nut."
+      },
+      "visual": "wide shot, an autumn forest at dusk with orange and red leaves, giant mushrooms and acorns, the tiny elf standing on a fallen leaf, a village beyond the trees",
+      "camera": "slow pan right",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Le soir d'Halloween, il vit des enfants frapper aux portes pour des bonbons.",
+        "en": "On Halloween night, he saw children knocking on doors for treats."
+      },
+      "visual": "wide shot from the forest edge, the tiny elf peeking from behind an acorn, watching village children in costumes knocking on glowing doors, pumpkins on the steps",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "« Moi aussi ! » cria-t-il. Mais la première porte était immense.",
+        "en": "\"Me too!\" he cried. The door was huge."
+      },
+      "visual": "low angle wide shot, the tiny elf standing at the bottom of an enormous wooden front door, looking up, a doormat and a carved pumpkin towering beside it",
+      "camera": "slow tilt up",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Il frappa de toutes ses forces. Tic, tic. Personne n'entendit.",
+        "en": "He knocked with all his might. Tap. Nobody heard."
+      },
+      "visual": "close-up, the tiny elf knocking on the huge wooden door with both little fists, the wood grain enormous around it, warm porch light",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Alors Farfouille grimpa, grimpa, le long du lierre, jusqu'à la sonnette.",
+        "en": "Pippin climbed and climbed the ivy, up to the bell."
+      },
+      "visual": "medium shot, the tiny elf climbing up green ivy leaves on the wall beside the door toward a round brass doorbell button, porch light",
+      "camera": "slow tilt up",
+      "continuity": "cut"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Il sauta dessus à pieds joints, de toutes ses forces. Ding, dong !",
+        "en": "He jumped on it with both feet, really hard. Ding-dong!"
+      },
+      "visual": "the tiny elf standing on the ivy beside the doorbell and jumping onto the brass button with both feet, a little spark of joy",
+      "camera": "static camera",
+      "continuity": "chain"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "Une grand-mère ouvrit la porte. Elle chercha partout… puis vit le minuscule farfadet.",
+        "en": "A grandma opened up, looked around, and spotted the tiny elf."
+      },
+      "visual": "medium shot, a kind grandmother in a knitted shawl opening the door, looking around puzzled, then bending down toward the doorbell",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "« Oh ! Mon plus petit visiteur ! » Elle lui donna un bonbon tout rond.",
+        "en": "\"Oh! My smallest visitor!\" She gave him a little round candy."
+      },
+      "visual": "close-up, the grandmother smiling and holding out a small round shiny candy to the tiny elf, who opens its arms wide, warm porch light",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "Farfouille rentra chez lui, son bonbon dans les bras, fier comme un géant.",
+        "en": "Pippin went home hugging his candy, as proud as a giant."
+      },
+      "visual": "wide shot, the autumn forest at night under the moon, the tiny elf walking home along a path of fallen leaves, hugging a round candy bigger than its head",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 4,
+    "fr": {
+      "title": "Farfouille, le farfadet grand comme une noisette 🍂",
+      "description": "Farfouille le farfadet est tout petit, pas plus grand qu'une noisette. Le soir d'Halloween, il veut lui aussi frapper aux portes… mais elles sont immenses ! 🍂🍬\nUne histoire d'Halloween pour les petits qui ont de grandes idées.\n\n#shorts #halloween #histoirepourenfant #contedusoir",
+      "tags": [
+        "halloween",
+        "histoire pour enfant",
+        "farfadet",
+        "petit mais malin",
+        "bonbons",
+        "conte du soir"
+      ]
+    },
+    "en": {
+      "title": "Pippin, the Elf as Small as a Nut 🍂",
+      "description": "Pippin the forest elf is tiny, no bigger than a nut. On Halloween night he wants to go trick-or-treating too, but the doors are huge! 🍂🍬\nA cosy Halloween bedtime story for little ones with big ideas.\n\n#shorts #halloween #bedtimestory #kidsstory",
+      "tags": [
+        "halloween story for kids",
+        "elf",
+        "trick or treat",
+        "small but clever",
+        "bedtime story",
+        "kids story"
+      ]
+    }
+  }
+}

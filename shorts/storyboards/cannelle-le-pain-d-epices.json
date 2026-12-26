@@ -1,0 +1,132 @@
+{
+  "title": "Cannelle, le petit bonhomme en pain d'épices",
+  "slug": "cannelle-le-pain-d-epices",
+  "style": "papier-decoupe",
+  "subject": "a small gingerbread man cookie with white icing, two candy buttons and a crooked smile",
+  "narration": {
+    "fr": "Dans la cuisine de Mamie, ça sentait le miel et la cannelle. Une plaque de biscuits sortait du four. Un petit bonhomme en pain d'épices. Cannelle. Mamie décora chaque biscuit. Sur Cannelle, le sucre glissa. Son sourire partit de travers. Cannelle se cacha au fond de la boîte. Qui voudrait d'un biscuit tordu ? Le soir, les enfants choisirent les plus beaux biscuits, bien droits. Puis la petite Rose regarda tout au fond. « Oh ! Celui-là rigole ! » dit-elle en riant. « C'est mon préféré. » Elle lui noua un ruban rouge et l'accrocha au sapin, tout près de l'étoile. Cannelle brilla tout l'hiver, avec son sourire de travers. Le plus joli de tous.",
+    "en": "In Grandma's kitchen, the air smelled of honey and cinnamon. A tray of cookies left the oven. One little gingerbread man. Ginger. Grandma iced every cookie. But Ginger's icing slipped. His smile went crooked. Ginger hid deep in the box. Who wants a crooked cookie? That evening, the children picked the prettiest, straightest cookies. Then little Rosie peeked at the bottom. \"Oh! This one's laughing!\" she said. \"My favorite.\" She tied on a red ribbon and hung him near the star. Ginger shone all winter with his crooked smile. The prettiest of all."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Dans la cuisine de Mamie, ça sentait le miel et la cannelle.",
+        "en": "In Grandma's kitchen, the air smelled of honey and cinnamon."
+      },
+      "visual": "wide shot, a cozy old-fashioned kitchen, a grandmother bending at the oven, jars of honey and cinnamon sticks on the wooden table, warm golden light, steam",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Une plaque de biscuits sortait du four. Un petit bonhomme en pain d'épices. Cannelle.",
+        "en": "A tray of cookies left the oven. One little gingerbread man. Ginger."
+      },
+      "visual": "medium shot, a baking tray of fresh cookies set on the table, the little gingerbread man in the middle, steam rising, the grandmother's hands behind",
+      "camera": "slow pan right",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "Mamie décora chaque biscuit. Sur Cannelle, le sucre glissa. Son sourire partit de travers.",
+        "en": "Grandma iced every cookie. But Ginger's icing slipped. His smile went crooked."
+      },
+      "visual": "close-up, a piping bag drawing white icing on the gingerbread man, the line slipping sideways across his mouth, neatly decorated cookies around him",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Cannelle se cacha au fond de la boîte. Qui voudrait d'un biscuit tordu ?",
+        "en": "Ginger hid deep in the box. Who wants a crooked cookie?"
+      },
+      "visual": "medium shot, an open cookie tin, the gingerbread man tucked in a corner at the very bottom, half hidden under the other cookies, dim light",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Le soir, les enfants choisirent les plus beaux biscuits, bien droits.",
+        "en": "That evening, the children picked the prettiest, straightest cookies."
+      },
+      "visual": "wide shot, a living room in the evening, children gathered around the table reaching into the tin, picking the prettiest cookies, a glowing Christmas tree behind",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Puis la petite Rose regarda tout au fond.",
+        "en": "Then little Rosie peeked at the bottom."
+      },
+      "visual": "medium shot, a little girl with braids leaning over the almost empty tin, peering down at the bottom, candlelight on her face",
+      "camera": "slow tilt down",
+      "continuity": "cut"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "« Oh ! Celui-là rigole ! » dit-elle en riant. « C'est mon préféré. »",
+        "en": "\"Oh! This one's laughing!\" she said. \"My favorite.\""
+      },
+      "visual": "she lifts the gingerbread man out of the tin and holds him up in both hands, her face lighting up with a big smile, candlelight",
+      "camera": "static camera",
+      "continuity": "chain"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Elle lui noua un ruban rouge et l'accrocha au sapin, tout près de l'étoile.",
+        "en": "She tied on a red ribbon and hung him near the star."
+      },
+      "visual": "medium shot, small hands tying a red ribbon on the gingerbread man and hanging him on a high branch of the tree, close to the golden star, lights glowing",
+      "camera": "slow tilt up",
+      "continuity": "cut"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "Cannelle brilla tout l'hiver, avec son sourire de travers. Le plus joli de tous.",
+        "en": "Ginger shone all winter with his crooked smile. The prettiest of all."
+      },
+      "visual": "wide shot, the quiet living room at night, the tree glowing softly, the gingerbread man hanging near the star, snow falling outside the window, everything calm",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 9,
+    "fr": {
+      "title": "Cannelle, le petit bonhomme en pain d'épices 🍪",
+      "description": "Cannelle est un petit bonhomme en pain d'épices au sourire de travers. Il se cache au fond de la boîte : qui voudrait d'un biscuit tordu ? La petite Rose, elle, le trouve parfait. 🍪🎄\nUne histoire du soir de Noël sur la différence.\n\n#shorts #histoirepourenfant #noel #paindepices #histoiredusoir",
+      "tags": [
+        "histoire pour enfant",
+        "conte de noël",
+        "pain d'épices",
+        "histoire du soir",
+        "sapin de noël",
+        "différence",
+        "histoire de noël"
+      ]
+    },
+    "en": {
+      "title": "Ginger, the Little Gingerbread Man 🍪",
+      "description": "Ginger is a little gingerbread man with a crooked smile. He hides at the bottom of the tin: who would want a crooked cookie? Little Rosie thinks he's perfect. 🍪🎄\nA sweet Christmas bedtime story about being different.\n\n#shorts #bedtimestory #christmas #gingerbread #kidsstory",
+      "tags": [
+        "bedtime story for kids",
+        "christmas story",
+        "gingerbread man",
+        "being different",
+        "kids story",
+        "christmas tree",
+        "story for toddlers"
+      ]
+    }
+  }
+}

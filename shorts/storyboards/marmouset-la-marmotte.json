@@ -1,0 +1,131 @@
+{
+  "title": "Marmouset, la marmotte qui voulait voir Halloween",
+  "slug": "marmouset-la-marmotte",
+  "style": "papier-decoupe",
+  "subject": "a chubby little brown marmot with round ears, a cream belly and tiny paws",
+  "narration": {
+    "fr": "Dans la montagne, l'automne arrivait. Les marmottes préparaient leur terrier pour l'hiver. Mais Marmouset ne voulait pas dormir. « D'abord, je veux voir Halloween ! » Elle bâilla. Elle se frotta les yeux. Ses paupières devenaient lourdes, lourdes… Pour rester éveillée, elle compta les étoiles, chanta, et sautilla sur place. Enfin, le soir d'Halloween arriva. Dans la vallée, des lanternes s'allumèrent une à une. Des citrouilles brillaient, des enfants riaient, des petits fantômes couraient partout. « Oh, que c'est beau ! » murmura Marmouset, assise sur son rocher. Elle regarda, regarda… et s'endormit là, le sourire aux lèvres. Sa maman la porta dans le terrier. Et tout l'hiver, Marmouset rêva de lanternes.",
+    "en": "Autumn came to the mountains, and marmots readied their burrows. But Mo wasn't sleepy. \"I want to see Halloween first!\" She yawned and rubbed her eyes. Her eyelids grew heavy… To stay awake, she counted stars, sang, and hopped about. At last, Halloween came. In the valley, lanterns lit one by one. Pumpkins glowed, children laughed, little ghosts ran all around. \"Oh, how pretty!\" whispered Mo, sitting on her rock. She watched and watched, then fell asleep, smiling. Mommy carried her into the burrow. All winter, Mo dreamed of lanterns."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Dans la montagne, l'automne arrivait. Les marmottes préparaient leur terrier pour l'hiver.",
+        "en": "Autumn came to the mountains, and marmots readied their burrows."
+      },
+      "visual": "wide shot, a mountain meadow in autumn with orange grass and grey rocks, snowy peaks behind, marmots carrying dry grass into burrows, golden afternoon light",
+      "camera": "slow pan right",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Mais Marmouset ne voulait pas dormir. « D'abord, je veux voir Halloween ! »",
+        "en": "But Mo wasn't sleepy. \"I want to see Halloween first!\""
+      },
+      "visual": "medium shot, the marmot standing upright on a rock by the burrow entrance, paws on hips, looking stubbornly toward the valley below",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "Elle bâilla. Elle se frotta les yeux. Ses paupières devenaient lourdes, lourdes…",
+        "en": "She yawned and rubbed her eyes. Her eyelids grew heavy…"
+      },
+      "visual": "close-up, the marmot yawning wide and rubbing its sleepy eyes with a tiny paw, evening light fading on the rocks",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Pour rester éveillée, elle compta les étoiles, chanta, et sautilla sur place.",
+        "en": "To stay awake, she counted stars, sang, and hopped about."
+      },
+      "visual": "medium shot, the marmot hopping and singing on its rock under the first evening stars, the mountain sky deep purple",
+      "camera": "slow drift left",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Enfin, le soir d'Halloween arriva. Dans la vallée, des lanternes s'allumèrent une à une.",
+        "en": "At last, Halloween came. In the valley, lanterns lit one by one."
+      },
+      "visual": "wide shot from the mountainside, the dark valley below with a little village, the marmot sitting on its rock in the foreground",
+      "camera": "static camera",
+      "continuity": "flf",
+      "end_visual": "same wide shot, the village below now twinkling with hundreds of glowing orange lanterns and carved pumpkins"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Des citrouilles brillaient, des enfants riaient, des petits fantômes couraient partout.",
+        "en": "Pumpkins glowed, children laughed, little ghosts ran all around."
+      },
+      "visual": "wide shot of the village street on Halloween night, glowing carved pumpkins on doorsteps, laughing children in costumes and little ghost costumes running about",
+      "camera": "slow pan left",
+      "continuity": "cut"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "« Oh, que c'est beau ! » murmura Marmouset, assise sur son rocher.",
+        "en": "\"Oh, how pretty!\" whispered Mo, sitting on her rock."
+      },
+      "visual": "close-up, the marmot sitting on its rock with sparkling eyes and paws clasped together, the warm glow of the village reflected in its eyes",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Elle regarda, regarda… et s'endormit là, le sourire aux lèvres.",
+        "en": "She watched and watched, then fell asleep, smiling."
+      },
+      "visual": "the marmot's eyes slowly closing, its head nodding, curling up into a ball on the rock with a happy smile",
+      "camera": "slow push in",
+      "continuity": "chain"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "Sa maman la porta dans le terrier. Et tout l'hiver, Marmouset rêva de lanternes.",
+        "en": "Mommy carried her into the burrow. All winter, Mo dreamed of lanterns."
+      },
+      "visual": "wide cross-section shot of a cosy burrow under the snowy mountain, the marmot asleep curled up beside its mother, first snowflakes falling outside",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 5,
+    "fr": {
+      "title": "Marmouset, la marmotte qui voulait voir Halloween 🏔️",
+      "description": "L'hiver approche et toutes les marmottes vont dormir. Mais Marmouset refuse : d'abord, elle veut voir Halloween ! Arrivera-t-elle à rester éveillée ? 🏔️🎃\nUne histoire d'Halloween toute douce, parfaite pour s'endormir.\n\n#shorts #halloween #histoirepourenfant #contedusoir",
+      "tags": [
+        "halloween",
+        "histoire pour enfant",
+        "marmotte",
+        "hiver",
+        "histoire pour dormir",
+        "conte du soir"
+      ]
+    },
+    "en": {
+      "title": "Mo the Marmot Wants to See Halloween 🏔️",
+      "description": "Winter is coming and all the marmots are going to sleep. But Mo says no: first, she wants to see Halloween! Can she stay awake long enough? 🏔️🎃\nA gentle Halloween bedtime story, perfect for drifting off.\n\n#shorts #halloween #bedtimestory #kidsstory",
+      "tags": [
+        "halloween story for kids",
+        "marmot",
+        "hibernation",
+        "sleepy story",
+        "bedtime story",
+        "kids story"
+      ]
+    }
+  }
+}

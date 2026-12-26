@@ -1,0 +1,60 @@
+{
+ "id": "ShortsLigne86Supprimer",
+ "name": "Shorts : supprimer la ligne 86 (Nouk le manchot, doublon) (ponctuel)",
+ "active": false,
+ "settings": {
+  "executionOrder": "v1"
+ },
+ "nodes": [
+  {
+   "id": "a1",
+   "name": "Lancer à la main",
+   "type": "n8n-nodes-base.manualTrigger",
+   "typeVersion": 1,
+   "position": [
+    0,
+    0
+   ],
+   "parameters": {}
+  },
+  {
+   "id": "a2",
+   "name": "Supprimer la ligne 86",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    240,
+    0
+   ],
+   "parameters": {
+    "method": "POST",
+    "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/Shorts/data/delete",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "[86]",
+    "options": {}
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "CRED_GRIST",
+     "name": "Grist"
+    }
+   }
+  }
+ ],
+ "connections": {
+  "Lancer à la main": {
+   "main": [
+    [
+     {
+      "node": "Supprimer la ligne 86",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ }
+}

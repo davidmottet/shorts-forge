@@ -1,0 +1,132 @@
+{
+  "title": "Tchou, le petit train sous le sapin",
+  "slug": "tchou-le-petit-train",
+  "style": "papier-decoupe",
+  "subject": "a small red toy train with a round face, big eyes and a brass chimney",
+  "narration": {
+    "fr": "Au pied du grand sapin, un petit train tournait en rond. Tchou. Tchou passait devant les cadeaux, sous les branches, et revenait. Toujours le même tour. « J'aimerais aller plus loin », soupirait-il. « Voir la neige, la montagne, la mer ! » Une nuit, la fenêtre resta ouverte. Tchou sortit sur le rebord. Dehors, le vent sifflait. La neige piquait. Tout était noir, tout était immense. Tchou frissonna. Il fit demi-tour, tout doucement, jusqu'au tapis bien chaud. Au matin, les enfants étaient là. Ils riaient et l'attendaient à chaque tour. « Encore un tour, Tchou ! » Ses rails ne menaient nulle part. Mais chaque tour ramenait les sourires. Et c'était le plus beau voyage.",
+    "en": "Under the big tree, a little train went round. Choo. Past the presents, under the branches, and back. Always the same loop. \"I'd love to go farther,\" he sighed. \"Snow, mountains, sea!\" One night, the window stayed open. Choo rolled out. Outside, the wind howled. Snow stung. Everything was dark and huge. Choo shivered. Back he rolled, to the warm rug. Next morning, the children were there, laughing, waiting at every lap. \"One more lap, Choo!\" His rails led nowhere. Every lap brought smiles. And that was the finest journey."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Au pied du grand sapin, un petit train tournait en rond. Tchou.",
+        "en": "Under the big tree, a little train went round. Choo."
+      },
+      "visual": "wide shot, a cosy living room at night, a tall decorated Christmas tree, a toy train track looping around its base among wrapped presents, warm fairy lights",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Tchou passait devant les cadeaux, sous les branches, et revenait. Toujours le même tour.",
+        "en": "Past the presents, under the branches, and back. Always the same loop."
+      },
+      "visual": "medium shot, the little train rolling along the circular track, passing stacked presents, ducking under low fir branches and coming round again, soft lights",
+      "camera": "slow pan right",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "« J'aimerais aller plus loin », soupirait-il. « Voir la neige, la montagne, la mer ! »",
+        "en": "\"I'd love to go farther,\" he sighed. \"Snow, mountains, sea!\""
+      },
+      "visual": "close-up, the little train stopped by the window, looking out at snowy rooftops and faraway mountains under the moon, its reflection in the glass",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Une nuit, la fenêtre resta ouverte. Tchou sortit sur le rebord.",
+        "en": "One night, the window stayed open. Choo rolled out."
+      },
+      "visual": "medium shot, night, the window left ajar, the little train rolling off the track and climbing onto the windowsill, curtains stirring, cold blue light outside",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Dehors, le vent sifflait. La neige piquait. Tout était noir, tout était immense.",
+        "en": "Outside, the wind howled. Snow stung. Everything was dark and huge."
+      },
+      "visual": "wide shot, from the windowsill, a dark snowy night, wind blowing snow sideways, black trees and huge mountains in the distance, the little train tiny at the edge",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Tchou frissonna. Il fit demi-tour, tout doucement, jusqu'au tapis bien chaud.",
+        "en": "Choo shivered. Back he rolled, to the warm rug."
+      },
+      "visual": "the little train shivers, turns around on the sill and rolls slowly back down onto the warm patterned rug beside the tree, soft lamplight",
+      "camera": "static camera",
+      "continuity": "chain"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "Au matin, les enfants étaient là. Ils riaient et l'attendaient à chaque tour.",
+        "en": "Next morning, the children were there, laughing, waiting at every lap."
+      },
+      "visual": "wide shot, morning, two children in pajamas lying on the rug beside the track, laughing as the little train comes round the tree, bright winter light",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "« Encore un tour, Tchou ! » Ses rails ne menaient nulle part.",
+        "en": "\"One more lap, Choo!\" His rails led nowhere."
+      },
+      "visual": "close-up, the children's hands waving as the train passes, the circular rails looping back under the tree, presents glowing in the lights",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "Mais chaque tour ramenait les sourires. Et c'était le plus beau voyage.",
+        "en": "Every lap brought smiles. And that was the finest journey."
+      },
+      "visual": "wide shot, the living room in the evening, the little train rolling calmly round the tree, the family on the sofa watching with smiles, snow on the window",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 9,
+    "fr": {
+      "title": "Tchou, le petit train sous le sapin 🚂",
+      "description": "Tchou est un petit train qui tourne en rond sous le sapin. Il rêve de voir la neige, la montagne, la mer. Une nuit, la fenêtre reste ouverte… 🚂🎄\nUne histoire du soir de Noël sur le bonheur d'être chez soi.\n\n#shorts #histoirepourenfant #noel #petittrain #histoiredusoir",
+      "tags": [
+        "histoire pour enfant",
+        "conte de noël",
+        "petit train",
+        "sapin de noël",
+        "histoire du soir",
+        "voyage",
+        "histoire de noël"
+      ]
+    },
+    "en": {
+      "title": "Choo, the Little Train Under the Tree 🚂",
+      "description": "Choo is a little toy train going round and round under the Christmas tree. He dreams of snow, mountains and the sea. One night, the window is left open… 🚂🎄\nA gentle Christmas bedtime story about the joy of home.\n\n#shorts #bedtimestory #christmas #toytrain #kidsstory",
+      "tags": [
+        "bedtime story for kids",
+        "christmas story",
+        "toy train",
+        "christmas tree",
+        "kids story",
+        "home",
+        "story for toddlers"
+      ]
+    }
+  }
+}

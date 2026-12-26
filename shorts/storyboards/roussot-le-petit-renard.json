@@ -1,0 +1,130 @@
+{
+  "title": "Roussot, le petit renard qui partageait tout",
+  "slug": "roussot-le-petit-renard",
+  "style": "papier-decoupe",
+  "subject": "a small fluffy orange fox cub with a white-tipped tail and big amber eyes",
+  "narration": {
+    "fr": "Dans la forêt, le soir d'Halloween, les animaux faisaient eux aussi la tournée des terriers. Roussot le petit renard frappa chez l'écureuil. Toc, toc ! Il reçut des noisettes. Chez le blaireau, des mûres. Chez l'ours, une goutte de miel. Son petit panier débordait. Roussot rentrait chez lui, tout content. Mais sur le chemin, il entendit un tout petit bruit. Snif, snif. C'était un bébé lapin, tout seul, avec un panier vide. « Personne ne m'a ouvert. Je suis trop petit pour frapper fort. » Roussot regarda son panier plein, puis le panier vide. Il partagea tout, moitié-moitié. Ils rentrèrent ensemble sous la lune. Deux petits paniers, et deux grands sourires.",
+    "en": "In the forest on Halloween night, the animals went burrow to burrow too. Rusty the fox cub knocked at the squirrel's. Knock, knock! Hazelnuts! From the badger, blackberries. From the bear, some honey. His little basket overflowed. Rusty headed home, happy. On the way, he heard a small sound. Sniff, sniff. It was a lonely bunny with an empty basket. \"Nobody opened for me. I'm too small to knock loud.\" Rusty looked at both baskets, then shared everything, half and half. They walked home in the moonlight. Two baskets, two big smiles."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Dans la forêt, le soir d'Halloween, les animaux faisaient eux aussi la tournée des terriers.",
+        "en": "In the forest on Halloween night, the animals went burrow to burrow too."
+      },
+      "visual": "wide shot, an autumn forest on Halloween night under a full moon, tiny lanterns hanging from branches, small animals walking between burrows and tree hollows",
+      "camera": "slow pan right",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Roussot le petit renard frappa chez l'écureuil. Toc, toc ! Il reçut des noisettes.",
+        "en": "Rusty the fox cub knocked at the squirrel's. Knock, knock! Hazelnuts!"
+      },
+      "visual": "medium shot, the fox cub holding a little wicker basket at a round door in a tree trunk, a squirrel leaning out and dropping hazelnuts into the basket",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "Chez le blaireau, des mûres. Chez l'ours, une goutte de miel.",
+        "en": "From the badger, blackberries. From the bear, some honey."
+      },
+      "visual": "medium shot, the fox cub at a burrow entrance under tree roots, a badger dropping blackberries into its basket while a big brown bear waits nearby with a honey pot",
+      "camera": "slow drift right",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Son petit panier débordait. Roussot rentrait chez lui, tout content.",
+        "en": "His little basket overflowed. Rusty headed home, happy."
+      },
+      "visual": "close-up, the fox cub's overflowing wicker basket full of hazelnuts, blackberries and a little honey pot, its happy face behind, lantern light",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Mais sur le chemin, il entendit un tout petit bruit. Snif, snif.",
+        "en": "On the way, he heard a small sound. Sniff, sniff."
+      },
+      "visual": "wide shot, the fox cub walking home along a moonlit forest path with its full basket, stopping and turning its ears toward a bush",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "C'était un bébé lapin, tout seul, avec un panier vide.",
+        "en": "It was a lonely bunny with an empty basket."
+      },
+      "visual": "medium shot, behind the bush, a tiny grey baby rabbit sitting alone in the fallen leaves with an empty wicker basket, teary-eyed, moonlight",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "« Personne ne m'a ouvert. Je suis trop petit pour frapper fort. »",
+        "en": "\"Nobody opened for me. I'm too small to knock loud.\""
+      },
+      "visual": "close-up, the baby rabbit looking up sadly at the fox cub, its long ears drooping, the empty basket held in its paws",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Roussot regarda son panier plein, puis le panier vide. Il partagea tout, moitié-moitié.",
+        "en": "Rusty looked at both baskets, then shared everything, half and half."
+      },
+      "visual": "medium shot, the fox cub kneeling and pouring half of its hazelnuts and blackberries into the rabbit's empty basket, both smiling",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "Ils rentrèrent ensemble sous la lune. Deux petits paniers, et deux grands sourires.",
+        "en": "They walked home in the moonlight. Two baskets, two big smiles."
+      },
+      "visual": "wide shot, the fox cub and the baby rabbit walking side by side along the moonlit forest path, each carrying a full little basket, lanterns glowing",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 9,
+    "fr": {
+      "title": "Roussot, le petit renard qui partageait tout 🦊",
+      "description": "Le soir d'Halloween, les animaux de la forêt font la tournée des terriers. Roussot le renard rentre avec un panier plein… mais sur le chemin, un petit lapin n'a rien reçu. 🦊🐰\nUne histoire d'Halloween douce sur le partage.\n\n#shorts #halloween #histoirepourenfant #contedusoir",
+      "tags": [
+        "halloween",
+        "histoire pour enfant",
+        "renard",
+        "partage",
+        "animaux de la forêt",
+        "conte du soir"
+      ]
+    },
+    "en": {
+      "title": "Rusty, the Little Fox Who Shared 🦊",
+      "description": "On Halloween night, the forest animals go from burrow to burrow. Rusty the fox cub heads home with a full basket, but on the way, a little bunny got nothing at all. 🦊🐰\nA gentle Halloween bedtime story about sharing.\n\n#shorts #halloween #bedtimestory #kidsstory",
+      "tags": [
+        "halloween story for kids",
+        "fox",
+        "sharing",
+        "forest animals",
+        "bedtime story",
+        "kids story"
+      ]
+    }
+  }
+}

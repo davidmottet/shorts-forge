@@ -1,0 +1,122 @@
+{
+ "title": "Léon, l’escargot qui voulait voir le lever du soleil",
+ "slug": "leon-l-escargot",
+ "style": "papier-decoupe",
+ "subject": "a small green snail with a big orange spiral shell",
+ "narration": {
+  "fr": "Léon était un petit escargot. Il rêvait de voir le lever du soleil depuis le haut de la colline. « Tu es bien trop lent ! » riaient les autres. « Tu n’y arriveras jamais ! » Mais Léon partit quand même. Un pas, puis un autre. Il monta sous la pluie. Il monta sous les étoiles. Parfois, il était fatigué. Mais il ne s’arrêtait jamais. Une nuit, il arriva enfin tout en haut. Il attendit. Et le ciel devint rose, puis orange, puis doré. C’était le plus beau lever de soleil du monde. Peu importe la vitesse. Ce qui compte, c’est de ne jamais s’arrêter.",
+  "en": "Leon was a little snail. He dreamed of seeing the sunrise from the top of the hill. \"You're far too slow!\" the others laughed. \"You'll never make it!\" But Leon set off anyway. One step, then another. He climbed through the rain, and under the stars. Sometimes he was tired. But he never stopped. One night, he reached the top at last. He waited. The sky turned pink, then orange, then gold. The most beautiful sunrise ever. Speed doesn't matter. What matters is never giving up."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Léon était un petit escargot. Il rêvait de voir le lever du soleil depuis le haut de la colline.",
+    "en": "Leon was a little snail. He dreamed of seeing the sunrise from the top of the hill."
+   },
+   "visual": "wide shot, a small snail at the foot of a tall green hill, the hilltop far away against a soft evening sky",
+   "camera": "slow tilt up",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "« Tu es bien trop lent ! » riaient les autres. « Tu n’y arriveras jamais ! »",
+    "en": "\"You're far too slow!\" the others laughed. \"You'll never make it!\""
+   },
+   "visual": "medium shot, a group of beetles, ladybugs and a grasshopper laughing around the little snail on a grassy path",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Mais Léon partit quand même. Un pas, puis un autre.",
+    "en": "But Leon set off anyway. One step, then another."
+   },
+   "visual": "low close-up of the snail starting to climb a narrow grassy path, a thin shiny trail behind it",
+   "camera": "slow drift right",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Il monta sous la pluie. Il monta sous les étoiles.",
+    "en": "He climbed through the rain, and under the stars."
+   },
+   "visual": "medium shot, the snail climbing the hillside path in the rain, grey sky, raindrops on the grass",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same hillside path at night under a clear starry sky, the snail still climbing, grass shining with dew"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Parfois, il était fatigué. Mais il ne s’arrêtait jamais.",
+    "en": "Sometimes he was tired. But he never stopped."
+   },
+   "visual": "close-up of the tired snail pushing slowly over a small pebble, eyes half closed but determined",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Une nuit, il arriva enfin tout en haut. Il attendit.",
+    "en": "One night, he reached the top at last. He waited."
+   },
+   "visual": "wide shot, the tiny snail alone on the round top of the hill at night, a dark valley below, a few stars",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Et le ciel devint rose, puis orange, puis doré. C’était le plus beau lever de soleil du monde.",
+    "en": "The sky turned pink, then orange, then gold. The most beautiful sunrise ever."
+   },
+   "visual": "wide shot, the snail on the hilltop facing a dark blue pre-dawn sky over rolling hills",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same hilltop under a glowing sunrise, the sky pink, orange and gold, the sun rising over the distant hills"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Peu importe la vitesse. Ce qui compte, c’est de ne jamais s’arrêter.",
+    "en": "Speed doesn't matter. What matters is never giving up."
+   },
+   "visual": "medium shot, the snail sitting peacefully on the hilltop in warm golden morning light, the valley bright below",
+   "camera": "slow push in",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 7,
+  "fr": {
+   "title": "Léon, l'escargot qui voulait voir le lever du soleil 🐌",
+   "description": "Léon est un tout petit escargot. Tout le monde se moque de sa lenteur, mais il rêve de voir le lever du soleil en haut de la colline… 🌅\nUne histoire sur la persévérance : ce qui compte, c'est de ne jamais s'arrêter.\n\n#shorts #perseverance #histoirepourenfant #escargot",
+   "tags": [
+    "persévérance",
+    "escargot",
+    "lever du soleil",
+    "conte pour enfant",
+    "confiance en soi",
+    "histoire du soir"
+   ]
+  },
+  "en": {
+   "title": "Leon, the Little Snail Who Wanted to See the Sunrise 🐌",
+   "description": "Leon is a tiny snail. Everyone laughs at how slow he is, but he dreams of seeing the sunrise from the top of the hill… 🌅\nA story about perseverance: what matters is never giving up.\n\n#shorts #bedtimestory #kidsstory #perseverance",
+   "tags": [
+    "bedtime story for kids",
+    "snail story",
+    "perseverance",
+    "never give up",
+    "kids story",
+    "sunrise"
+   ]
+  }
+ }
+}

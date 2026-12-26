@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contes du jour</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#7c3aed">
+<style>
+  :root { color-scheme: light dark; --bg:#f6f7f9; --card:#fff; --fg:#111827; --muted:#6b7280; --line:#e5e7eb; --accent:#7c3aed; --accent-fg:#fff; --ok:#15803d; --warn:#b45309; --ko:#b91c1c; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0f1115; --card:#1a1d24; --fg:#e5e7eb; --muted:#9ca3af; --line:#2a2f3a; --accent:#8b5cf6; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font: 16px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--fg); padding: 16px; padding-bottom: 48px; max-width: 760px; margin-inline: auto; }
+  h1 { font-size: 1.5rem; margin: 8px 0 16px; display:flex; justify-content:space-between; align-items:baseline; gap: 8px; }
+  h1 small { font-size: .9rem; color: var(--muted); font-weight: normal; }
+  h2 { font-size: .95rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; margin: 22px 0 8px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius: 14px; padding: 14px; margin-bottom: 14px; }
+  .row { display:flex; gap:8px; flex-wrap: wrap; align-items:center; }
+  .row > * { flex: 1 1 140px; }
+  label { display:block; color: var(--muted); font-size: .85rem; margin: 10px 0 6px; }
+  input, select, textarea { width:100%; padding: 10px 12px; border:1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--fg); font-size: 1rem; font-family: inherit; }
+  textarea { min-height: 360px; font: 13px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; }
+  button { padding: 11px 14px; border:1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--fg); font-size: .95rem; cursor: pointer; }
+  button.primary { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); font-weight: 600; }
+  button.danger { color: var(--ko); }
+  button:disabled { opacity: .5; cursor: default; }
+  .btns { display:flex; gap:8px; flex-wrap:wrap; margin-top: 12px; }
+  .btns button { flex: 1 1 auto; }
+  #msg { margin: 12px 0; padding: 12px; border-radius: 10px; display:none; white-space: pre-wrap; }
+  #msg.ok { display:block; background: color-mix(in srgb, var(--ok) 15%, transparent); }
+  #msg.err { display:block; background: color-mix(in srgb, var(--ko) 15%, transparent); }
+  .pill { display:inline-block; padding: 2px 9px; border-radius: 999px; font-size: .78rem; background: var(--bg); border:1px solid var(--line); white-space: nowrap; }
+  .pill.on { background: color-mix(in srgb, var(--ok) 18%, transparent); border-color: var(--ok); }
+  .pill.off { background: color-mix(in srgb, var(--warn) 18%, transparent); border-color: var(--warn); }
+  .pill.ko { background: color-mix(in srgb, var(--ko) 18%, transparent); border-color: var(--ko); }
+  .pill.run { background: color-mix(in srgb, var(--accent) 18%, transparent); border-color: var(--accent); }
+  .muted { color: var(--muted); font-size: .88rem; }
+  ul.list { list-style:none; padding:0; margin:0; }
+  ul.list li { padding: 9px 0; border-bottom: 1px solid var(--line); }
+  ul.list li:last-child { border-bottom: 0; }
+  ul.list .t { display:flex; justify-content: space-between; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+  ul.list .t b { font-weight: 600; }
+  .sub { margin-top: 4px; font-size: .9rem; }
+  .ex { cursor: pointer; }
+  .ex:hover b { color: var(--accent); }
+  details > summary { cursor: pointer; color: var(--muted); font-size: .9rem; }
+  .shot { padding: 6px 0; border-top: 1px dashed var(--line); font-size: .9rem; }
+  .shot i { color: var(--muted); }
+  .toggle { display:flex; align-items:center; gap: 10px; }
+  .switch { position: relative; width: 52px; height: 30px; flex: 0 0 52px; }
+  .switch input { opacity:0; width:0; height:0; }
+  .slider { position:absolute; inset:0; background: var(--line); border-radius: 30px; transition: .2s; }
+  .slider:before { content:""; position:absolute; width: 24px; height: 24px; left: 3px; top: 3px; background: #fff; border-radius: 50%; transition: .2s; }
+  .switch input:checked + .slider { background: var(--ok); }
+  .switch input:checked + .slider:before { transform: translateX(22px); }
+  pre { white-space: pre-wrap; font-size: .85rem; background: var(--bg); padding: 8px; border-radius: 8px; }
+</style>
+</head>
+<body>
+<h1>Contes du jour <small id="status">…</small></h1>
+<div id="msg"></div>
+
+<h2>Réglages (lus chaque soir par la tâche du Mac à 19 h 30 ou par n8n à 20 h)</h2>
+<div class="card">
+  <div class="toggle">
+    <label class="switch" style="margin:0"><input type="checkbox" id="active"><span class="slider"></span></label>
+    <div><b id="activeLabel">Actif</b><div class="muted" id="activeHelp"></div></div>
+  </div>
+  <label for="source">Qui écrit les contes du soir</label>
+  <select id="source">
+    <option value="mac">Le Mac : tâche planifiée Claude à 19 h 30 (forfait, sans crédits)</option>
+    <option value="api">forge : n8n + API Claude à 20 h (crédits, ~0,15 $ par conte)</option>
+  </select>
+  <div class="muted" id="sourceHelp"></div>
+  <div class="row">
+    <div><label for="theme">Thème</label><input id="theme" placeholder="Noël, la neige, les animaux de la forêt…"></div>
+    <div style="flex:0 1 120px"><label for="count">Contes par soir</label><input id="count" type="number" min="1" max="10"></div>
+  </div>
+  <div class="row">
+    <div><label for="model">Modèle</label><select id="model"></select></div>
+    <div><label for="effort">Effort (réflexion)</label><select id="effort"></select></div>
+  </div>
+  <label for="notes">Notes</label><input id="notes" placeholder="pour toi">
+  <div class="btns">
+    <button class="primary" onclick="saveConfig()">Enregistrer</button>
+    <button onclick="runNow()" id="runBtn">▶︎ Lancer un lot maintenant</button>
+    <button onclick="tryOne()" id="tryBtn">🧪 Essai d'un conte (sans Grist)</button>
+  </div>
+  <div class="muted" style="margin-top:8px">« Lancer un lot » passe toujours par l'API (secours si le Mac était éteint) : les contes valides vont dans Grist et sont rendus la nuit même (23 h), bilan ntfy. Un essai ne touche pas Grist : il sert à juger le prompt. Coût API : environ 0,15 $ par conte avec Opus.</div>
+</div>
+
+<h2>Lots</h2>
+<div class="card"><ul class="list" id="jobs"><li class="muted">…</li></ul></div>
+
+<h2>Prompt</h2>
+<div class="card">
+  <div class="muted">Garder les marqueurs <code>{{N}}</code> (nombre), <code>{{THEME}}</code> et <code>{{EXCLUS}}</code> (liste automatique des héros déjà faits). Le JSON de sortie est imposé par un schéma : décrire les champs reste utile, leur forme est garantie.</div>
+  <textarea id="prompt" spellcheck="false"></textarea>
+  <div class="muted" id="promptInfo"></div>
+  <div class="btns">
+    <button class="primary" onclick="savePrompt()">Enregistrer le prompt</button>
+    <button onclick="restorePrompt('original')">Remettre l'original</button>
+  </div>
+  <details style="margin-top:10px"><summary>Sauvegardes</summary><ul class="list" id="backups"></ul></details>
+</div>
+
+<h2>Contes produits (API et Mac) <small class="muted" id="exCount"></small></h2>
+<div class="card">
+  <ul class="list" id="examples"><li class="muted">…</li></ul>
+</div>
+
+<h2>Héros déjà faits <small class="muted" id="heroCount"></small></h2>
+<div class="card">
+  <details><summary>Voir la liste (lignes Grist + storyboards écrits à la main + contes produits)</summary>
+  <div id="heroes" class="muted" style="margin-top:8px"></div></details>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+let cfg = null, timer = null;
+
+function msg(text, ok = true) { const m = $('msg'); m.textContent = text; m.className = ok ? 'ok' : 'err'; if (ok) setTimeout(() => { m.className = ''; }, 6000); }
+async function api(path, method = 'GET', body) {
+  const r = await fetch(path, { method, headers: body ? { 'Content-Type': 'application/json' } : {}, body: body ? JSON.stringify(body) : undefined });
+  const t = await r.text(); let j; try { j = JSON.parse(t); } catch (e) { j = { detail: t }; }
+  if (!r.ok) throw new Error(typeof j.detail === 'string' ? j.detail : JSON.stringify(j.detail || j));
+  return j;
+}
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+function fillSelect(id, values, current, labels = {}) {
+  $(id).innerHTML = values.map(v => `<option value="${esc(v)}" ${v === current ? 'selected' : ''}>${esc(labels[v] || v || 'par défaut')}</option>`).join('');
+}
+async function loadConfig() {
+  cfg = await api('/config');
+  $('active').checked = cfg.active; $('theme').value = cfg.theme; $('count').value = cfg.count; $('notes').value = cfg.notes || ''; $('source').value = cfg.source || 'mac';
+  fillSelect('model', cfg.models, cfg.model, { '': 'par défaut (claude-opus-5-5)', 'claude-opus-5-5': 'Opus 5.5 (meilleur, ~0,15 $/conte)', 'claude-sonnet-5-5': 'Sonnet 5.5 (moins cher)' });
+  fillSelect('effort', cfg.efforts, cfg.effort, { '': 'par défaut (high)' });
+  showActive();
+  $('status').textContent = !cfg.active ? 'en pause' : (cfg.source === 'api' ? `prochain lot API à ${cfg.schedule}` : (cfg.today_done ? `contes du Mac déjà faits aujourd'hui` : `tâche du Mac à ${cfg.schedule_mac}`));
+  $('sourceHelp').textContent = cfg.source === 'api' ? 'n8n lance l\'API à 20 h avec le modèle et l\'effort ci-dessous.' : (cfg.import_ready ? 'La tâche planifiée de l\'app Claude sur le Mac écrit les contes à 19 h 30 et les envoie ici (vérification, Grist, ntfy). Mac éteint = rien ce soir : bouton « Lancer » en secours.' : 'Vérificateur indisponible côté site (voir README).');
+}
+function showActive() {
+  const on = $('active').checked;
+  $('activeLabel').textContent = on ? 'Actif : un lot chaque soir à 20 h' : 'En pause : rien ne part le soir';
+  $('activeHelp').textContent = on ? 'Décocher pour mettre en pause (le bouton « Lancer » reste possible).' : 'Cocher puis Enregistrer pour reprendre.';
+}
+$('active').addEventListener('change', showActive);
+$('source').addEventListener('change', () => { $('sourceHelp').textContent = $('source').value === 'api' ? 'Enregistrer pour que n8n lance l\'API à 20 h.' : 'Enregistrer pour que la tâche du Mac écrive les contes à 19 h 30.'; });
+async function saveConfig() {
+  try {
+    await api('/config', 'PUT', { theme: $('theme').value, count: Number($('count').value), active: $('active').checked, source: $('source').value, model: $('model').value, effort: $('effort').value, notes: $('notes').value });
+    await loadConfig(); msg('Réglages enregistrés.');
+  } catch (e) { msg('Erreur : ' + e.message, false); }
+}
+async function runNow() {
+  if (!confirm(`Lancer un lot de ${$('count').value} conte(s) sur « ${$('theme').value} » maintenant ? Les contes valides iront dans Grist et seront rendus cette nuit.`)) return;
+  $('runBtn').disabled = true;
+  try { const r = await api('/run', 'POST', { theme: $('theme').value, count: Number($('count').value) }); msg(r.message); setTimeout(loadJobs, 3000); }
+  catch (e) { msg('Erreur : ' + e.message, false); }
+  $('runBtn').disabled = false;
+}
+async function tryOne() {
+  $('tryBtn').disabled = true;
+  try { const r = await api('/try', 'POST', { theme: $('theme').value, count: 1 }); msg(r.message); setTimeout(loadJobs, 1500); }
+  catch (e) { msg('Erreur : ' + e.message, false); }
+  $('tryBtn').disabled = false;
+}
+
+const KIND = { essai: 'essai', manuel: 'lancé à la main', horaire: '20 h', mac: 'Mac' };
+async function loadJobs() {
+  try {
+    const js = await api('/jobs');
+    if (!js.length) { $('jobs').innerHTML = '<li class="muted">Aucun lot encore.</li>'; return; }
+    let running = false;
+    $('jobs').innerHTML = js.map(j => {
+      running = running || ['queued', 'running'].includes(j.status);
+      const pill = j.status === 'done' ? 'on' : (j.status === 'failed' ? 'ko' : 'run');
+      const st = { done: 'fini', failed: 'échec', running: 'en cours', queued: 'en file' }[j.status] || j.status;
+      const tales = j.tales.map(t => '• ' + esc(t.title)).join('<br>');
+      const rej = j.rejected.map(r => `✗ ${esc(r.title)} <i class="muted">(${esc((r.issues || []).slice(0, 2).join(' ; '))})</i>`).join('<br>');
+      const meta = (j.kind === 'mac' || j.kind === 'manuel') ? (j.status === 'done' ? `${j.tales.length} conte(s) importé(s), forfait${j.note ? ' · ' + esc(j.note) : ''}` : esc(String(j.error || ''))) : (j.status === 'done' ? `${j.rounds} tour(s), ${Math.round((j.seconds || 0) / 60)} min, ${j.cost_usd} $` : (j.error ? esc(String(j.error).slice(0, 200)) : esc((j.log_tail || []).slice(-1)[0] || '')));
+      return `<li><div class="t"><b>${esc(j.title)}</b><span><span class="pill">${KIND[j.kind] || j.kind}</span> <span class="pill ${pill}">${st}</span></span></div>
+        <div class="sub muted">${esc(j.queued)} · ${meta}</div>${tales ? `<div class="sub">${tales}</div>` : ''}${rej ? `<div class="sub">${rej}</div>` : ''}</li>`;
+    }).join('');
+    clearTimeout(timer); if (running) timer = setTimeout(() => { loadJobs(); loadExamples(); }, 20000);
+  } catch (e) { $('jobs').innerHTML = `<li class="muted">Runner injoignable : ${esc(e.message)}</li>`; }
+}
+
+async function loadPrompt() {
+  const p = await api('/prompt');
+  $('prompt').value = p.text; $('promptInfo').textContent = `${p.path} · modifié le ${p.modified}`;
+  $('backups').innerHTML = p.backups.length ? p.backups.map(b => `<li><div class="t"><span>${esc(b.when)} <span class="muted">(${b.size} car.)</span></span><button onclick="restorePrompt('${esc(b.name)}')">Restaurer</button></div></li>`).join('') : '<li class="muted">Aucune sauvegarde (une par enregistrement).</li>';
+}
+async function savePrompt() {
+  try { await api('/prompt', 'PUT', { text: $('prompt').value }); await loadPrompt(); msg('Prompt enregistré : il sert au prochain lot (sauvegarde gardée).'); }
+  catch (e) { msg('Erreur : ' + e.message, false); }
+}
+async function restorePrompt(name) {
+  if (!confirm('Restaurer cette version du prompt ?')) return;
+  try { await api('/prompt/restore', 'POST', { name }); await loadPrompt(); msg('Prompt restauré.'); } catch (e) { msg('Erreur : ' + e.message, false); }
+}
+
+async function loadExamples() {
+  try {
+    const ex = await api('/examples');
+    $('exCount').textContent = ex.length ? `(${ex.length})` : '';
+    if (!ex.length) { $('examples').innerHTML = '<li class="muted">Aucun conte produit encore.</li>'; return; }
+    $('examples').innerHTML = ex.map(e => `<li class="ex" onclick="if(!event.target.closest('.detail')) openExample('${esc(e.date)}','${esc(e.slug)}',this)"><div class="t"><b>${esc(e.title)}</b><span class="muted">${esc(e.date)} · ${e.shots} plans · ${e.words_fr} mots</span></div><div class="detail"></div></li>`).join('');
+  } catch (e) { $('examples').innerHTML = `<li class="muted">${esc(e.message)}</li>`; }
+}
+async function openExample(date, slug, li) {
+  const d = li.querySelector('.detail');
+  if (d.innerHTML) { d.innerHTML = ''; return; }
+  try {
+    const t = await api(`/examples/${date}/${slug}`);
+    d.innerHTML = `<div class="sub"><b>FR</b> ${esc(t.narration.fr)}</div><div class="sub muted"><b>EN</b> ${esc(t.narration.en)}</div>
+      <div class="sub muted">Sujet : ${esc(t.subject)} · YouTube : ${esc(t.youtube?.fr?.title || '')}</div>
+      <details style="margin-top:6px"><summary>${t.shots.length} plans</summary>${t.shots.map(s => `<div class="shot"><b>${s.id}.</b> ${esc(s.narration.fr)}<br><i>${esc(s.visual)} · ${esc(s.camera)} · ${esc(s.continuity)}${s.end_visual ? ' → ' + esc(s.end_visual) : ''}</i></div>`).join('')}</details>`;
+  } catch (e) { d.innerHTML = `<div class="muted">${esc(e.message)}</div>`; }
+}
+async function loadHeroes() {
+  try { const h = await api('/heroes'); $('heroCount').textContent = `(${h.count})`; $('heroes').textContent = h.titles.map(t => t.title).join(' · '); } catch (e) {}
+}
+(async () => { try { await loadConfig(); } catch (e) { msg('Erreur : ' + e.message, false); } loadJobs(); loadPrompt().catch(e => msg('Prompt : ' + e.message, false)); loadExamples(); loadHeroes(); })();
+</script>
+</body>
+</html>

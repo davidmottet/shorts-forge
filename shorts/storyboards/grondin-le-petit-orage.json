@@ -1,0 +1,121 @@
+{
+ "title": "Grondin, le petit orage",
+ "slug": "grondin-le-petit-orage",
+ "style": "papier-decoupe",
+ "subject": "a small dark blue storm cloud with tiny yellow lightning bolts",
+ "narration": {
+  "fr": "Grondin était un petit orage. Il adorait jouer du tambour. Boum ! Badaboum ! Et il faisait des éclairs, comme des feux d'artifice. Mais quand il arrivait, tout le monde courait se cacher. Grondin ne comprenait pas. « Je veux juste jouer ! » Un jour, un arc-en-ciel lui expliqua. « Ton tambour est très fort. Il fait peur à ceux qui ne te connaissent pas. » Alors Grondin joua plus doucement. Et après chaque orage, il laissait l'arc-en-ciel briller. Petit à petit, les enfants comprirent. Le tonnerre, c'est juste la grosse voix de l'orage. À la maison, on est bien à l'abri. Et après l'orage revient toujours le beau temps.",
+  "en": "Grondin was a little thunderstorm. He loved playing his drum. Boom! Ba-da-boom! And he made lightning, like fireworks! But whenever he came, everyone ran to hide. Grondin didn't understand. \"I just want to play!\" One day, a rainbow explained. \"Your drum is very loud. It scares those who don't know you.\" So Grondin drummed softly. After every storm, he let the rainbow shine. Little by little, the children understood. Thunder is just the storm's big voice. At home, we're safe and snug. After the storm, the sun always comes back."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Grondin était un petit orage. Il adorait jouer du tambour. Boum ! Badaboum !",
+    "en": "Grondin was a little thunderstorm. He loved playing his drum. Boom! Ba-da-boom!"
+   },
+   "visual": "wide shot, the small storm cloud rumbling happily above a little village with red roofs",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Et il faisait des éclairs, comme des feux d'artifice.",
+    "en": "And he made lightning, like fireworks!"
+   },
+   "visual": "medium shot, the storm cloud sparkling with tiny yellow lightning bolts like fireworks against a dark sky",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Mais quand il arrivait, tout le monde courait se cacher. Grondin ne comprenait pas. « Je veux juste jouer ! »",
+    "en": "But whenever he came, everyone ran to hide. Grondin didn't understand. \"I just want to play!\""
+   },
+   "visual": "wide shot, a village street, children running into their houses, the storm cloud above looking puzzled",
+   "camera": "slow tilt up",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Un jour, un arc-en-ciel lui expliqua.",
+    "en": "One day, a rainbow explained."
+   },
+   "visual": "medium shot, a gentle rainbow arching next to the small storm cloud, as if talking to it",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "« Ton tambour est très fort. Il fait peur à ceux qui ne te connaissent pas. »",
+    "en": "\"Your drum is very loud. It scares those who don't know you.\""
+   },
+   "visual": "close-up of the storm cloud listening thoughtfully, its lightning bolts quiet",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Alors Grondin joua plus doucement. Et après chaque orage, il laissait l'arc-en-ciel briller.",
+    "en": "So Grondin drummed softly. After every storm, he let the rainbow shine."
+   },
+   "visual": "wide shot, the storm cloud over green hills with soft gentle rain falling",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same green hills under a clearing sky, the small cloud to the side and a bright rainbow shining over the hills"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Petit à petit, les enfants comprirent. Le tonnerre, c'est juste la grosse voix de l'orage.",
+    "en": "Little by little, the children understood. Thunder is just the storm's big voice."
+   },
+   "visual": "medium shot, a child at a window inside a cozy house watching the storm cloud calmly, smiling",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "À la maison, on est bien à l'abri. Et après l'orage revient toujours le beau temps.",
+    "en": "At home, we're safe and snug. After the storm, the sun always comes back."
+   },
+   "visual": "wide shot, a cozy house in the sunshine after the rain, puddles in the garden, a rainbow in the sky",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 6,
+  "fr": {
+   "title": "Grondin, le petit orage 🌩️ Pour les enfants qui ont peur du tonnerre",
+   "description": "Boum ! Badaboum ! Grondin le petit orage veut juste jouer du tambour… mais tout le monde a peur de lui. 🥁⚡\nUne histoire pour rassurer les enfants qui ont peur de l'orage et du tonnerre.\n\n#shorts #peurdelorage #histoirepourenfant #emotions",
+   "tags": [
+    "peur de l'orage",
+    "peur du tonnerre",
+    "rassurer enfant",
+    "émotions enfant",
+    "histoire pour enfant",
+    "conte pour enfant"
+   ]
+  },
+  "en": {
+   "title": "Grondin, the Little Thunderstorm ⛈️",
+   "description": "Grondin is a little thunderstorm who loves to play his big drum… but everyone runs away! A kind rainbow helps him understand. 🌈\nA gentle bedtime story to help little ones feel safe during storms.\n\n#shorts #bedtimestory #kidsstory #thunderstorm",
+   "tags": [
+    "bedtime story for kids",
+    "thunderstorm story",
+    "afraid of thunder",
+    "rainbow",
+    "kids story",
+    "story for toddlers"
+   ]
+  }
+ }
+}

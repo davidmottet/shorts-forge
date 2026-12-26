@@ -1,0 +1,37 @@
+{
+  "id": "ShortsInstallerGrist",
+  "name": "Shorts : installer la table Grist",
+  "nodes": [
+    {"parameters": {}, "name": "Lancer à la main", "type": "n8n-nodes-base.manualTrigger", "typeVersion": 1, "position": [0, 0], "id": "a1000000-0000-4000-8000-000000000001"},
+    {"parameters": {"url": "https://grist.lan.example.com/api/orgs/docs/workspaces", "authentication": "genericCredentialType", "genericAuthType": "httpHeaderAuth", "options": {}},
+     "name": "Espaces de travail", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4.2, "position": [240, 0], "id": "a1000000-0000-4000-8000-000000000002",
+     "credentials": {"httpHeaderAuth": {"id": "CRED_GRIST", "name": "Grist"}}},
+    {"parameters": {"jsCode": "// Premier espace de travail ; document « Shorts » déjà présent ?\nconst ws = $input.all().map(i => i.json);\nif (!ws.length) throw new Error('aucun espace de travail Grist');\nconst w = ws[0];\nconst doc = (w.docs || []).find(d => d.name === 'Shorts');\nreturn [{ json: { workspace: w.id, workspaceName: w.name, docId: doc ? doc.id : null, exists: !!doc } }];"},
+     "name": "Document existant ?", "type": "n8n-nodes-base.code", "typeVersion": 2, "position": [480, 0], "id": "a1000000-0000-4000-8000-000000000003"},
+    {"parameters": {"conditions": {"options": {"caseSensitive": true, "leftValue": "", "typeValidation": "strict", "version": 2}, "conditions": [{"id": "c1", "leftValue": "={{ $json.exists }}", "rightValue": "", "operator": {"type": "boolean", "operation": "true", "singleValue": true}}], "combinator": "and"}, "options": {}},
+     "name": "Existe déjà", "type": "n8n-nodes-base.if", "typeVersion": 2.2, "position": [720, 0], "id": "a1000000-0000-4000-8000-000000000004"},
+    {"parameters": {"method": "POST", "url": "=https://grist.lan.example.com/api/workspaces/{{ $json.workspace }}/docs", "authentication": "genericCredentialType", "genericAuthType": "httpHeaderAuth", "sendBody": true, "specifyBody": "json", "jsonBody": "={{ JSON.stringify({ name: 'Shorts' }) }}", "options": {"response": {"response": {"responseFormat": "text"}}}},
+     "name": "Créer le document", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4.2, "position": [960, 120], "id": "a1000000-0000-4000-8000-000000000005",
+     "credentials": {"httpHeaderAuth": {"id": "CRED_GRIST", "name": "Grist"}}},
+    {"parameters": {"jsCode": "// L'API renvoie l'id du document entre guillemets\nconst raw = String($input.first().json.data || '').trim();\nreturn [{ json: { docId: raw.replace(/^\"|\"$/g, '') } }];"},
+     "name": "Id du document", "type": "n8n-nodes-base.code", "typeVersion": 2, "position": [1200, 120], "id": "a1000000-0000-4000-8000-000000000006"},
+    {"parameters": {"method": "POST", "url": "=https://grist.lan.example.com/api/docs/{{ $json.docId }}/tables", "authentication": "genericCredentialType", "genericAuthType": "httpHeaderAuth", "sendBody": true, "specifyBody": "json",
+      "jsonBody": "={{ JSON.stringify({ tables: [{ id: 'Shorts', columns: [\n  { id: 'Titre',   fields: { label: 'Titre', type: 'Text' } },\n  { id: 'Script',  fields: { label: 'Script', type: 'Text' } },\n  { id: 'Style',   fields: { label: 'Style', type: 'Choice', widgetOptions: JSON.stringify({ choices: ['realiste', 'cartoon-pastel', 'papier-decoupe'] }) } },\n  { id: 'Sujet',   fields: { label: 'Sujet récurrent', type: 'Text' } },\n  { id: 'Pas',     fields: { label: 'Pas Wan', type: 'Int' } },\n  { id: 'Statut',  fields: { label: 'Statut', type: 'Choice', widgetOptions: JSON.stringify({ choices: ['à faire', 'en cours', 'fait', 'échec'] }) } },\n  { id: 'Fichier', fields: { label: 'Fichier', type: 'Text' } },\n  { id: 'Minutes', fields: { label: 'Minutes', type: 'Numeric' } },\n  { id: 'Plans',   fields: { label: 'Plans', type: 'Int' } },\n  { id: 'VRAM_Go', fields: { label: 'VRAM (Go)', type: 'Numeric' } },\n  { id: 'Erreur',  fields: { label: 'Erreur', type: 'Text' } },\n  { id: 'Fait_le', fields: { label: 'Fait le', type: 'DateTime:Europe/Paris' } }\n] }] }) }}", "options": {}},
+     "name": "Créer la table Shorts", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4.2, "position": [1440, 120], "id": "a1000000-0000-4000-8000-000000000007",
+     "credentials": {"httpHeaderAuth": {"id": "CRED_GRIST", "name": "Grist"}}},
+    {"parameters": {"jsCode": "const docId = $('Id du document').first().json.docId;\nreturn [{ json: { docId, url: 'https://grist.lan.example.com/o/docs/' + docId + '/Shorts', created: true } }];"},
+     "name": "Résultat (créé)", "type": "n8n-nodes-base.code", "typeVersion": 2, "position": [1680, 120], "id": "a1000000-0000-4000-8000-000000000008"},
+    {"parameters": {"jsCode": "const d = $input.first().json;\nreturn [{ json: { docId: d.docId, url: 'https://grist.lan.example.com/o/docs/' + d.docId + '/Shorts', created: false } }];"},
+     "name": "Résultat (existant)", "type": "n8n-nodes-base.code", "typeVersion": 2, "position": [960, -120], "id": "a1000000-0000-4000-8000-000000000009"}
+  ],
+  "connections": {
+    "Lancer à la main": {"main": [[{"node": "Espaces de travail", "type": "main", "index": 0}]]},
+    "Espaces de travail": {"main": [[{"node": "Document existant ?", "type": "main", "index": 0}]]},
+    "Document existant ?": {"main": [[{"node": "Existe déjà", "type": "main", "index": 0}]]},
+    "Existe déjà": {"main": [[{"node": "Résultat (existant)", "type": "main", "index": 0}], [{"node": "Créer le document", "type": "main", "index": 0}]]},
+    "Créer le document": {"main": [[{"node": "Id du document", "type": "main", "index": 0}]]},
+    "Id du document": {"main": [[{"node": "Créer la table Shorts", "type": "main", "index": 0}]]},
+    "Créer la table Shorts": {"main": [[{"node": "Résultat (créé)", "type": "main", "index": 0}]]}
+  },
+  "settings": {"executionOrder": "v1", "timezone": "Europe/Paris", "saveManualExecutions": true}
+}

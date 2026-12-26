@@ -1,0 +1,132 @@
+{
+  "title": "Pépin, le petit renne qui avait peur du noir",
+  "slug": "pepin-le-petit-renne",
+  "style": "papier-decoupe",
+  "subject": "a small brown reindeer calf with tiny antlers, big dark eyes and a pink nose",
+  "narration": {
+    "fr": "Tout au nord, dans une étable pleine de paille, vivait un petit renne. Pépin. Pépin avait un grand secret : il avait peur du noir. Or, la nuit de Noël, le traîneau part quand tout est sombre. « Je ne viendrai pas », dit Pépin en tremblant. Les grands rennes le regardèrent, étonnés. Alors la plus vieille renne lui montra le ciel. « Regarde bien. » Pépin leva la tête. Des milliers d'étoiles brillaient, petites lampes accrochées partout. « Le noir n'est jamais tout noir », dit-elle. « Il est plein de lumières. » Pépin respira un grand coup et grimpa dans le traîneau. Il s'envola, tout doucement, au milieu des étoiles. Et il n'avait plus peur du tout.",
+    "en": "Far up north, in a straw-filled barn, lived a little reindeer. Pip. Pip had a secret: the dark scared him. But on Christmas night, the sleigh leaves in the dark. \"I'm not coming,\" said Pip, trembling. The big reindeer looked at him. The oldest reindeer showed him the sky. \"Look closely.\" Pip looked up. Thousands of stars shone like tiny lamps. \"The dark is never all dark. It's full of lights.\" Pip took a big breath and climbed aboard. He flew off gently among the stars. And he wasn't scared anymore."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Tout au nord, dans une étable pleine de paille, vivait un petit renne. Pépin.",
+        "en": "Far up north, in a straw-filled barn, lived a little reindeer. Pip."
+      },
+      "visual": "wide shot, a snowy northern landscape at twilight, a wooden barn glowing warmly from inside, mountains and pine trees behind, snow falling softly",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Pépin avait un grand secret : il avait peur du noir.",
+        "en": "Pip had a secret: the dark scared him."
+      },
+      "visual": "medium shot, inside the barn, the little reindeer curled up in the straw, pulling a blanket over his nose, a lantern throwing long shadows on the wooden walls",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "Or, la nuit de Noël, le traîneau part quand tout est sombre.",
+        "en": "But on Christmas night, the sleigh leaves in the dark."
+      },
+      "visual": "wide shot, outside the barn at night, a big wooden sleigh waiting in the dark snow, large reindeer standing in harness, heavy cloudy sky, lanterns glowing",
+      "camera": "slow pan right",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "« Je ne viendrai pas », dit Pépin en tremblant. Les grands rennes le regardèrent, étonnés.",
+        "en": "\"I'm not coming,\" said Pip, trembling. The big reindeer looked at him."
+      },
+      "visual": "medium shot, the little reindeer standing in the barn doorway, trembling, legs pressed together, the big reindeer turning their heads toward him, warm light behind him",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Alors la plus vieille renne lui montra le ciel. « Regarde bien. »",
+        "en": "The oldest reindeer showed him the sky. \"Look closely.\""
+      },
+      "visual": "medium shot, an old reindeer with a grey muzzle standing beside the little one in the snow, lifting her head toward the sky, snow sparkling under lantern light",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Pépin leva la tête. Des milliers d'étoiles brillaient, petites lampes accrochées partout.",
+        "en": "Pip looked up. Thousands of stars shone like tiny lamps."
+      },
+      "visual": "the little reindeer lifts his head, the clouds drift apart and thousands of stars shine across the night sky like tiny lamps hung everywhere",
+      "camera": "slow tilt up",
+      "continuity": "chain"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "« Le noir n'est jamais tout noir », dit-elle. « Il est plein de lumières. »",
+        "en": "\"The dark is never all dark. It's full of lights.\""
+      },
+      "visual": "close-up, the old reindeer's kind face next to the little one, both looking up, starlight reflected in their big eyes, snowflakes on their fur",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Pépin respira un grand coup et grimpa dans le traîneau.",
+        "en": "Pip took a big breath and climbed aboard."
+      },
+      "visual": "medium shot, the little reindeer taking a deep breath and climbing into the sleigh, a bigger reindeer nudging him up, lanterns glowing on the snow",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "Il s'envola, tout doucement, au milieu des étoiles. Et il n'avait plus peur du tout.",
+        "en": "He flew off gently among the stars. And he wasn't scared anymore."
+      },
+      "visual": "wide shot, the sleigh flying gently across a sky full of stars, over snowy mountains, the little reindeer at the front with his head held high, calm",
+      "camera": "slow drift right",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 9,
+    "fr": {
+      "title": "Pépin, le petit renne qui avait peur du noir 🦌",
+      "description": "Pépin est un petit renne qui a peur du noir. Mais la nuit de Noël, le traîneau part quand tout est sombre. La plus vieille renne va lui montrer un secret dans le ciel. 🦌✨\nUne histoire du soir pour apprivoiser la nuit.\n\n#shorts #histoirepourenfant #noel #renne #histoiredusoir",
+      "tags": [
+        "histoire pour enfant",
+        "conte de noël",
+        "petit renne",
+        "peur du noir",
+        "histoire du soir",
+        "traîneau",
+        "histoire de noël"
+      ]
+    },
+    "en": {
+      "title": "Pip, the Little Reindeer Afraid of the Dark 🦌",
+      "description": "Pip is a little reindeer who is scared of the dark. But on Christmas night, the sleigh leaves when everything is dark. The oldest reindeer shows him a secret in the sky. 🦌✨\nA gentle bedtime story about making friends with the night.\n\n#shorts #bedtimestory #christmas #reindeer #kidsstory",
+      "tags": [
+        "bedtime story for kids",
+        "christmas story",
+        "little reindeer",
+        "afraid of the dark",
+        "kids story",
+        "sleigh",
+        "story for toddlers"
+      ]
+    }
+  }
+}

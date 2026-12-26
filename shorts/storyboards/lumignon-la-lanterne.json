@@ -1,0 +1,131 @@
+{
+  "title": "Lumignon, la lanterne qui avait peur du noir",
+  "slug": "lumignon-la-lanterne",
+  "style": "papier-decoupe",
+  "subject": "a small round orange paper lantern with a soft friendly face and a wire handle",
+  "narration": {
+    "fr": "Dans un vieux grenier dormait une petite lanterne en papier. Elle s'appelait Lumignon. Lumignon avait peur du noir. Sans sa bougie, il tremblait dans son coin. Le soir d'Halloween, un petit garçon le prit pour aller chercher des bonbons. Dehors, la nuit était immense. Les arbres faisaient de grandes ombres. Le garçon serra la main de sa maman. « J'ai un peu peur… » Alors Lumignon comprit : il n'était pas seul à avoir peur. Il prit son courage et brilla de toutes ses forces. Sa lumière dorée éclaira le chemin, les portes, et les sourires des voisins. De retour au grenier, Lumignon n'avait plus peur : il était une lumière.",
+    "en": "In an old attic slept a little paper lantern named Flicker. Flicker was afraid of the dark. Without his candle, he trembled. On Halloween night, a little boy took him along for trick-or-treating. The night was huge. The trees cast long shadows. The boy held his mommy's hand. \"I'm a bit scared…\" Then Flicker understood. He wasn't the only one afraid. He was brave, and shone with all his might. His golden glow lit the path, the doors, and smiling neighbors. Back home, Flicker wasn't afraid anymore. He was a light."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Dans un vieux grenier dormait une petite lanterne en papier. Elle s'appelait Lumignon.",
+        "en": "In an old attic slept a little paper lantern named Flicker."
+      },
+      "visual": "wide shot, a dusty old attic with wooden beams, boxes and an old trunk, the lantern sitting in a dark corner, a thin moonbeam through a round window",
+      "camera": "slow pan right",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Lumignon avait peur du noir. Sans sa bougie, il tremblait dans son coin.",
+        "en": "Flicker was afraid of the dark. Without his candle, he trembled."
+      },
+      "visual": "close-up, the unlit lantern in the dark attic corner, trembling slightly, deep shadows of boxes around it, faint blue moonlight",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "Le soir d'Halloween, un petit garçon le prit pour aller chercher des bonbons.",
+        "en": "On Halloween night, a little boy took him along for trick-or-treating."
+      },
+      "visual": "medium shot, a little boy in a pumpkin costume lifting the lantern from the attic floor, a small candle now glowing inside it",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Dehors, la nuit était immense. Les arbres faisaient de grandes ombres.",
+        "en": "The night was huge. The trees cast long shadows."
+      },
+      "visual": "wide shot, a dark village lane on Halloween night, tall bare trees casting long shadows, the boy and his mother walking small in the distance",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Le garçon serra la main de sa maman. « J'ai un peu peur… »",
+        "en": "The boy held his mommy's hand. \"I'm a bit scared…\""
+      },
+      "visual": "medium shot, the boy in his pumpkin costume holding his mother's hand tightly on the dark lane, looking around nervously, the lantern in his other hand",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Alors Lumignon comprit : il n'était pas seul à avoir peur.",
+        "en": "Then Flicker understood. He wasn't the only one afraid."
+      },
+      "visual": "close-up, the lantern swinging gently in the boy's hand, its small flame flickering, looking up at the boy's worried face",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "Il prit son courage et brilla de toutes ses forces.",
+        "en": "He was brave, and shone with all his might."
+      },
+      "visual": "close-up of the lantern on the dark lane, its glow small and dim, the boy's hand on the handle",
+      "camera": "static camera",
+      "continuity": "flf",
+      "end_visual": "same close-up, the lantern now glowing bright warm gold, its light spreading onto the path and the boy's smiling face"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Sa lumière dorée éclaira le chemin, les portes, et les sourires des voisins.",
+        "en": "His golden glow lit the path, the doors, and smiling neighbors."
+      },
+      "visual": "wide shot, the village lane lit by a golden glow, carved pumpkins on doorsteps, neighbors at open doors smiling and handing out treats to the boy",
+      "camera": "slow pan right",
+      "continuity": "cut"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "De retour au grenier, Lumignon n'avait plus peur : il était une lumière.",
+        "en": "Back home, Flicker wasn't afraid anymore. He was a light."
+      },
+      "visual": "wide shot, the quiet attic at night, the lantern resting by the round window, glowing softly and calmly, stars twinkling outside",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 8,
+    "fr": {
+      "title": "Lumignon, la lanterne qui avait peur du noir 🏮",
+      "description": "Lumignon la petite lanterne a peur du noir. Le soir d'Halloween, un petit garçon l'emmène chercher des bonbons… et c'est lui qui a besoin de sa lumière. 🏮🎃\nUne histoire d'Halloween douce sur le courage et la peur du noir.\n\n#shorts #halloween #histoirepourenfant #peurdunoir",
+      "tags": [
+        "halloween",
+        "histoire pour enfant",
+        "peur du noir",
+        "lanterne",
+        "courage",
+        "conte du soir"
+      ]
+    },
+    "en": {
+      "title": "Flicker, the Lantern Who Was Afraid of the Dark 🏮",
+      "description": "Flicker the little paper lantern is scared of the dark. On Halloween night, a little boy takes him trick-or-treating, and needs his light more than ever. 🏮🎃\nA gentle Halloween bedtime story about courage and fear of the dark.\n\n#shorts #halloween #bedtimestory #kidsstory",
+      "tags": [
+        "halloween story for kids",
+        "afraid of the dark",
+        "lantern",
+        "bedtime story",
+        "courage",
+        "trick or treat"
+      ]
+    }
+  }
+}

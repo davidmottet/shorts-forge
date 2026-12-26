@@ -1,0 +1,11 @@
+{
+  "38": {"class_type": "UnetLoaderGGUF", "inputs": {"unet_name": "flux1-schnell-Q8_0.gguf"}, "_meta": {"title": "Flux schnell Q8_0 (GGUF)"}},
+  "40": {"class_type": "DualCLIPLoader", "inputs": {"clip_name1": "clip_l.safetensors", "clip_name2": "t5xxl_fp8_e4m3fn.safetensors", "type": "flux", "device": "default"}, "_meta": {"title": "CLIP-L + T5 fp8"}},
+  "39": {"class_type": "VAELoader", "inputs": {"vae_name": "ae.safetensors"}, "_meta": {"title": "VAE Flux"}},
+  "27": {"class_type": "EmptySD3LatentImage", "inputs": {"width": 768, "height": 1344, "batch_size": 1}, "_meta": {"title": "Latent 9:16"}},
+  "41": {"class_type": "CLIPTextEncodeFlux", "inputs": {"clip": ["40", 0], "clip_l": "PROMPT", "t5xxl": "PROMPT", "guidance": 3.5}, "_meta": {"title": "Prompt"}},
+  "42": {"class_type": "ConditioningZeroOut", "inputs": {"conditioning": ["41", 0]}, "_meta": {"title": "Négatif (vide)"}},
+  "31": {"class_type": "KSampler", "inputs": {"model": ["38", 0], "seed": 1, "steps": 4, "cfg": 1.0, "sampler_name": "euler", "scheduler": "simple", "positive": ["41", 0], "negative": ["42", 0], "latent_image": ["27", 0], "denoise": 1.0}, "_meta": {"title": "KSampler"}},
+  "8": {"class_type": "VAEDecode", "inputs": {"samples": ["31", 0], "vae": ["39", 0]}, "_meta": {"title": "Décodage"}},
+  "9": {"class_type": "SaveImage", "inputs": {"images": ["8", 0], "filename_prefix": "shorts/flux"}, "_meta": {"title": "Sortie PNG"}}
+}

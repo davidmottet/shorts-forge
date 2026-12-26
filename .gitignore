@@ -1,0 +1,10 @@
+# Secrets : jamais dans le dépôt
+.env
+*.env
+!*.env.example
+
+# Données et caches
+data/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,130 @@
+{
+  "title": "Bulle, le petit dragon qui soufflait des bulles",
+  "slug": "bulle-le-petit-dragon",
+  "style": "papier-decoupe",
+  "subject": "a small round purple baby dragon with tiny wings, a soft belly and big eyes",
+  "narration": {
+    "fr": "Dans une grotte, au-dessus du village, vivait Bulle, un tout petit dragon violet. Le soir d'Halloween, les grands dragons allumaient toutes les citrouilles avec leur feu. Bulle gonfla ses joues, souffla fort… et fit des bulles de savon ! Les grands dragons soupirèrent. « Voyons, un dragon, ça crache du feu ! » Tout triste, Bulle descendit au village et souffla doucement, tout seul. Ses bulles s'envolèrent au-dessus des citrouilles. Et là, quelle surprise ! Chaque bulle se mit à briller, orange et dorée, comme une petite lune. Les enfants dansèrent sous les bulles en riant. « Encore, Bulle, encore ! » Depuis, à chaque Halloween, Bulle fait des bulles de lune pour le village.",
+    "en": "In a cave above the village lived Bubbles, a tiny dragon. On Halloween, the big dragons lit all the pumpkins with fire. Bubbles puffed his cheeks, blew… and out came soap bubbles! The big dragons sighed. \"Now then, a dragon breathes fire!\" Sadly, Bubbles flew to the village and blew alone. His bubbles drifted over the pumpkins. What a surprise! Each bubble lit up orange and gold, like a tiny moon. The children danced under the bubbles, laughing. \"More, Bubbles, more!\" Now, every Halloween, Bubbles blows moon bubbles for the whole village."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Dans une grotte, au-dessus du village, vivait Bulle, un tout petit dragon violet.",
+        "en": "In a cave above the village lived Bubbles, a tiny dragon."
+      },
+      "visual": "wide shot, a rocky hill at dusk above a small village, a cave entrance glowing softly, the baby dragon sitting at the edge looking down at the rooftops",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Le soir d'Halloween, les grands dragons allumaient toutes les citrouilles avec leur feu.",
+        "en": "On Halloween, the big dragons lit all the pumpkins with fire."
+      },
+      "visual": "wide shot of the village square on Halloween night, big friendly dragons breathing small flames to light rows of carved pumpkins, warm orange glow",
+      "camera": "slow pan right",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "Bulle gonfla ses joues, souffla fort… et fit des bulles de savon !",
+        "en": "Bubbles puffed his cheeks, blew… and out came soap bubbles!"
+      },
+      "visual": "medium shot, the baby dragon puffing out its cheeks and blowing, a stream of shiny soap bubbles coming from its mouth instead of fire",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Les grands dragons soupirèrent. « Voyons, un dragon, ça crache du feu ! »",
+        "en": "The big dragons sighed. \"Now then, a dragon breathes fire!\""
+      },
+      "visual": "medium shot, two big dragons looking down at the baby dragon and shaking their heads with a sigh, a flame flickering in a pumpkin beside them",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Tout triste, Bulle descendit au village et souffla doucement, tout seul.",
+        "en": "Sadly, Bubbles flew to the village and blew alone."
+      },
+      "visual": "wide shot, the baby dragon walking alone down a quiet village lane at night, head low, blowing a few soft bubbles, glowing pumpkins on the doorsteps",
+      "camera": "slow drift left",
+      "continuity": "cut"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Ses bulles s'envolèrent au-dessus des citrouilles. Et là, quelle surprise !",
+        "en": "His bubbles drifted over the pumpkins. What a surprise!"
+      },
+      "visual": "the soap bubbles floating up over the glowing carved pumpkins on the doorsteps, catching their warm orange light",
+      "camera": "slow tilt up",
+      "continuity": "chain"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "Chaque bulle se mit à briller, orange et dorée, comme une petite lune.",
+        "en": "Each bubble lit up orange and gold, like a tiny moon."
+      },
+      "visual": "close-up, many round bubbles glowing orange and gold in the night air like little moons, the baby dragon's amazed face behind them",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Les enfants dansèrent sous les bulles en riant. « Encore, Bulle, encore ! »",
+        "en": "The children danced under the bubbles, laughing. \"More, Bubbles, more!\""
+      },
+      "visual": "wide shot, the village square at night, children in costumes laughing and dancing under hundreds of glowing orange bubbles, the baby dragon blowing more",
+      "camera": "slow pan left",
+      "continuity": "cut"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "Depuis, à chaque Halloween, Bulle fait des bulles de lune pour le village.",
+        "en": "Now, every Halloween, Bubbles blows moon bubbles for the whole village."
+      },
+      "visual": "wide shot, the village on Halloween night, glowing pumpkins and floating golden bubbles above the rooftops, the baby dragon smiling at its cave on the hill, calm",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 8,
+    "fr": {
+      "title": "Bulle, le petit dragon qui soufflait des bulles 🐉",
+      "description": "Le soir d'Halloween, les grands dragons allument les citrouilles avec leur feu. Bulle, lui, ne souffle que des bulles de savon… mais elles cachent une jolie surprise. 🐉🫧\nUne histoire d'Halloween magique sur la différence.\n\n#shorts #halloween #histoirepourenfant #contedusoir",
+      "tags": [
+        "halloween",
+        "histoire pour enfant",
+        "dragon",
+        "différence",
+        "bulles",
+        "conte du soir"
+      ]
+    },
+    "en": {
+      "title": "Bubbles, the Little Dragon Who Blew Bubbles 🐉",
+      "description": "On Halloween night, the big dragons light the pumpkins with fire. Little Bubbles can only blow soap bubbles, but they hide a wonderful surprise. 🐉🫧\nA magical Halloween bedtime story about being different.\n\n#shorts #halloween #bedtimestory #kidsstory",
+      "tags": [
+        "halloween story for kids",
+        "baby dragon",
+        "being different",
+        "bubbles",
+        "bedtime story",
+        "kids story"
+      ]
+    }
+  }
+}

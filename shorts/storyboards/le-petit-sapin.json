@@ -1,0 +1,121 @@
+{
+ "title": "Le petit sapin de Noël",
+ "slug": "le-petit-sapin",
+ "style": "papier-decoupe",
+ "subject": "a tiny green fir tree with snow on its branches",
+ "narration": {
+  "fr": "Au milieu de la forêt poussait un tout petit sapin. Autour de lui, les grands sapins touchaient presque le ciel. Le petit sapin, lui, arrivait à peine aux champignons. Quand venait l'hiver, il se sentait bien ordinaire. Un soir, c'était la nuit de Noël. Il se mit à neiger. Les flocons se posèrent sur ses branches, un par un. Comme de petites décorations blanches. Un rouge-gorge vint se poser tout en haut. Comme une étoile. Puis la lune se leva et le fit briller. Dans toute la forêt, c'était le plus joli sapin. Pas besoin d'être grand pour être magique. Joyeux Noël !",
+  "en": "In the middle of the forest grew a tiny fir tree. All around, the tall trees almost touched the sky. The little tree barely reached the mushrooms. When winter came, he felt very plain. One evening, on Christmas Eve, it began to snow. The snowflakes landed on his branches, one by one. Like little white ornaments. A robin landed at the very top. Like a star. Then the moon rose and made him shine. He was the prettiest tree in the forest. You don't need to be big to be magic. Merry Christmas!"
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Au milieu de la forêt poussait un tout petit sapin. Autour de lui, les grands sapins touchaient presque le ciel.",
+    "en": "In the middle of the forest grew a tiny fir tree. All around, the tall trees almost touched the sky."
+   },
+   "visual": "wide shot, a forest of very tall fir trees reaching the sky, one tiny fir tree in the middle on the ground",
+   "camera": "slow tilt up",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Le petit sapin, lui, arrivait à peine aux champignons.",
+    "en": "The little tree barely reached the mushrooms."
+   },
+   "visual": "low close-up of the tiny fir tree next to a few red mushrooms of the same height, moss on the ground",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Quand venait l'hiver, il se sentait bien ordinaire.",
+    "en": "When winter came, he felt very plain."
+   },
+   "visual": "medium shot, the tiny fir tree alone in a grey winter forest, no snow yet, cold pale light",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Un soir, c'était la nuit de Noël. Il se mit à neiger.",
+    "en": "One evening, on Christmas Eve, it began to snow."
+   },
+   "visual": "wide shot, the forest at night, the first snowflakes starting to fall between the dark trees",
+   "camera": "slow tilt down",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Les flocons se posèrent sur ses branches, un par un. Comme de petites décorations blanches.",
+    "en": "The snowflakes landed on his branches, one by one. Like little white ornaments."
+   },
+   "visual": "medium shot, the tiny fir tree at night with just a few snowflakes on its green branches",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same tiny fir tree at night with its branches covered in little white tufts of snow like decorations"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Un rouge-gorge vint se poser tout en haut. Comme une étoile.",
+    "en": "A robin landed at the very top. Like a star."
+   },
+   "visual": "close-up of a small robin with a red breast landing on the very top of the snowy tiny fir tree",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Puis la lune se leva et le fit briller.",
+    "en": "Then the moon rose and made him shine."
+   },
+   "visual": "wide shot, the tiny snow-covered fir tree under a big full moon, the robin on top, the snow sparkling silver",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Dans toute la forêt, c'était le plus joli sapin. Pas besoin d'être grand pour être magique. Joyeux Noël !",
+    "en": "He was the prettiest tree in the forest. You don't need to be big to be magic. Merry Christmas!"
+   },
+   "visual": "wide shot, the whole snowy forest under the moon, the tiny fir tree sparkling in the middle, peaceful",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 7,
+  "fr": {
+   "title": "Le petit sapin de Noël 🎄 Histoire de Noël pour enfant",
+   "description": "Dans la forêt, il y a un tout petit sapin qui se trouve bien ordinaire. Mais la nuit de Noël, il va se passer quelque chose de magique… ❄️✨\nUne histoire de Noël toute douce, à regarder avant de dormir.\n\n#shorts #noel #histoiredenoel #histoirepourenfant",
+   "tags": [
+    "histoire de Noël enfant",
+    "conte de Noël",
+    "sapin de Noël",
+    "histoire du soir",
+    "Noël enfant",
+    "histoire courte enfant"
+   ]
+  },
+  "en": {
+   "title": "The Little Christmas Tree 🎄 A Christmas Story for Kids",
+   "description": "A tiny fir tree feels plain next to the tall trees of the forest… until Christmas Eve brings a little magic. 🎄✨\n\n#shorts #bedtimestory #kidsstory #christmas #christmasstory",
+   "tags": [
+    "christmas story for kids",
+    "bedtime story",
+    "christmas tree",
+    "kids story",
+    "winter story",
+    "story for toddlers"
+   ]
+  }
+ }
+}

@@ -1,0 +1,132 @@
+{
+  "title": "Glisse, la petite luge qui avait peur de la grande colline",
+  "slug": "glisse-la-petite-luge",
+  "style": "papier-decoupe",
+  "subject": "a small red wooden sled with curved runners, two shy eyes and a nervous smile",
+  "narration": {
+    "fr": "Le matin de Noël, sous le sapin, il y avait une petite luge rouge. Glisse. Les enfants l'emportèrent aussitôt tout en haut de la grande colline. De là-haut, la pente paraissait immense. Glisse trembla de tous ses patins. « C'est trop haut ! Je vais tomber ! » pensait-elle très fort. Alors Glisse se cramponna à la neige. Les enfants poussèrent. Rien ne bougea. Une vieille luge en bois arriva près d'elle. « Ferme les yeux. Écoute. » Glisse écouta. Le vent chantait. Les enfants riaient. La neige crissait doucement. Elle lâcha prise. Et elle glissa, glissa, légère comme un oiseau. En bas, les enfants criaient : « Encore ! » Et Glisse remonta, sans trembler.",
+    "en": "On Christmas morning, under the tree, sat a little red sled. Swoosh. The children carried her right up the big hill. Up there, the slope looked huge. Swoosh trembled all over. \"Too high! I'll fall!\" she thought, very hard. So Swoosh clung to the snow. The children pushed. Nothing moved. An old wooden sled came near. \"Close your eyes. Listen.\" Swoosh listened. The wind sang. Children laughed. Snow crunched softly. She let go, and slid, light as a bird. The children shouted, \"Again!\" And up went Swoosh, steady."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Le matin de Noël, sous le sapin, il y avait une petite luge rouge. Glisse.",
+        "en": "On Christmas morning, under the tree, sat a little red sled. Swoosh."
+      },
+      "visual": "wide shot, a living room on Christmas morning, a glowing tree, a small red sled with a ribbon on it under the branches, children in pajamas running in, bright snow light",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Les enfants l'emportèrent aussitôt tout en haut de la grande colline.",
+        "en": "The children carried her right up the big hill."
+      },
+      "visual": "wide shot, a snowy hill above a village, two children in bright coats pulling the little sled up the long slope on a rope, blue sky, bare trees",
+      "camera": "slow tilt up",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "De là-haut, la pente paraissait immense. Glisse trembla de tous ses patins.",
+        "en": "Up there, the slope looked huge. Swoosh trembled all over."
+      },
+      "visual": "medium shot, the top of the hill, the sled at the edge, the steep white slope dropping away below, tiny houses far down, children stamping their boots",
+      "camera": "slow tilt down",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "« C'est trop haut ! Je vais tomber ! » pensait-elle très fort.",
+        "en": "\"Too high! I'll fall!\" she thought, very hard."
+      },
+      "visual": "close-up, the little sled at the edge of the slope, its runners dug deep into the snow, snow dust blowing past, the long drop blurred below",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Alors Glisse se cramponna à la neige. Les enfants poussèrent. Rien ne bougea.",
+        "en": "So Swoosh clung to the snow. The children pushed. Nothing moved."
+      },
+      "visual": "the two children push the sled from behind with all their might, boots slipping, the sled stuck fast in the snow, puffs of breath in the cold air",
+      "camera": "static camera",
+      "continuity": "chain"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Une vieille luge en bois arriva près d'elle. « Ferme les yeux. Écoute. »",
+        "en": "An old wooden sled came near. \"Close your eyes. Listen.\""
+      },
+      "visual": "medium shot, an old weathered wooden sled with worn runners resting in the snow beside the little sled, a grandfather standing behind it, soft winter sun",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "Glisse écouta. Le vent chantait. Les enfants riaient. La neige crissait doucement.",
+        "en": "Swoosh listened. The wind sang. Children laughed. Snow crunched softly."
+      },
+      "visual": "close-up, the little sled on the hilltop with its eyes shut, wind lifting snow crystals around it, children laughing in the background, sunlight sparkling",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Elle lâcha prise. Et elle glissa, glissa, légère comme un oiseau.",
+        "en": "She let go, and slid, light as a bird."
+      },
+      "visual": "wide shot, the little sled flying down the long white slope with a child on board, snow spraying behind, the village rushing closer, bright sun",
+      "camera": "slow tilt down",
+      "continuity": "cut"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "En bas, les enfants criaient : « Encore ! » Et Glisse remonta, sans trembler.",
+        "en": "The children shouted, \"Again!\" And up went Swoosh, steady."
+      },
+      "visual": "wide shot, the bottom of the hill, children cheering and pulling the sled back up the slope, long shadows of late afternoon, the hill calm and golden",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 8,
+    "fr": {
+      "title": "Glisse, la petite luge qui avait peur de la grande colline 🛷",
+      "description": "Glisse est une petite luge rouge trouvée sous le sapin. Mais en haut de la grande colline, la pente lui fait très peur. Une vieille luge en bois va lui souffler un secret. 🛷❄️\nUne histoire du soir de Noël sur le courage.\n\n#shorts #histoirepourenfant #noel #luge #histoiredusoir",
+      "tags": [
+        "histoire pour enfant",
+        "conte de noël",
+        "petite luge",
+        "courage",
+        "histoire du soir",
+        "neige",
+        "histoire de noël"
+      ]
+    },
+    "en": {
+      "title": "Swoosh, the Little Sled Afraid of the Big Hill 🛷",
+      "description": "Swoosh is a little red sled found under the Christmas tree. But at the top of the big hill, the slope scares her. An old wooden sled whispers a secret. 🛷❄️\nA gentle Christmas bedtime story about courage.\n\n#shorts #bedtimestory #christmas #sled #kidsstory",
+      "tags": [
+        "bedtime story for kids",
+        "christmas story",
+        "little sled",
+        "courage",
+        "kids story",
+        "snow",
+        "story for toddlers"
+      ]
+    }
+  }
+}

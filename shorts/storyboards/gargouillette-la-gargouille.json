@@ -1,0 +1,131 @@
+{
+  "title": "Gargouillette, la petite gargouille de pierre",
+  "slug": "gargouillette-la-gargouille",
+  "style": "papier-decoupe",
+  "subject": "a small round grey stone gargoyle with little pointed wings and big kind eyes",
+  "narration": {
+    "fr": "Tout en haut d'une vieille église vivait Gargouillette, une petite gargouille de pierre. Toute l'année, elle regardait la ville sans jamais bouger. Mais la nuit d'Halloween, la magie lui permettait de descendre une seule fois. Gargouillette déplia ses petites ailes de pierre. Crac, crac ! Et elle s'envola. Elle glissa au-dessus des toits, des citrouilles et des enfants déguisés. Un petit garçon déguisé en dragon leva le nez. « Oh ! Une vraie ! » Elle se posa près de lui, et ils jouèrent à cache-cache. Avant le lever du soleil, elle remonta sur sa vieille église. Depuis, si tu regardes bien, Gargouillette a un tout petit sourire de pierre.",
+    "en": "High on an old church sat Gigi, a little stone gargoyle. All year, she watched the town without moving. But on Halloween night, magic let her come down, just once. Gigi unfolded her little stone wings. Crack, crack! Off she flew. She glided over rooftops, pumpkins and children in costumes. A boy dressed as a dragon looked up. \"A real one!\" She landed beside him, and they played hide-and-seek together. Before sunrise, she flew back to her old church. Now, if you look closely, Gigi has a tiny stone smile."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Tout en haut d'une vieille église vivait Gargouillette, une petite gargouille de pierre.",
+        "en": "High on an old church sat Gigi, a little stone gargoyle."
+      },
+      "visual": "wide shot, an old stone church on a town square at night, pointed roofs and a tall bell tower, the gargoyle perched on a high ledge, full moon",
+      "camera": "slow tilt up",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Toute l'année, elle regardait la ville sans jamais bouger.",
+        "en": "All year, she watched the town without moving."
+      },
+      "visual": "medium shot, the gargoyle sitting still on its stone ledge above the town's rooftops and chimneys in bright summer daylight",
+      "camera": "static camera",
+      "continuity": "flf",
+      "end_visual": "same medium shot, the gargoyle still on its ledge, the rooftops below now covered in snow under a grey winter sky"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "Mais la nuit d'Halloween, la magie lui permettait de descendre une seule fois.",
+        "en": "But on Halloween night, magic let her come down, just once."
+      },
+      "visual": "close-up at night, the gargoyle's stone face on the ledge, sparkles of golden magic swirling around it under the full moon",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Gargouillette déplia ses petites ailes de pierre. Crac, crac ! Et elle s'envola.",
+        "en": "Gigi unfolded her little stone wings. Crack, crack! Off she flew."
+      },
+      "visual": "the gargoyle unfolding its small stone wings as tiny bits of dust fall, then lifting off the ledge into the night sky",
+      "camera": "static camera",
+      "continuity": "chain"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Elle glissa au-dessus des toits, des citrouilles et des enfants déguisés.",
+        "en": "She glided over rooftops, pumpkins and children in costumes."
+      },
+      "visual": "wide aerial shot, the gargoyle gliding over moonlit rooftops, glowing carved pumpkins on doorsteps, tiny children in costumes walking in the streets below",
+      "camera": "slow drift right",
+      "continuity": "cut"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Un petit garçon déguisé en dragon leva le nez. « Oh ! Une vraie ! »",
+        "en": "A boy dressed as a dragon looked up. \"A real one!\""
+      },
+      "visual": "medium shot, a little boy in a green dragon costume on the street looking up with wide eyes and pointing at the sky, warm lantern light",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "Elle se posa près de lui, et ils jouèrent à cache-cache.",
+        "en": "She landed beside him, and they played hide-and-seek together."
+      },
+      "visual": "wide shot, the town square at night, the gargoyle and the boy in the dragon costume playing hide-and-seek around a stone fountain and carved pumpkins",
+      "camera": "slow pan left",
+      "continuity": "cut"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Avant le lever du soleil, elle remonta sur sa vieille église.",
+        "en": "Before sunrise, she flew back to her old church."
+      },
+      "visual": "wide shot, the gargoyle flying back toward the church bell tower, the night sky turning pale pink at the horizon just before sunrise",
+      "camera": "slow tilt up",
+      "continuity": "cut"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "Depuis, si tu regardes bien, Gargouillette a un tout petit sourire de pierre.",
+        "en": "Now, if you look closely, Gigi has a tiny stone smile."
+      },
+      "visual": "close-up, the gargoyle back on its stone ledge in soft morning light, perfectly still, a tiny gentle smile on its stone face",
+      "camera": "slow push in",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 5,
+    "fr": {
+      "title": "Gargouillette, la petite gargouille de pierre 🦇",
+      "description": "Toute l'année, Gargouillette regarde la ville depuis le toit de son église, sans bouger. Mais la nuit d'Halloween, la magie lui permet de descendre jouer. 🌕🎃\nUne histoire d'Halloween magique et sans peur, pour les petits.\n\n#shorts #halloween #histoirepourenfant #contedusoir",
+      "tags": [
+        "halloween",
+        "histoire pour enfant",
+        "gargouille",
+        "magie",
+        "conte du soir",
+        "halloween enfant"
+      ]
+    },
+    "en": {
+      "title": "Gigi, the Little Stone Gargoyle 🦇",
+      "description": "All year long, Gigi the little gargoyle watches the town from her church roof without moving. But on Halloween night, magic lets her come down to play. 🌕🎃\nA magical, not-scary Halloween bedtime story for little ones.\n\n#shorts #halloween #bedtimestory #kidsstory",
+      "tags": [
+        "halloween story for kids",
+        "gargoyle",
+        "magic",
+        "bedtime story",
+        "not scary halloween",
+        "kids story"
+      ]
+    }
+  }
+}

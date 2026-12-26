@@ -1,0 +1,132 @@
+{
+  "title": "Crapotin, le crapaud à la toute petite voix",
+  "slug": "crapotin-le-crapaud",
+  "style": "papier-decoupe",
+  "subject": "a small plump brown toad with bumpy skin, golden eyes and a wide smile",
+  "narration": {
+    "fr": "Au bord d'une mare vivait Crapotin, un tout petit crapaud. Chaque nuit d'Halloween, les crapauds chantaient pour la lune. « Croâ, croâ ! » Mais Crapotin, lui, ne faisait qu'un tout petit « Cri ». Les autres rigolaient. Alors, il se cacha sous une feuille de nénuphar, tout honteux. Cette nuit-là, des nuages couvrirent la lune. Les crapauds chantèrent plus fort. Rien. Le vieux crapaud soupira. « Il manque une note. Une toute petite note. » Crapotin sortit de sa cachette, prit son courage et chanta : « Cri ! » Tous ensemble, les voix grandes et petites firent une chanson parfaite. Les nuages s'ouvrirent. Et la lune brilla, juste pour la petite voix de Crapotin.",
+    "en": "By a pond lived Bumpy, a tiny toad. Each Halloween night, the toads sang to the moon. \"Croak!\" But Bumpy could only make a tiny \"Peep.\" The others giggled. So he hid under a lily pad, feeling silly. That night, clouds hid the moon. The toads sang louder. Nothing. The old toad sighed. \"A note is missing. A tiny one.\" Bumpy crept out, took a deep breath and sang: \"Peep!\" Together, big voices and small made a perfect song. The clouds parted. And the moon shone, just for Bumpy's little voice."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Au bord d'une mare vivait Crapotin, un tout petit crapaud.",
+        "en": "By a pond lived Bumpy, a tiny toad."
+      },
+      "visual": "wide shot, a quiet pond at night surrounded by reeds and cattails, a big full moon reflected in the water, the toad sitting on a mossy stone",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Chaque nuit d'Halloween, les crapauds chantaient pour la lune. « Croâ, croâ ! »",
+        "en": "Each Halloween night, the toads sang to the moon. \"Croak!\""
+      },
+      "visual": "wide shot, a row of big toads on lily pads singing with puffed throats toward the full moon, carved pumpkins glowing on the bank",
+      "camera": "slow pan right",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "Mais Crapotin, lui, ne faisait qu'un tout petit « Cri ». Les autres rigolaient.",
+        "en": "But Bumpy could only make a tiny \"Peep.\" The others giggled."
+      },
+      "visual": "medium shot, the small toad on its stone opening its mouth to sing, the big toads around it laughing, moonlight on the water",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Alors, il se cacha sous une feuille de nénuphar, tout honteux.",
+        "en": "So he hid under a lily pad, feeling silly."
+      },
+      "visual": "close-up, the small toad hiding under a large green lily pad, only its golden eyes peeking out, ripples on the dark water",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Cette nuit-là, des nuages couvrirent la lune. Les crapauds chantèrent plus fort. Rien.",
+        "en": "That night, clouds hid the moon. The toads sang louder. Nothing."
+      },
+      "visual": "wide shot, the pond under a bright full moon, the big toads singing on their lily pads",
+      "camera": "static camera",
+      "continuity": "flf",
+      "end_visual": "same wide shot, thick grey clouds now covering the moon, the pond dark, the toads still singing with puffed throats"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Le vieux crapaud soupira. « Il manque une note. Une toute petite note. »",
+        "en": "The old toad sighed. \"A note is missing. A tiny one.\""
+      },
+      "visual": "medium shot, an old wrinkled toad with tiny round spectacles on a lily pad, sighing and looking toward the small toad's hiding place, dim light",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "Crapotin sortit de sa cachette, prit son courage et chanta : « Cri ! »",
+        "en": "Bumpy crept out, took a deep breath and sang: \"Peep!\""
+      },
+      "visual": "medium shot, the small toad climbing out from under the lily pad onto it, chest puffed up bravely, singing with its eyes closed",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Tous ensemble, les voix grandes et petites firent une chanson parfaite. Les nuages s'ouvrirent.",
+        "en": "Together, big voices and small made a perfect song. The clouds parted."
+      },
+      "visual": "wide shot, all the toads big and small singing together on the dark pond under thick grey clouds",
+      "camera": "static camera",
+      "continuity": "flf",
+      "end_visual": "same wide shot, the clouds parted and the full moon shining bright again, silver light spreading over the pond and the singing toads"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "Et la lune brilla, juste pour la petite voix de Crapotin.",
+        "en": "And the moon shone, just for Bumpy's little voice."
+      },
+      "visual": "close-up, the small toad smiling on its lily pad bathed in silver moonlight, the full moon reflected in the calm water behind it",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 8,
+    "fr": {
+      "title": "Crapotin, le crapaud à la toute petite voix 🐸",
+      "description": "Chaque nuit d'Halloween, les crapauds chantent pour la lune. Crapotin, lui, n'a qu'une toute petite voix… mais sans elle, la chanson n'est pas complète. 🐸🌕\nUne histoire d'Halloween douce sur la confiance en soi.\n\n#shorts #halloween #histoirepourenfant #contedusoir",
+      "tags": [
+        "halloween",
+        "histoire pour enfant",
+        "crapaud",
+        "confiance en soi",
+        "lune",
+        "conte du soir"
+      ]
+    },
+    "en": {
+      "title": "Bumpy, the Toad With the Tiny Voice 🐸",
+      "description": "Every Halloween night, the toads sing to the moon. Bumpy only has a tiny voice, but without it, the song is never complete. 🐸🌕\nA gentle Halloween bedtime story about believing in yourself.\n\n#shorts #halloween #bedtimestory #kidsstory",
+      "tags": [
+        "halloween story for kids",
+        "toad",
+        "self confidence",
+        "moon",
+        "bedtime story",
+        "kids story"
+      ]
+    }
+  }
+}

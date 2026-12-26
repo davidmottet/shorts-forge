@@ -1,0 +1,120 @@
+{
+ "title": "Le petit Carré qui ne savait pas rouler",
+ "slug": "le-petit-carre",
+ "style": "papier-decoupe",
+ "subject": "simple colorful paper shapes: a blue square, a red triangle and a yellow circle",
+ "narration": {
+  "fr": "Au pays des formes, il y avait le Rond, le Triangle et un petit Carré. Le Rond savait rouler. Il roulait partout, très vite. « J'aimerais rouler moi aussi », dit le petit Carré. Il essaya. Poc. Poc. Poc. Il roulait très mal ! Le Triangle, lui, était pointu, comme le toit d'une maison. Le Carré se sentait nul. Puis un jour, il eut une idée. Il se posa bien droit sur un de ses côtés. Le Triangle monta sur lui. Et le Rond se plaça au-dessus, comme un soleil. Ensemble, ils formaient… une maison ! Chacun a sa forme. Et chaque forme a son talent. Rond, triangle, carré : tu les reconnais ?",
+  "en": "In the land of shapes lived Circle, Triangle, and a little Square. Circle could roll. He rolled everywhere, very fast. \"I wish I could roll too,\" said little Square. He tried. Bonk. Bonk. Bonk. He rolled very badly! Triangle was pointy, like the roof of a house. Square felt useless. Then one day, he had an idea. He stood up straight on one of his sides. Triangle climbed on top. And Circle sat above them, like a sun. Together, they made… a house! Every shape is different. And every shape has a talent. Circle, triangle, square: can you name them?"
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Au pays des formes, il y avait le Rond, le Triangle et un petit Carré.",
+    "en": "In the land of shapes lived Circle, Triangle, and a little Square."
+   },
+   "visual": "wide shot, a colorful land of simple hills and paths, the blue square, the red triangle and the yellow circle standing side by side",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Le Rond savait rouler. Il roulait partout, très vite.",
+    "en": "Circle could roll. He rolled everywhere, very fast."
+   },
+   "visual": "medium shot, the yellow circle rolling fast along a winding path across the hills",
+   "camera": "slow pan right",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "« J'aimerais rouler moi aussi », dit le petit Carré. Il essaya. Poc. Poc. Poc. Il roulait très mal !",
+    "en": "\"I wish I could roll too,\" said little Square. He tried. Bonk. Bonk. Bonk. He rolled very badly!"
+   },
+   "visual": "medium shot, the blue square tumbling clumsily over its corners along the path, bumping",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Le Triangle, lui, était pointu, comme le toit d'une maison.",
+    "en": "Triangle was pointy, like the roof of a house."
+   },
+   "visual": "close-up of the red triangle standing on its base, its sharp point up like a roof",
+   "camera": "slow tilt up",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Le Carré se sentait nul. Puis un jour, il eut une idée.",
+    "en": "Square felt useless. Then one day, he had an idea."
+   },
+   "visual": "close-up of the blue square alone on the path, sad at first, then brightening with an idea",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Il se posa bien droit sur un de ses côtés. Le Triangle monta sur lui.",
+    "en": "He stood up straight on one of his sides. Triangle climbed on top."
+   },
+   "visual": "medium shot, the blue square standing straight on one side, the red triangle sitting on top of it like a roof",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Et le Rond se plaça au-dessus, comme un soleil. Ensemble, ils formaient… une maison !",
+    "en": "And Circle sat above them, like a sun. Together, they made… a house!"
+   },
+   "visual": "the yellow circle rises above the square and the triangle like a sun, the three shapes together now looking like a little house",
+   "camera": "slow tilt up",
+   "continuity": "chain"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Chacun a sa forme. Et chaque forme a son talent. Rond, triangle, carré : tu les reconnais ?",
+    "en": "Every shape is different. And every shape has a talent. Circle, triangle, square: can you name them?"
+   },
+   "visual": "wide shot, a little house made of the blue square and the red triangle roof with the yellow circle shining above like a sun, on a green hill",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 8,
+  "fr": {
+   "title": "Le petit Carré qui ne savait pas rouler 🟦 Apprendre les formes",
+   "description": "Le Rond roule, le Triangle est pointu… et le petit Carré, à quoi sert-il ? Il va découvrir son talent caché ! 🏠\nUne histoire pour apprendre les formes en maternelle et comprendre que chacun a sa place.\n\n#shorts #apprendrelesformes #maternelle #histoirepourenfant",
+   "tags": [
+    "apprendre les formes",
+    "formes géométriques enfant",
+    "maternelle",
+    "carré rond triangle",
+    "éveil tout-petit",
+    "histoire pour enfant"
+   ]
+  },
+  "en": {
+   "title": "The Little Square Who Couldn't Roll 🟦🔺🟡",
+   "description": "Little Square wishes he could roll like Circle. But together with his friends, he discovers his own special talent! 🏠\nA fun story to learn shapes.\n\n#shorts #kidsstory #learnshapes #toddlerlearning #preschool",
+   "tags": [
+    "learn shapes for kids",
+    "shapes story",
+    "circle triangle square",
+    "kids story",
+    "preschool learning",
+    "toddler learning"
+   ]
+  }
+ }
+}

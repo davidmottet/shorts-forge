@@ -1,0 +1,278 @@
+{
+  "id": "ShortsPublieLangues",
+  "name": "Shorts : publication par langue dans Grist (ponctuel)",
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "nodes": [
+    {
+      "name": "Lancer à la main",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "name": "Colonnes actuelles",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        220,
+        0
+      ],
+      "parameters": {
+        "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/Shorts/columns",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {}
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "CRED_GRIST",
+          "name": "Grist"
+        }
+      }
+    },
+    {
+      "name": "Quoi ajouter ?",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        0
+      ],
+      "parameters": {
+        "jsCode": "// Colonnes par langue (idempotent) : Publié = langues en ligne sur YouTube ; YouTube anglais rempli par Shorts de la nuit\nconst cols = $input.first().json.columns || [];\nconst have = new Set(cols.map(c => c.id));\nconst wanted = [\n  { id: 'Publie', fields: { label: 'Publié', type: 'ChoiceList', widgetOptions: JSON.stringify({ choices: ['fr', 'en'] }) } },\n  { id: 'YT_Titre_en', fields: { label: 'YouTube en – titre', type: 'Text' } },\n  { id: 'YT_Description_en', fields: { label: 'YouTube en – description', type: 'Text' } },\n  { id: 'YT_Tags_en', fields: { label: 'YouTube en – tags', type: 'Text' } },\n  { id: 'Publier_le_en', fields: { label: 'Publier le (en)', type: 'Date' } },\n];\nconst missing = wanted.filter(c => !have.has(c.id));\nreturn [{ json: { missing, createBody: { columns: missing } } }];"
+      }
+    },
+    {
+      "name": "Colonnes manquantes ?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        660,
+        0
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "c",
+              "leftValue": "={{ $json.missing.length > 0 }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "name": "Créer les colonnes",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        880,
+        -100
+      ],
+      "parameters": {
+        "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/Shorts/columns",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {},
+        "method": "POST",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.createBody) }}"
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "CRED_GRIST",
+          "name": "Grist"
+        }
+      }
+    },
+    {
+      "name": "Lire les lignes",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1100,
+        0
+      ],
+      "parameters": {
+        "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/Shorts/records",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {}
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "CRED_GRIST",
+          "name": "Grist"
+        }
+      }
+    },
+    {
+      "name": "Lignes à migrer",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1320,
+        0
+      ],
+      "parameters": {
+        "jsCode": "// Statut « publié » -> Statut « fait » (état de fabrication) et Publié = fr (la version française est en ligne)\nconst recs = $input.first().json.records || [];\nconst records = recs.filter(r => (r.fields || {}).Statut === 'publié').map(r => {\n  const p = Array.isArray(r.fields.Publie) ? r.fields.Publie.slice(1) : [];\n  if (!p.includes('fr')) p.push('fr');\n  return { id: r.id, fields: { Statut: 'fait', Publie: ['L', ...p] } };\n});\nreturn [{ json: { n: records.length, body: { records } } }];"
+      }
+    },
+    {
+      "name": "Migrer",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1540,
+        0
+      ],
+      "parameters": {
+        "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/Shorts/records",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {},
+        "method": "PATCH",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.body) }}"
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "CRED_GRIST",
+          "name": "Grist"
+        }
+      }
+    },
+    {
+      "name": "Résultat",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1760,
+        0
+      ],
+      "parameters": {
+        "jsCode": "return [{ json: { colonnes_ajoutees: $('Quoi ajouter ?').first().json.missing.map(c => c.id), lignes_migrees: $('Lignes à migrer').first().json.n } }];"
+      }
+    }
+  ],
+  "connections": {
+    "Lancer à la main": {
+      "main": [
+        [
+          {
+            "node": "Colonnes actuelles",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Colonnes actuelles": {
+      "main": [
+        [
+          {
+            "node": "Quoi ajouter ?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Quoi ajouter ?": {
+      "main": [
+        [
+          {
+            "node": "Colonnes manquantes ?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Colonnes manquantes ?": {
+      "main": [
+        [
+          {
+            "node": "Créer les colonnes",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Lire les lignes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Créer les colonnes": {
+      "main": [
+        [
+          {
+            "node": "Lire les lignes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lire les lignes": {
+      "main": [
+        [
+          {
+            "node": "Lignes à migrer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lignes à migrer": {
+      "main": [
+        [
+          {
+            "node": "Migrer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Migrer": {
+      "main": [
+        [
+          {
+            "node": "Résultat",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

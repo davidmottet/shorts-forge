@@ -1,0 +1,120 @@
+{
+ "title": "Pirouette, l’araignée artiste",
+ "slug": "pirouette-l-araignee",
+ "style": "cartoon-pastel",
+ "subject": "a tiny cute purple spider with big round eyes and a little smile",
+ "narration": {
+  "fr": "Dans le jardin vivait une toute petite araignée. Elle s’appelait Pirouette. Pirouette n’aimait pas faire des toiles comme les autres. Elle préférait inventer des formes : un cœur, une étoile, une maison ! Les autres araignées se moquaient. « Une toile, c’est rond, voyons ! » Le soir d’Halloween, les enfants décorèrent le jardin. Pirouette eut une idée. Toute la nuit, elle tissa, et tissa. Au matin, une immense toile en forme de citrouille souriante brillait au soleil. Tout le monde applaudit. Et toi, quelle forme tu aurais tissée ?",
+  "en": "In the garden lived a tiny spider named Pirouette. Pirouette didn't like making webs like the others. She liked to invent shapes: a heart, a star, a house! The other spiders laughed. \"A web is round, silly!\" On Halloween night, the children decorated the garden. Pirouette had an idea. All night long, she spun and spun. In the morning, a giant smiling pumpkin web sparkled in the sun. Everyone clapped. And you, what shape would you spin?"
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Dans le jardin vivait une toute petite araignée. Elle s’appelait Pirouette.",
+    "en": "In the garden lived a tiny spider named Pirouette."
+   },
+   "visual": "wide shot, an autumn garden with a pumpkin and a wooden fence, the tiny spider on a leaf",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Pirouette n’aimait pas faire des toiles comme les autres.",
+    "en": "Pirouette didn't like making webs like the others."
+   },
+   "visual": "medium shot, a classic round spider web on a fence, the tiny spider looking at it, bored",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Elle préférait inventer des formes : un cœur, une étoile, une maison !",
+    "en": "She liked to invent shapes: a heart, a star, a house!"
+   },
+   "visual": "close-up, a spider web shaped like a heart, glistening with dew drops",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Les autres araignées se moquaient. « Une toile, c’est rond, voyons ! »",
+    "en": "The other spiders laughed. \"A web is round, silly!\""
+   },
+   "visual": "medium shot, three bigger spiders laughing on a branch",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Le soir d’Halloween, les enfants décorèrent le jardin.",
+    "en": "On Halloween night, the children decorated the garden."
+   },
+   "visual": "wide shot, children in costumes placing pumpkins and lanterns in the garden at dusk",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Pirouette eut une idée. Toute la nuit, elle tissa, et tissa.",
+    "en": "Pirouette had an idea. All night long, she spun and spun."
+   },
+   "visual": "medium shot, the tiny spider weaving quickly between two branches under the moon",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Au matin, une immense toile en forme de citrouille souriante brillait au soleil.",
+    "en": "In the morning, a giant smiling pumpkin web sparkled in the sun."
+   },
+   "visual": "wide shot, a big spider web shaped like a smiling pumpkin face between two trees, glistening dew, morning sun",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Tout le monde applaudit. Et toi, quelle forme tu aurais tissée ?",
+    "en": "Everyone clapped. And you, what shape would you spin?"
+   },
+   "visual": "close-up, the tiny spider proud in the center of the pumpkin-shaped web, children clapping in the background",
+   "camera": "static camera",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 7,
+  "fr": {
+   "title": "Pirouette, l'araignée artiste 🕷️",
+   "description": "Pirouette ne veut pas faire des toiles rondes comme les autres : elle tisse des cœurs, des étoiles… et une surprise pour Halloween ! 🎃\nUne histoire sur la créativité et la différence.\n\n#shorts #halloween #araignee #histoirepourenfant",
+   "tags": [
+    "araignée",
+    "halloween enfant",
+    "créativité",
+    "formes",
+    "conte pour enfant",
+    "histoire courte enfant"
+   ]
+  },
+  "en": {
+   "title": "Pirouette, the Artist Spider 🕷️",
+   "description": "Pirouette is a little spider who doesn't want to spin round webs like everyone else. On Halloween night, her big idea surprises the whole garden! 🎃\nA sweet Halloween bedtime story about creativity and being yourself.\n\n#shorts #bedtimestory #kidsstory #halloween #spider",
+   "tags": [
+    "halloween story for kids",
+    "spider story",
+    "bedtime story",
+    "creativity",
+    "kids story",
+    "halloween for toddlers"
+   ]
+  }
+ }
+}

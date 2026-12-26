@@ -1,0 +1,121 @@
+{
+ "title": "Gluglu, le chaudron des couleurs",
+ "slug": "gluglu-le-chaudron",
+ "style": "cartoon-pastel",
+ "subject": "a small round black cauldron with big friendly eyes and a happy smile",
+ "narration": {
+  "fr": "Voici Gluglu, le petit chaudron magique. Aujourd’hui, il mélange les couleurs ! Un peu de bleu, et un peu de jaune. Gluglu, gluglu, ça fait du vert ! Maintenant, du rouge et du jaune. Gluglu, gluglu, ça fait de l’orange, comme une citrouille ! Et du rouge avec du bleu ? Gluglu, gluglu, ça fait du violet, comme le chapeau de la sorcière ! Vert, orange, violet : les couleurs d’Halloween ! Et toi, quelle couleur tu vas inventer ?",
+  "en": "Here is Gluglu, the little magic cauldron. Today, he's mixing colors! A little blue, and a little yellow. Glug, glug, that makes green! Now some red and some yellow. Glug, glug, that makes orange, like a pumpkin! And red with blue? Glug, glug, that makes purple, like the witch's hat! Green, orange, purple: the colors of Halloween! And you, what color will you make?"
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Voici Gluglu, le petit chaudron magique. Aujourd’hui, il mélange les couleurs !",
+    "en": "Here is Gluglu, the little magic cauldron. Today, he's mixing colors!"
+   },
+   "visual": "wide shot, a witch kitchen with the small cauldron on a table among colorful bottles",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Un peu de bleu, et un peu de jaune.",
+    "en": "A little blue, and a little yellow."
+   },
+   "visual": "close-up, a blue drop and a yellow drop falling into the small cauldron",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Gluglu, gluglu, ça fait du vert !",
+    "en": "Glug, glug, that makes green!"
+   },
+   "visual": "close-up, the small cauldron with swirling blue and yellow liquid",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same small cauldron full of bright green bubbling liquid"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Maintenant, du rouge et du jaune.",
+    "en": "Now some red and some yellow."
+   },
+   "visual": "close-up, a red drop and a yellow drop falling into the small cauldron",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Gluglu, gluglu, ça fait de l’orange, comme une citrouille !",
+    "en": "Glug, glug, that makes orange, like a pumpkin!"
+   },
+   "visual": "close-up, the small cauldron full of bright orange liquid next to a pumpkin",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Et du rouge avec du bleu ?",
+    "en": "And red with blue?"
+   },
+   "visual": "close-up, a red drop and a blue drop falling into the small cauldron",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Gluglu, gluglu, ça fait du violet, comme le chapeau de la sorcière !",
+    "en": "Glug, glug, that makes purple, like the witch's hat!"
+   },
+   "visual": "close-up, the small cauldron full of purple liquid, a purple witch hat beside it",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Vert, orange, violet : les couleurs d’Halloween ! Et toi, quelle couleur tu vas inventer ?",
+    "en": "Green, orange, purple: the colors of Halloween! And you, what color will you make?"
+   },
+   "visual": "wide shot, the small cauldron with green, orange and purple bubbles floating above it",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 8,
+  "fr": {
+   "title": "Gluglu, le chaudron des couleurs 🎨 Mélanger les couleurs",
+   "description": "Bleu + jaune = ? Rouge + jaune = ? Mélange les couleurs avec Gluglu, le petit chaudron magique d'Halloween ! 🟢🟠🟣\nUne histoire pour apprendre les couleurs secondaires en s'amusant.\n\n#shorts #halloween #apprendrelescouleurs #maternelle",
+   "tags": [
+    "apprendre les couleurs",
+    "mélanger les couleurs",
+    "halloween enfant",
+    "maternelle",
+    "éveil tout-petit",
+    "chaudron"
+   ]
+  },
+  "en": {
+   "title": "Gluglu the Color Cauldron 🎨 Mixing Colors",
+   "description": "Gluglu the little magic cauldron mixes colors: blue and yellow, red and yellow, red and blue… What do they make? 💚🧡💜\nA fun Halloween story to learn color mixing.\n\n#shorts #kidsstory #halloween #colorsforkids #toddlers",
+   "tags": [
+    "color mixing for kids",
+    "learn colors",
+    "halloween for toddlers",
+    "magic cauldron",
+    "kids learning",
+    "kids story"
+   ]
+  }
+ }
+}

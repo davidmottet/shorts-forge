@@ -1,0 +1,121 @@
+{
+ "title": "Zip, le petit balai qui voulait voler",
+ "slug": "zip-le-petit-balai",
+ "style": "cartoon-pastel",
+ "subject": "a small magic wooden broom with a red ribbon and big friendly eyes",
+ "narration": {
+  "fr": "Dans la cabane de la sorcière, il y avait un petit balai. Il s’appelait Zip. Tous les soirs, il regardait les grands balais s’envoler vers la lune. Zip essayait aussi. Il sautait, il sautait, mais il retombait toujours. Le soir d’Halloween, un petit chaton se retrouva coincé en haut d’un arbre. Personne ne pouvait l’attraper. Alors Zip ferma les yeux, et il y crut très fort. Il s’envola ! Tout doucement, jusqu’en haut de l’arbre. Le chaton grimpa sur son dos, et ils redescendirent ensemble. Zip savait voler, maintenant. Il lui fallait juste une bonne raison !",
+  "en": "In the witch's cabin, there was a little broom. His name was Zip. Every evening, he watched the big brooms fly off toward the moon. Zip tried too. He jumped and jumped, but always fell down. On Halloween night, a little kitten got stuck high up a tree. No one could reach it. So Zip closed his eyes and believed very hard. He flew! Gently, all the way up the tree. The kitten climbed on his back, and down they went. Now Zip could fly. He just needed a good reason!"
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Dans la cabane de la sorcière, il y avait un petit balai. Il s’appelait Zip.",
+    "en": "In the witch's cabin, there was a little broom. His name was Zip."
+   },
+   "visual": "wide shot, a cozy witch hut interior, the small broom leaning in a corner",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Tous les soirs, il regardait les grands balais s’envoler vers la lune.",
+    "en": "Every evening, he watched the big brooms fly off toward the moon."
+   },
+   "visual": "medium shot, the small broom at a window watching witches on brooms flying toward the full moon",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Zip essayait aussi. Il sautait, il sautait, mais il retombait toujours.",
+    "en": "Zip tried too. He jumped and jumped, but always fell down."
+   },
+   "visual": "medium shot, the small broom jumping on the wooden floor, a little dust cloud",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Le soir d’Halloween, un petit chaton se retrouva coincé en haut d’un arbre.",
+    "en": "On Halloween night, a little kitten got stuck high up a tree."
+   },
+   "visual": "medium shot, a small orange kitten stuck on a high branch at night",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Personne ne pouvait l’attraper. Alors Zip ferma les yeux, et il y crut très fort.",
+    "en": "No one could reach it. So Zip closed his eyes and believed very hard."
+   },
+   "visual": "close-up, the small broom with its eyes closed at the foot of a tree",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same small broom glowing with golden sparkles, floating above the ground"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Il s’envola ! Tout doucement, jusqu’en haut de l’arbre.",
+    "en": "He flew! Gently, all the way up the tree."
+   },
+   "visual": "medium shot, the small broom flying up along a tree trunk toward the kitten",
+   "camera": "slow tilt up",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Le chaton grimpa sur son dos, et ils redescendirent ensemble.",
+    "en": "The kitten climbed on his back, and down they went."
+   },
+   "visual": "medium shot, the orange kitten sitting on the small broom, gently flying down",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Zip savait voler, maintenant. Il lui fallait juste une bonne raison !",
+    "en": "Now Zip could fly. He just needed a good reason!"
+   },
+   "visual": "wide shot, the small broom and the kitten flying in front of the full moon",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 8,
+  "fr": {
+   "title": "Zip, le petit balai qui voulait voler 🧹",
+   "description": "Zip saute, saute… mais il n'arrive pas à voler. Jusqu'au soir d'Halloween, où un petit chaton a besoin de lui ! 🐱🌕\nUne histoire sur la confiance en soi et l'entraide.\n\n#shorts #halloween #balaimagique #histoirepourenfant",
+   "tags": [
+    "balai magique",
+    "halloween enfant",
+    "confiance en soi",
+    "entraide",
+    "conte pour enfant",
+    "histoire courte enfant"
+   ]
+  },
+  "en": {
+   "title": "Zip, the Little Broom Who Wanted to Fly 🧹",
+   "description": "Zip is a little broom who dreams of flying to the moon like the big brooms. On Halloween night, a kitten in trouble gives him the best reason to try… 🐱🌕\nA sweet Halloween bedtime story about believing in yourself.\n\n#shorts #bedtimestory #kidsstory #halloween #witch",
+   "tags": [
+    "halloween story for kids",
+    "witch broom story",
+    "believe in yourself",
+    "bedtime story",
+    "kitten story",
+    "kids story"
+   ]
+  }
+ }
+}

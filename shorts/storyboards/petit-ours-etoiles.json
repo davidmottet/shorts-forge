@@ -1,0 +1,121 @@
+{
+ "title": "Petit Ours compte les étoiles",
+ "slug": "petit-ours-etoiles",
+ "style": "papier-decoupe",
+ "subject": "a small round brown bear cub with soft fur and a light tan muzzle",
+ "narration": {
+  "fr": "C'était l'heure de dormir. Mais Petit Ours n'avait pas sommeil du tout. Il était allongé à l'entrée de sa grotte. Il entendait le hibou. Il voyait les lucioles. « Compte les étoiles », lui murmura maman ourse. Alors Petit Ours leva les yeux vers le ciel. Compte avec lui ! Une étoile… Deux étoiles… Trois étoiles… Ses yeux devenaient lourds. Quatre étoiles… Il bâilla un grand coup. Cinq étoiles… Petit Ours ferma les yeux. Dans le ciel, les étoiles brillaient tout doucement pour lui. Et la lune veillait sur son sommeil. Toi aussi, ferme les yeux. Bonne nuit, Petit Ours. Bonne nuit, toi.",
+  "en": "It was bedtime. But Little Bear wasn't sleepy at all. He lay at the mouth of his cave. He heard the owl. He saw the fireflies. \"Count the stars,\" Mama Bear whispered. So Little Bear looked up at the sky. Count with him! One star… Two stars… Three stars… His eyes grew heavy. Four stars… He gave a big yawn. Five stars… Little Bear closed his eyes. In the sky, the stars twinkled softly for him. And the moon watched over his sleep. You close your eyes too. Good night, Little Bear. Good night, you."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "C'était l'heure de dormir. Mais Petit Ours n'avait pas sommeil du tout.",
+    "en": "It was bedtime. But Little Bear wasn't sleepy at all."
+   },
+   "visual": "wide shot, a quiet forest at night, the entrance of a cave at the foot of a hill, the bear cub awake at the entrance",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Il était allongé à l'entrée de sa grotte. Il entendait le hibou. Il voyait les lucioles.",
+    "en": "He lay at the mouth of his cave. He heard the owl. He saw the fireflies."
+   },
+   "visual": "medium shot, the bear cub lying at the cave entrance, an owl on a nearby branch, small fireflies glowing in the dark",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "« Compte les étoiles », lui murmura maman ourse.",
+    "en": "\"Count the stars,\" Mama Bear whispered."
+   },
+   "visual": "medium shot, a big mother bear leaning gently over the bear cub at the cave entrance, tender",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Alors Petit Ours leva les yeux vers le ciel. Compte avec lui !",
+    "en": "So Little Bear looked up at the sky. Count with him!"
+   },
+   "visual": "close-up of the bear cub looking up at the sky, soft starlight on its face",
+   "camera": "slow tilt up",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Une étoile… Deux étoiles… Trois étoiles… Ses yeux devenaient lourds.",
+    "en": "One star… Two stars… Three stars… His eyes grew heavy."
+   },
+   "visual": "a dark night sky above the treetops with only one small star shining",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same night sky above the treetops filled with many bright twinkling stars"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Quatre étoiles… Il bâilla un grand coup. Cinq étoiles… Petit Ours ferma les yeux.",
+    "en": "Four stars… He gave a big yawn. Five stars… Little Bear closed his eyes."
+   },
+   "visual": "close-up of the bear cub yawning widely, its eyes slowly closing",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Dans le ciel, les étoiles brillaient tout doucement pour lui. Et la lune veillait sur son sommeil.",
+    "en": "In the sky, the stars twinkled softly for him. And the moon watched over his sleep."
+   },
+   "visual": "wide shot, the bear cub asleep at the cave entrance under a sky full of stars and a crescent moon, peaceful",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Toi aussi, ferme les yeux. Bonne nuit, Petit Ours. Bonne nuit, toi.",
+    "en": "You close your eyes too. Good night, Little Bear. Good night, you."
+   },
+   "visual": "the camera keeps pulling back, the small cave and the sleeping cub under the huge starry sky",
+   "camera": "slow pull back",
+   "continuity": "chain"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 7,
+  "fr": {
+   "title": "Petit Ours compte les étoiles 🧸 Histoire pour s'endormir",
+   "description": "Petit Ours n'a pas sommeil… Alors il compte les étoiles. Une, deux, trois… Compte avec lui, et laisse le sommeil venir tout doucement. 🌙✨\nUne histoire très calme pour accompagner le coucher des tout-petits.\n\n#shorts #histoiredusoir #bonnenuit #histoirepourenfant",
+   "tags": [
+    "histoire pour s'endormir",
+    "histoire du soir",
+    "compter les étoiles",
+    "apprendre à compter",
+    "bonne nuit",
+    "berceuse enfant"
+   ]
+  },
+  "en": {
+   "title": "Little Bear Counts the Stars 🧸 A Story to Fall Asleep",
+   "description": "Little Bear isn't sleepy at all… so Mama Bear has an idea. Count the stars with him and drift off to sleep. 🧸✨\n\n#shorts #bedtimestory #kidsstory #sleepstory",
+   "tags": [
+    "bedtime story for kids",
+    "sleep story",
+    "counting stars",
+    "little bear",
+    "story to fall asleep",
+    "kids story"
+   ]
+  }
+ }
+}

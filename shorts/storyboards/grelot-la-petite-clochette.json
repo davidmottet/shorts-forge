@@ -1,0 +1,123 @@
+{
+  "title": "Grelot, la petite clochette qui ne sonnait plus",
+  "slug": "grelot-la-petite-clochette",
+  "style": "papier-decoupe",
+  "subject": "a small golden sleigh bell with a red ribbon, tiny eyes and a shy smile",
+  "narration": {
+    "fr": "Sur la place du village, un grand sapin brillait de mille lumières. Tout en haut se balançait Grelot, une petite clochette dorée. Le vent la faisait chanter. Ding, ding ! Mais une nuit, la neige tomba, tomba, et la recouvrit tout entière. Grelot ne sonnait plus. Elle avait froid et se sentait toute seule. Au matin, un rouge-gorge se posa près d'elle et tapota la neige avec son bec. Puis une petite fille souffla dessus, fort, très fort. La neige s'envola en poussière blanche. Le vent revint. Ding, ding ! Grelot chantait de nouveau, encore plus clair qu'avant. Et toute la place s'arrêta pour l'écouter. Noël pouvait enfin commencer.",
+    "en": "In the village square, a tall tree glowed with lights. Up top swung Jingle, a little golden bell. The wind made her sing. Ding, ding! One night, the snow fell and fell, and buried her. Jingle couldn't ring anymore. She was cold and all alone. At dawn, a robin landed beside her and pecked at the snow. Then a little girl blew hard. The snow flew off like white dust. The wind came back. Ding, ding! Jingle sang, clearer than ever. The whole square stopped to listen. Christmas could begin."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Sur la place du village, un grand sapin brillait de mille lumières.",
+        "en": "In the village square, a tall tree glowed with lights."
+      },
+      "visual": "wide shot, a village square at dusk, a tall decorated fir tree glowing with warm lights, snowy rooftops and small houses around, a few people walking in the snow",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Tout en haut se balançait Grelot, une petite clochette dorée. Le vent la faisait chanter. Ding, ding !",
+        "en": "Up top swung Jingle, a little golden bell. The wind made her sing. Ding, ding!"
+      },
+      "visual": "close-up, the little golden bell at the very top of the tree swaying in the wind, strings of lights below, deep blue evening sky with the first stars",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "Mais une nuit, la neige tomba, tomba, et la recouvrit tout entière.",
+        "en": "One night, the snow fell and fell, and buried her."
+      },
+      "visual": "medium shot, the top of the tree at night, snow falling thickly, the little bell on its branch slowly disappearing under a white blanket, cold blue moonlight",
+      "camera": "static camera",
+      "continuity": "flf",
+      "end_visual": "medium shot, the same treetop at night, the bell completely covered by a thick white lump of snow, snow still falling softly, no wind, cold blue moonlight"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Grelot ne sonnait plus. Elle avait froid et se sentait toute seule.",
+        "en": "Jingle couldn't ring anymore. She was cold and all alone."
+      },
+      "visual": "close-up, the snow-covered bell on its branch, only a tiny glint of gold showing under the snow, pale moonlight, nothing moves, empty square far below",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Au matin, un rouge-gorge se posa près d'elle et tapota la neige avec son bec.",
+        "en": "At dawn, a robin landed beside her and pecked at the snow."
+      },
+      "visual": "medium shot, early morning light, a small robin landing on the snowy branch next to the buried bell and pecking at the snow, little flakes dropping away",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Puis une petite fille souffla dessus, fort, très fort. La neige s'envola en poussière blanche.",
+        "en": "Then a little girl blew hard. The snow flew off like white dust."
+      },
+      "visual": "medium shot, the robin hops aside as a little girl in a bobble hat, sitting on her father's shoulders, leans close and blows hard, snow bursting off the bell in a white puff",
+      "camera": "static camera",
+      "continuity": "chain"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "Le vent revint. Ding, ding ! Grelot chantait de nouveau, encore plus clair qu'avant.",
+        "en": "The wind came back. Ding, ding! Jingle sang, clearer than ever."
+      },
+      "visual": "close-up, the golden bell shining clean again and swinging in the wind, tiny sparkles of light around it, bright morning sun on the snowy branches",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Et toute la place s'arrêta pour l'écouter. Noël pouvait enfin commencer.",
+        "en": "The whole square stopped to listen. Christmas could begin."
+      },
+      "visual": "wide shot, the whole village square in the morning, people standing still and looking up at the tree, children pointing, soft sunlight on fresh snow, calm",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 1,
+    "fr": {
+      "title": "Grelot, la petite clochette qui ne sonnait plus 🔔",
+      "description": "Grelot est une petite clochette dorée, tout en haut du sapin du village. Une nuit, la neige la recouvre et elle ne sonne plus. Un rouge-gorge et une petite fille vont l'aider. 🔔❄️\nUne histoire du soir de Noël, douce et pleine de lumière.\n\n#shorts #histoirepourenfant #noel #histoiredusoir #conte",
+      "tags": [
+        "histoire pour enfant",
+        "conte de noël",
+        "clochette",
+        "histoire du soir",
+        "sapin de noël",
+        "histoire de noël",
+        "conte du soir"
+      ]
+    },
+    "en": {
+      "title": "Jingle, the Little Bell That Lost Her Ring 🔔",
+      "description": "Jingle is a little golden bell at the very top of the village tree. One night, snow covers her up and she can't ring anymore. A robin and a little girl come to help. 🔔❄️\nA gentle Christmas bedtime story full of light.\n\n#shorts #bedtimestory #christmas #kidsstory #christmasstory",
+      "tags": [
+        "bedtime story for kids",
+        "christmas story",
+        "little bell",
+        "christmas tree",
+        "kids story",
+        "story for toddlers",
+        "christmas bedtime story"
+      ]
+    }
+  }
+}

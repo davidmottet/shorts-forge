@@ -1,0 +1,123 @@
+{
+  "title": "Moussa, le petit dromadaire qui attendait la pluie",
+  "slug": "moussa-le-petit-dromadaire",
+  "style": "papier-decoupe",
+  "subject": "a small sandy-brown baby dromedary with one fluffy hump, long eyelashes and big eyes",
+  "narration": {
+    "fr": "Dans le grand désert, le sable était chaud et le ciel toujours bleu. Moussa, le petit dromadaire, n'avait jamais vu la pluie. Jamais. « C'est quoi, la pluie ? » demandait-il. « De l'eau qui tombe du ciel », disait sa maman. Moussa regardait le ciel tous les jours. Rien ne tombait. Un matin, un gros nuage gris arriva au-dessus des dunes. Plic. Ploc. Une goutte sur son nez. Puis deux. Puis mille ! Moussa dansa sous la pluie, la bouche grande ouverte. C'était frais, c'était doux ! Le soir, le désert sentait la terre mouillée. Moussa s'endormit heureux, la tête pleine de pluie.",
+    "en": "In the desert, the sand was hot, the sky always blue. Moussa, the little camel, had never seen rain. Never. \"What is rain?\" he asked. \"Water falling from the sky,\" said Mommy. Moussa watched the sky every day. Nothing fell. One morning, a grey cloud came over the dunes. Drip. Drop. A drop on his nose. Then thousands! Moussa danced in the rain, mouth wide open. Cool and soft! That night, the desert smelled of wet earth. Moussa fell asleep, dreaming of rain."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Dans le grand désert, le sable était chaud et le ciel toujours bleu.",
+        "en": "In the desert, the sand was hot, the sky always blue."
+      },
+      "visual": "wide shot, golden sand dunes stretching to the horizon under a cloudless deep blue sky, a few palm trees far away, harsh bright sunlight",
+      "camera": "slow pan right",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Moussa, le petit dromadaire, n'avait jamais vu la pluie. Jamais.",
+        "en": "Moussa, the little camel, had never seen rain. Never."
+      },
+      "visual": "medium shot, the small camel standing on a dune, looking up at the empty blue sky, bright sun and heat shimmer",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "« C'est quoi, la pluie ? » demandait-il. « De l'eau qui tombe du ciel », disait sa maman.",
+        "en": "\"What is rain?\" he asked. \"Water falling from the sky,\" said Mommy."
+      },
+      "visual": "medium shot, a tall adult camel mother standing beside the small camel, both looking at the sky, the mother's head tilted upward, warm afternoon light",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Moussa regardait le ciel tous les jours. Rien ne tombait.",
+        "en": "Moussa watched the sky every day. Nothing fell."
+      },
+      "visual": "wide shot, the small camel sitting alone on a dune top gazing at the empty sky, long shadows across the sand, late afternoon",
+      "camera": "slow tilt up",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Un matin, un gros nuage gris arriva au-dessus des dunes.",
+        "en": "One morning, a grey cloud came over the dunes."
+      },
+      "visual": "wide shot, the small camel on a dune under a clear morning sky, a big dark grey cloud drifting in from the horizon",
+      "camera": "static camera",
+      "continuity": "flf",
+      "end_visual": "the same dune under a heavy grey cloud filling the sky, the light dim, the small camel looking up at it"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Plic. Ploc. Une goutte sur son nez. Puis deux. Puis mille !",
+        "en": "Drip. Drop. A drop on his nose. Then thousands!"
+      },
+      "visual": "close-up, the small camel's face as the first raindrops land on its nose, surprised wide eyes, drops multiplying, grey sky behind",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "Moussa dansa sous la pluie, la bouche grande ouverte. C'était frais, c'était doux !",
+        "en": "Moussa danced in the rain, mouth wide open. Cool and soft!"
+      },
+      "visual": "medium shot, the small camel prancing and dancing in heavy rain on the sand, mouth open to the sky, splashes around its feet",
+      "camera": "slow drift left",
+      "continuity": "cut"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Le soir, le désert sentait la terre mouillée. Moussa s'endormit heureux, la tête pleine de pluie.",
+        "en": "That night, the desert smelled of wet earth. Moussa fell asleep, dreaming of rain."
+      },
+      "visual": "wide shot, the desert at dusk after the rain, dark wet sand and puddles reflecting an orange and purple sky, the small camel lying asleep beside its mother",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 7,
+    "fr": {
+      "title": "Moussa, le petit dromadaire qui attendait la pluie 🐪",
+      "description": "Dans le désert, Moussa n'a jamais vu la pluie. Il regarde le ciel tous les jours… jusqu'au matin où un gros nuage gris arrive. 🐪🌧️\nUne histoire du soir sur la patience et l'émerveillement.\n\n#shorts #histoirepourenfant #dromadaire #désert #histoiredusoir",
+      "tags": [
+        "histoire pour enfant",
+        "dromadaire",
+        "désert",
+        "pluie",
+        "patience",
+        "conte du soir",
+        "histoire du soir"
+      ]
+    },
+    "en": {
+      "title": "Moussa, the Little Camel Who Waited for Rain 🐪",
+      "description": "In the desert, Moussa has never seen rain. He watches the sky every day… until the morning a big grey cloud rolls in. 🐪🌧️\nA gentle bedtime story about patience and wonder.\n\n#shorts #bedtimestory #kidsstory #camel #rain",
+      "tags": [
+        "bedtime story for kids",
+        "camel story",
+        "desert",
+        "rain",
+        "patience",
+        "kids story",
+        "story for toddlers"
+      ]
+    }
+  }
+}

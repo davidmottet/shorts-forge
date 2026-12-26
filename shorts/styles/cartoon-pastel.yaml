@@ -1,0 +1,26 @@
+name: cartoon-pastel
+description: 3D cartoon doux, couleurs pastel, caméra lente
+image_suffix: "3D cartoon style, soft lighting, pastel colors, clean shapes, high detail, no text, no letters, no watermark"
+video_suffix: "3D cartoon style, soft lighting, pastel colors, slow camera movement, smooth motion"
+negative: "text, watermark, blurry, deformed, extra limbs, flicker"
+ollama_guidance: >
+  Décris seulement le sujet et l'action du plan. Ne décris ni le style, ni l'éclairage,
+  ni les couleurs : ils sont ajoutés automatiquement.
+image:
+  steps: 4
+  width: 768
+  height: 1344
+video:
+  frames: 121         # plafond par clip : 5 s à 24 i/s (Wan 2.2 5B est entraîné à 24 i/s)
+  steps: 12
+  camera: "slow dolly in"   # ajouté au prompt vidéo s'il est défini
+subtitles:
+  font: "Nunito-Bold"
+  size: 96
+  color: "#FFFFFF"
+  outline: "#1E1E2E"
+  box_opacity: 0.35
+voice:                # voix anglaise choisie le 21 oct. 2026 (mission voix) ; le français reste Kokoro ff_siwis
+  en:
+    engine: qwen
+    voice: conteuse-en

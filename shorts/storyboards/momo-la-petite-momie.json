@@ -1,0 +1,120 @@
+{
+ "title": "Momo, la petite momie qui se déroulait",
+ "slug": "momo-la-petite-momie",
+ "style": "papier-decoupe",
+ "subject": "a small cute mummy with soft white bandages and big round friendly eyes",
+ "narration": {
+  "fr": "Momo était une petite momie toute gentille, toute enroulée dans ses bandelettes. Le soir d’Halloween, elle partit à la fête du village. Mais en chemin, une bandelette s’accrocha à une branche. Plus Momo marchait, plus elle se déroulait ! En arrivant à la fête, Momo avait froid. Elle se cacha derrière un arbre. Ses amis la virent. Le fantôme, la sorcière et le chat noir ramassèrent la longue bandelette. Et ils tournèrent, tournèrent autour de Momo pour la réenrouler. Momo était de nouveau toute ronde. « Merci, les amis ! » Et la fête commença.",
+  "en": "Momo was a sweet little mummy, all wrapped in bandages. On Halloween, she went off to the village party. On the way, a bandage caught a branch. The more Momo walked, the more she unwound! At the party, Momo felt cold. She hid behind a tree. Her friends saw her. Ghost, witch and black cat gathered up the long bandage. Round and round they went, wrapping Momo back up. Momo was nice and round again. \"Thank you, friends!\" And the party began."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Momo était une petite momie toute gentille, toute enroulée dans ses bandelettes.",
+    "en": "Momo was a sweet little mummy, all wrapped in bandages."
+   },
+   "visual": "wide shot, a small sandy room in a pyramid with paper lanterns, the little mummy standing and waving",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Le soir d’Halloween, elle partit à la fête du village.",
+    "en": "On Halloween, she went off to the village party."
+   },
+   "visual": "wide shot, the little mummy walking on a path toward a village decorated with pumpkins and lights",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Mais en chemin, une bandelette s’accrocha à une branche.",
+    "en": "On the way, a bandage caught a branch."
+   },
+   "visual": "close-up, a white bandage caught on a tree branch beside a path at night",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Plus Momo marchait, plus elle se déroulait !",
+    "en": "The more Momo walked, the more she unwound!"
+   },
+   "visual": "medium shot, the little mummy walking with a very long white bandage trailing behind her on the path",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "En arrivant à la fête, Momo avait froid. Elle se cacha derrière un arbre.",
+    "en": "At the party, Momo felt cold. She hid behind a tree."
+   },
+   "visual": "medium shot, the little mummy with loose bandages hiding behind a tree, shivering, party lights behind",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Ses amis la virent. Le fantôme, la sorcière et le chat noir ramassèrent la longue bandelette.",
+    "en": "Her friends saw her. Ghost, witch and black cat gathered up the long bandage."
+   },
+   "visual": "medium shot, a little ghost, a little witch and a black kitten holding a long white bandage",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Et ils tournèrent, tournèrent autour de Momo pour la réenrouler.",
+    "en": "Round and round they went, wrapping Momo back up."
+   },
+   "visual": "medium shot, friends running in circles around the little mummy, wrapping the bandage around her, laughing",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Momo était de nouveau toute ronde. « Merci, les amis ! » Et la fête commença.",
+    "en": "Momo was nice and round again. \"Thank you, friends!\" And the party began."
+   },
+   "visual": "wide shot, the little mummy fully wrapped, dancing with her friends under pumpkin lanterns",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 7,
+  "fr": {
+   "title": "Momo, la petite momie qui se déroulait 🧻",
+   "description": "Sur le chemin de la fête, la bandelette de Momo s'accroche… et elle se déroule ! Heureusement, ses amis sont là. 🎃\nUne histoire d'Halloween drôle et douce sur l'entraide.\n\n#shorts #halloween #momie #histoirepourenfant",
+   "tags": [
+    "halloween enfant",
+    "momie",
+    "entraide",
+    "amitié",
+    "conte pour enfant",
+    "histoire courte enfant"
+   ]
+  },
+  "en": {
+   "title": "Momo, the Little Mummy Who Came Unwrapped 🎃",
+   "description": "On her way to the Halloween party, Momo the little mummy starts to unwind! Luckily, her friends are there to help. 💛\nA funny Halloween bedtime story about friendship.\n\n#shorts #halloween #bedtimestory #kidsstory",
+   "tags": [
+    "halloween story for kids",
+    "little mummy",
+    "friendship story",
+    "bedtime story",
+    "kids story",
+    "halloween for toddlers"
+   ]
+  }
+ }
+}

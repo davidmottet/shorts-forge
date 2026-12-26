@@ -1,0 +1,120 @@
+{
+ "title": "Pipo devient grand frère",
+ "slug": "pipo-grand-frere",
+ "style": "cartoon-pastel",
+ "subject": "a small fluffy penguin chick with grey down and a white face",
+ "narration": {
+  "fr": "Pipo était un petit manchot. Un jour, Papa arriva avec un œuf, bien au chaud sur ses pattes. « Bientôt, tu vas avoir un petit frère ou une petite sœur ! » Tout le monde regardait l'œuf. Tout le monde parlait de l'œuf. Et Pipo se sentait un peu oublié. « Et moi, alors ? » Il boudait dans son coin. Puis un matin, crac ! L'œuf s'ouvrit. Un minuscule poussin gris en sortit. Il regarda autour de lui. Et c'est Pipo qu'il regarda en premier. Avec de grands yeux pleins d'admiration. Pipo sentit son cœur fondre. Il n'était pas oublié. Il était devenu… un grand frère.",
+  "en": "Pipo was a little penguin. One day, Papa came home with an egg, warm on his feet. \"Soon, you'll have a baby brother or sister!\" Everyone looked at the egg. Everyone talked about the egg. And Pipo felt a little forgotten. \"What about me?\" He sulked in his corner. Then one morning, crack! The egg opened. A tiny gray chick came out. It looked all around. And the first one it looked at was Pipo, with big, wondering eyes. Pipo felt his heart melt. He wasn't forgotten. He had become… a big brother."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Pipo était un petit manchot. Un jour, Papa arriva avec un œuf, bien au chaud sur ses pattes.",
+    "en": "Pipo was a little penguin. One day, Papa came home with an egg, warm on his feet."
+   },
+   "visual": "wide shot, an icy snowy landscape, the penguin chick watching a big adult penguin walking slowly with an egg resting on its feet",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "« Bientôt, tu vas avoir un petit frère ou une petite sœur ! »",
+    "en": "\"Soon, you'll have a baby brother or sister!\""
+   },
+   "visual": "close-up of a white egg resting on the feet of the adult penguin, the penguin chick looking at it",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Tout le monde regardait l'œuf. Tout le monde parlait de l'œuf.",
+    "en": "Everyone looked at the egg. Everyone talked about the egg."
+   },
+   "visual": "medium shot, a group of adult penguins gathered in a circle around the egg, all looking at it",
+   "camera": "slow pan left",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Et Pipo se sentait un peu oublié. « Et moi, alors ? » Il boudait dans son coin.",
+    "en": "And Pipo felt a little forgotten. \"What about me?\" He sulked in his corner."
+   },
+   "visual": "medium shot, the penguin chick sulking alone behind a block of ice, arms crossed, the group far behind",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Puis un matin, crac ! L'œuf s'ouvrit.",
+    "en": "Then one morning, crack! The egg opened."
+   },
+   "visual": "close-up of the egg on the ice cracking open in soft morning light",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Un minuscule poussin gris en sortit. Il regarda autour de lui.",
+    "en": "A tiny gray chick came out. It looked all around."
+   },
+   "visual": "a tiny grey baby penguin pokes out of the broken shell and looks around, blinking",
+   "camera": "static camera",
+   "continuity": "chain"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Et c'est Pipo qu'il regarda en premier. Avec de grands yeux pleins d'admiration.",
+    "en": "And the first one it looked at was Pipo, with big, wondering eyes."
+   },
+   "visual": "close-up of a tiny grey baby penguin looking up with big shining eyes full of admiration",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Pipo sentit son cœur fondre. Il n'était pas oublié. Il était devenu… un grand frère.",
+    "en": "Pipo felt his heart melt. He wasn't forgotten. He had become… a big brother."
+   },
+   "visual": "medium shot, the penguin chick hugging the tiny baby penguin, the family smiling behind them, sunny snow",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 7,
+  "fr": {
+   "title": "Pipo devient grand frère 🐧 L'arrivée du bébé",
+   "description": "Tout le monde ne parle plus que de l'œuf… et Pipo se sent un peu oublié. Mais un matin, crac ! Quelqu'un va changer sa vie. 🥚💙\nUne histoire pour préparer les enfants à l'arrivée d'un petit frère ou d'une petite sœur.\n\n#shorts #grandfrere #grandesoeur #histoirepourenfant",
+   "tags": [
+    "arrivée bébé",
+    "grand frère",
+    "grande sœur",
+    "jalousie enfant",
+    "naissance",
+    "histoire pour enfant"
+   ]
+  },
+  "en": {
+   "title": "Pipo Becomes a Big Brother 🐧",
+   "description": "A new egg has arrived and everyone is talking about it… Pipo feels a little forgotten. Until the egg cracks open! 🥚💙\nA tender story for children welcoming a new baby.\n\n#shorts #bedtimestory #kidsstory #bigbrother #newbaby",
+   "tags": [
+    "big brother story",
+    "new baby sibling",
+    "penguin story",
+    "bedtime story for kids",
+    "kids story",
+    "sibling story"
+   ]
+  }
+ }
+}

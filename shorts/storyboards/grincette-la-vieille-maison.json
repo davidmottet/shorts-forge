@@ -1,0 +1,131 @@
+{
+  "title": "Grincette, la vieille maison qui grinçait",
+  "slug": "grincette-la-vieille-maison",
+  "style": "papier-decoupe",
+  "subject": "an old crooked wooden house with purple shutters and a round red door",
+  "narration": {
+    "fr": "En haut de la colline se dressait une vieille maison. On l'appelait Grincette. Ses volets grinçaient, son plancher craquait, et sa porte faisait « Criiic ». Les enfants du village disaient qu'elle était hantée. Personne n'osait frapper. Grincette était triste. Elle n'était pas méchante. Elle était juste… très vieille. Un soir d'Halloween, des souris allumèrent des bougies à ses fenêtres. Dehors, les enfants s'arrêtèrent. La vieille maison brillait comme un gâteau d'anniversaire ! Une petite main frappa à la porte. Toc, toc, toc ! « Criiic », fit la porte. Mais cette fois, on aurait dit un rire. Toute la nuit, Grincette accueillit les enfants, et ses vieux murs se réchauffèrent.",
+    "en": "On top of the hill stood an old house called Creaky. Her shutters squeaked, her floors creaked, her door went \"Creeeak!\" The children said she was haunted. Nobody dared knock. Creaky was sad. She wasn't mean. Just very, very old. On Halloween, some mice lit candles in her windows. The children stopped. The old house glowed like a birthday cake! A little hand knocked on the door. Knock, knock! \"Creeeak!\" went the door. This time, it sounded like laughing. All night, Creaky welcomed children, and her old walls grew warm."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "En haut de la colline se dressait une vieille maison. On l'appelait Grincette.",
+        "en": "On top of the hill stood an old house called Creaky."
+      },
+      "visual": "wide shot, a dark grassy hill under a full moon, the house standing alone at the top among bare trees, a small village twinkling below",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Ses volets grinçaient, son plancher craquait, et sa porte faisait « Criiic ».",
+        "en": "Her shutters squeaked, her floors creaked, her door went \"Creeeak!\""
+      },
+      "visual": "close-up of the front of the house, a shutter swinging in the wind, the door slightly ajar, dry leaves blowing across the porch, moonlight",
+      "camera": "slow drift right",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "Les enfants du village disaient qu'elle était hantée. Personne n'osait frapper.",
+        "en": "The children said she was haunted. Nobody dared knock."
+      },
+      "visual": "wide shot of a village street at dusk, a group of children whispering together and pointing up at the house on the distant hill",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Grincette était triste. Elle n'était pas méchante. Elle était juste… très vieille.",
+        "en": "Creaky was sad. She wasn't mean. Just very, very old."
+      },
+      "visual": "medium shot, the house alone on the hill under a cloudy night sky, all its windows dark, a few dry leaves falling, quiet and gloomy",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Un soir d'Halloween, des souris allumèrent des bougies à ses fenêtres.",
+        "en": "On Halloween, some mice lit candles in her windows."
+      },
+      "visual": "wide shot, the house on the hill at night with all its windows dark under the moon",
+      "camera": "static camera",
+      "continuity": "flf",
+      "end_visual": "same wide shot, every window of the house now glowing with warm candlelight, tiny mouse silhouettes visible in the windows"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Dehors, les enfants s'arrêtèrent. La vieille maison brillait comme un gâteau d'anniversaire !",
+        "en": "The children stopped. The old house glowed like a birthday cake!"
+      },
+      "visual": "wide shot from the bottom of the hill, children in Halloween costumes stopping on the path and looking up in wonder at the glowing house",
+      "camera": "slow tilt up",
+      "continuity": "cut"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "Une petite main frappa à la porte. Toc, toc, toc !",
+        "en": "A little hand knocked on the door. Knock, knock!"
+      },
+      "visual": "close-up of the red front door glowing in candlelight, a small child's hand knocking on it, a carved pumpkin on the doorstep",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "« Criiic », fit la porte. Mais cette fois, on aurait dit un rire.",
+        "en": "\"Creeeak!\" went the door. This time, it sounded like laughing."
+      },
+      "visual": "the red door swinging open, warm golden light spilling out onto a smiling child in a costume standing on the porch",
+      "camera": "slow push in",
+      "continuity": "chain"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "Toute la nuit, Grincette accueillit les enfants, et ses vieux murs se réchauffèrent.",
+        "en": "All night, Creaky welcomed children, and her old walls grew warm."
+      },
+      "visual": "wide shot, the house on the hill glowing warmly at night, children in costumes moving behind its lit windows, stars above, calm and cosy",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 6,
+    "fr": {
+      "title": "Grincette, la vieille maison qui grinçait 🏚️",
+      "description": "Tout le monde croit que Grincette, la vieille maison de la colline, est hantée. Mais le soir d'Halloween, quelques bougies vont montrer qui elle est vraiment. 🕯️🎃\nUne histoire d'Halloween toute douce, pour ne pas juger sur les apparences.\n\n#shorts #halloween #histoirepourenfant #contedusoir",
+      "tags": [
+        "halloween",
+        "histoire pour enfant",
+        "maison hantée",
+        "conte du soir",
+        "apparences",
+        "halloween enfant"
+      ]
+    },
+    "en": {
+      "title": "Creaky, the Old House on the Hill 🏚️",
+      "description": "Everyone thinks Creaky, the old house on the hill, is haunted. But on Halloween night, a few candles show who she really is. 🕯️🎃\nA cosy, not-scary Halloween bedtime story about looking past appearances.\n\n#shorts #halloween #bedtimestory #kidsstory",
+      "tags": [
+        "halloween story for kids",
+        "haunted house",
+        "bedtime story",
+        "not scary halloween",
+        "kindness",
+        "kids story"
+      ]
+    }
+  }
+}

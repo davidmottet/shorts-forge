@@ -1,0 +1,130 @@
+{
+  "title": "Grimace, le masque qui voulait faire sourire",
+  "slug": "grimace-le-masque",
+  "style": "papier-decoupe",
+  "subject": "a paper Halloween mask with bushy eyebrows, a crooked nose and a toothy grin",
+  "narration": {
+    "fr": "Sur l'étagère d'une boutique de déguisements vivait Grimace, un drôle de masque. Il avait de gros sourcils, un nez tordu et des dents pointues. Les enfants le regardaient, puis reculaient vite. « Il est trop effrayant ! » Pourtant, au fond de lui, Grimace rêvait d'une seule chose : faire sourire quelqu'un. Le jour d'Halloween, le petit Max le choisit et le mit sur son visage. Sa petite sœur Mia le vit et se mit à pleurer. « Ouin ! » Alors Max souleva le masque. « Coucou, c'est moi ! » Mia éclata de rire. Masque, coucou ! Masque, coucou ! Elle riait de plus en plus. Et Grimace comprit : derrière lui, il y avait toujours un sourire.",
+    "en": "On a costume shop shelf lived Scrunch, a funny mask. He had bushy brows, a crooked nose and pointy teeth. Children looked at him, then backed away. \"He's too scary!\" Yet deep down, Scrunch dreamed of one thing: making someone smile. On Halloween, little Max chose him and put him on his face. His sister Mia saw him and burst into tears. \"Waah!\" Max lifted the mask. \"Peekaboo, it's me!\" Mia burst out laughing. Mask, peekaboo! Mask, peekaboo! She laughed and laughed. Scrunch understood: behind him, there was always a smile."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Sur l'étagère d'une boutique de déguisements vivait Grimace, un drôle de masque.",
+        "en": "On a costume shop shelf lived Scrunch, a funny mask."
+      },
+      "visual": "wide shot, a cosy little costume shop with racks of capes and hats, carved pumpkins and garlands, the mask hanging alone on the highest shelf, warm light",
+      "camera": "slow tilt up",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Il avait de gros sourcils, un nez tordu et des dents pointues.",
+        "en": "He had bushy brows, a crooked nose and pointy teeth."
+      },
+      "visual": "close-up, the mask on the shelf among other masks, lit by a warm shop lamp, dusty shelves and hanging garlands around it",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "Les enfants le regardaient, puis reculaient vite. « Il est trop effrayant ! »",
+        "en": "Children looked at him, then backed away. \"He's too scary!\""
+      },
+      "visual": "medium shot, two small children in front of the shelf looking up at the mask, then stepping back and holding each other, shop light",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Pourtant, au fond de lui, Grimace rêvait d'une seule chose : faire sourire quelqu'un.",
+        "en": "Yet deep down, Scrunch dreamed of one thing: making someone smile."
+      },
+      "visual": "close-up, the mask alone on the shelf at closing time, the shop lights dimming around it, a single lamp glowing softly",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Le jour d'Halloween, le petit Max le choisit et le mit sur son visage.",
+        "en": "On Halloween, little Max chose him and put him on his face."
+      },
+      "visual": "medium shot, a little boy in the shop reaching up and taking the mask from the shelf, then holding it in front of his face with a grin",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Sa petite sœur Mia le vit et se mit à pleurer. « Ouin ! »",
+        "en": "His sister Mia saw him and burst into tears. \"Waah!\""
+      },
+      "visual": "medium shot, a living room in the evening, the boy wearing the mask in front of his little sister in a pink dress, the sister bursting into tears",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "Alors Max souleva le masque. « Coucou, c'est moi ! »",
+        "en": "Max lifted the mask. \"Peekaboo, it's me!\""
+      },
+      "visual": "the boy lifting the mask up onto his forehead to show his smiling face, leaning toward his crying sister",
+      "camera": "slow push in",
+      "continuity": "chain"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Mia éclata de rire. Masque, coucou ! Masque, coucou ! Elle riait de plus en plus.",
+        "en": "Mia burst out laughing. Mask, peekaboo! Mask, peekaboo! She laughed and laughed."
+      },
+      "visual": "medium shot, the little sister laughing with her hands on her cheeks as the boy plays peekaboo with the mask, both giggling, warm lamp light",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "Et Grimace comprit : derrière lui, il y avait toujours un sourire.",
+        "en": "Scrunch understood: behind him, there was always a smile."
+      },
+      "visual": "wide shot, the cosy living room at night, the mask resting on a small table next to the two children asleep together on the sofa, a carved pumpkin glowing softly",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 8,
+    "fr": {
+      "title": "Grimace, le masque qui voulait faire sourire 🎭",
+      "description": "Grimace est le masque le plus effrayant de la boutique : tous les enfants reculent. Pourtant, il ne rêve que d'une chose, faire sourire quelqu'un. Le soir d'Halloween, un petit jeu de coucou va tout changer. 🎭🎃\nUne histoire d'Halloween douce pour ne plus avoir peur des masques.\n\n#shorts #halloween #histoirepourenfant #contedusoir",
+      "tags": [
+        "halloween",
+        "histoire pour enfant",
+        "masque",
+        "peur des masques",
+        "coucou",
+        "conte du soir"
+      ]
+    },
+    "en": {
+      "title": "Scrunch, the Mask Who Wanted to Make People Smile 🎭",
+      "description": "Scrunch is the scariest mask in the costume shop, and every child backs away. But all he wants is to make someone smile. On Halloween, a game of peekaboo changes everything. 🎭🎃\nA gentle Halloween bedtime story about not being afraid of masks.\n\n#shorts #halloween #bedtimestory #kidsstory",
+      "tags": [
+        "halloween story for kids",
+        "halloween mask",
+        "peekaboo",
+        "not scary halloween",
+        "bedtime story",
+        "kids story"
+      ]
+    }
+  }
+}

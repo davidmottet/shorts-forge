@@ -1,0 +1,120 @@
+{
+ "title": "Lulu, la petite poule curieuse",
+ "slug": "lulu-la-poule",
+ "style": "cartoon-pastel",
+ "subject": "a small plump white hen with a red comb",
+ "narration": {
+  "fr": "Lulu était une petite poule très curieuse. Un matin, elle entendit un bruit dans la ferme. « Meuh ! » Qui fait ce bruit ? … C'est la vache ! Puis un autre bruit. « Bêê ! » Qui fait ce bruit ? … C'est le mouton ! « Groin groin ! » Qui fait ce bruit ? … C'est le cochon ! « Coin coin ! » Qui fait ce bruit ? … C'est le canard ! Puis Lulu entendit un tout petit bruit. « Cui cui. » Qui fait ce bruit ? Elle chercha partout. Et sous son aile… c'était son petit poussin, tout juste sorti de l'œuf ! Bravo ! Tu as reconnu tous les animaux de la ferme.",
+  "en": "Lulu was a curious little hen. One morning, she heard a noise on the farm. \"Moo!\" Who makes that sound? … It's the cow! Then another sound. \"Baa!\" Who makes that sound? … It's the sheep! \"Oink oink!\" Who makes that sound? … It's the pig! \"Quack quack!\" Who makes that sound? … It's the duck! Then Lulu heard a tiny little sound. \"Cheep cheep.\" Who makes that sound? She looked everywhere. And under her wing… it was her baby chick, just out of its egg! Well done! You found all the farm animals."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Lulu était une petite poule très curieuse. Un matin, elle entendit un bruit dans la ferme.",
+    "en": "Lulu was a curious little hen. One morning, she heard a noise on the farm."
+   },
+   "visual": "wide shot, a farmyard in the morning with a red barn and a wooden fence, the hen in the middle, head tilted, listening",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "« Meuh ! » Qui fait ce bruit ? … C'est la vache !",
+    "en": "\"Moo!\" Who makes that sound? … It's the cow!"
+   },
+   "visual": "close-up of a friendly cow with big gentle eyes looking into the camera, mooing, barn behind",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Puis un autre bruit. « Bêê ! » Qui fait ce bruit ? … C'est le mouton !",
+    "en": "Then another sound. \"Baa!\" Who makes that sound? … It's the sheep!"
+   },
+   "visual": "medium shot, a fluffy white sheep bleating in a green field by the fence",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "« Groin groin ! » Qui fait ce bruit ? … C'est le cochon !",
+    "en": "\"Oink oink!\" Who makes that sound? … It's the pig!"
+   },
+   "visual": "medium shot, a round pink pig grunting happily in a little mud puddle",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "« Coin coin ! » Qui fait ce bruit ? … C'est le canard !",
+    "en": "\"Quack quack!\" Who makes that sound? … It's the duck!"
+   },
+   "visual": "medium shot, a duck quacking at the edge of the farm pond",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Puis Lulu entendit un tout petit bruit. « Cui cui. » Qui fait ce bruit ? Elle chercha partout.",
+    "en": "Then Lulu heard a tiny little sound. \"Cheep cheep.\" Who makes that sound? She looked everywhere."
+   },
+   "visual": "medium shot, the hen looking around the farmyard, puzzled, searching",
+   "camera": "slow pan right",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Et sous son aile… c'était son petit poussin, tout juste sorti de l'œuf !",
+    "en": "And under her wing… it was her baby chick, just out of its egg!"
+   },
+   "visual": "close-up of the hen lifting its wing, a tiny fluffy yellow chick under it next to a broken eggshell",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Bravo ! Tu as reconnu tous les animaux de la ferme.",
+    "en": "Well done! You found all the farm animals."
+   },
+   "visual": "wide shot, the cow, the sheep, the pig, the duck and the hen with its chick together in the sunny farmyard",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 2,
+  "fr": {
+   "title": "Qui fait ce bruit ? 🐔 Les cris des animaux de la ferme",
+   "description": "Lulu la petite poule entend des bruits partout dans la ferme ! Meuh, bêê, groin groin… Devine qui fait ce bruit avant elle ! 🐄🐑🐷\nUne histoire pour apprendre les cris des animaux en s'amusant.\n\n#shorts #animauxdelaferme #crisdesanimaux #toutpetit",
+   "tags": [
+    "cris des animaux",
+    "animaux de la ferme",
+    "apprendre les animaux",
+    "éveil bébé",
+    "tout-petit",
+    "maternelle"
+   ]
+  },
+  "en": {
+   "title": "Lulu the Curious Little Hen 🐔",
+   "description": "Moo, baa, oink, quack… Lulu the hen hears funny sounds all over the farm. Can you guess who makes them? 🐄🐑🐷🦆\nA fun story to learn farm animal sounds.\n\n#shorts #kidsstory #animalsounds #farmanimals #toddlerlearning",
+   "tags": [
+    "farm animal sounds",
+    "animal sounds for kids",
+    "hen story",
+    "kids story",
+    "toddler learning",
+    "farm animals"
+   ]
+  }
+ }
+}

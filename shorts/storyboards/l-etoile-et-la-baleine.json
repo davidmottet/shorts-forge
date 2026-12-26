@@ -1,0 +1,130 @@
+{
+ "title": "La petite étoile tombée dans la mer",
+ "slug": "l-etoile-et-la-baleine",
+ "style": "papier-decoupe",
+ "subject": "a small glowing golden five-pointed star",
+ "narration": {
+  "fr": "Une nuit, une petite étoile glissa du ciel. Plouf ! Elle tomba dans la mer. Elle brillait au fond de l’eau, toute seule. Elle voulait rentrer chez elle. Une grande baleine passa par là. « Je vais t’aider », dit-elle doucement. La petite étoile se posa sur son dos. La baleine nagea jusqu’à la surface. Puis, d’un grand souffle, elle la renvoya vers le ciel. Hop ! La petite étoile retrouva sa place, près de la Lune et de ses amies. Depuis, chaque nuit, elle brille un peu plus fort au-dessus de la mer. Pour dire merci à la baleine. Bonne nuit !",
+  "en": "One night, a little star slipped from the sky. Splash! Into the sea. Alone in the deep water, she glowed. She wanted to go home. A big whale swam by. \"I'll help you,\" she said gently. The little star settled on her back. The whale swam up and up. With one big puff, she blew her back into the sky. Whoosh! The little star was home again, beside the Moon and her friends. Now, every night, she shines a little brighter over the sea. To thank the whale. Good night!"
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Une nuit, une petite étoile glissa du ciel. Plouf ! Elle tomba dans la mer.",
+    "en": "One night, a little star slipped from the sky. Splash! Into the sea."
+   },
+   "visual": "wide shot, a calm sea at night under a dark blue starry sky, one small star falling toward the water with a short bright trail",
+   "camera": "slow tilt down",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Elle brillait au fond de l’eau, toute seule. Elle voulait rentrer chez elle.",
+    "en": "Alone in the deep water, she glowed. She wanted to go home."
+   },
+   "visual": "underwater, the small star glowing alone on the sandy sea floor among seaweed, dark blue water all around",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Une grande baleine passa par là. « Je vais t’aider », dit-elle doucement.",
+    "en": "A big whale swam by. \"I'll help you,\" she said gently."
+   },
+   "visual": "underwater wide shot, a huge gentle blue whale swimming slowly toward the glowing star on the sea floor",
+   "camera": "slow pan left",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "La petite étoile se posa sur son dos.",
+    "en": "The little star settled on her back."
+   },
+   "visual": "close-up of the whale's broad back underwater, the small glowing star resting on it",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "La baleine nagea jusqu’à la surface.",
+    "en": "The whale swam up and up."
+   },
+   "visual": "the whale keeps rising with the star on its back, the water getting lighter toward the surface above",
+   "camera": "slow tilt up",
+   "continuity": "chain"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Puis, d’un grand souffle, elle la renvoya vers le ciel. Hop !",
+    "en": "With one big puff, she blew her back into the sky. Whoosh!"
+   },
+   "visual": "wide shot, the whale at the sea surface at night blowing a tall spout of water, the small star flying up with the spray",
+   "camera": "slow tilt up",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "La petite étoile retrouva sa place, près de la Lune et de ses amies.",
+    "en": "The little star was home again, beside the Moon and her friends."
+   },
+   "visual": "night sky, a big crescent moon and many small stars, the little star settling among them",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Depuis, chaque nuit, elle brille un peu plus fort au-dessus de la mer.",
+    "en": "Now, every night, she shines a little brighter over the sea."
+   },
+   "visual": "wide shot, a calm night sea, one star shining brighter than the others above the water, a whale tail on the horizon",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  },
+  {
+   "id": 9,
+   "narration": {
+    "fr": "Pour dire merci à la baleine. Bonne nuit !",
+    "en": "To thank the whale. Good night!"
+   },
+   "visual": "the whale tail slowly slipping under the calm water, ripples under the bright star",
+   "camera": "static camera",
+   "continuity": "chain"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 6,
+  "fr": {
+   "title": "La petite étoile tombée dans la mer ⭐🐋",
+   "description": "Une nuit, une petite étoile tombe du ciel… plouf, dans la mer ! Une grande baleine va l'aider à rentrer chez elle. 🌙\nUne histoire du soir douce sur l'entraide et la gratitude.\n\n#shorts #histoiredusoir #baleine #histoirepourenfant",
+   "tags": [
+    "histoire du soir",
+    "étoile",
+    "baleine",
+    "conte pour enfant",
+    "entraide",
+    "histoire pour dormir"
+   ]
+  },
+  "en": {
+   "title": "The Little Star Who Fell Into the Sea ⭐🐋",
+   "description": "One night, a little star falls from the sky… splash, into the sea! A big gentle whale helps her find her way home. 🌙\nA soft bedtime story about helping each other and saying thank you.\n\n#shorts #bedtimestory #kidsstory #whale",
+   "tags": [
+    "bedtime story for kids",
+    "whale story",
+    "star story",
+    "kindness",
+    "kids story",
+    "good night story"
+   ]
+  }
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "id": "ShortsInstallerStoryboard",
+ "name": "Shorts : colonnes storyboard dans Grist",
+ "settings": {
+  "executionOrder": "v1"
+ },
+ "nodes": [
+  {
+   "parameters": {},
+   "name": "Lancer à la main",
+   "type": "n8n-nodes-base.manualTrigger",
+   "typeVersion": 1,
+   "position": [
+    0,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/Shorts/columns",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "options": {}
+   },
+   "name": "Colonnes actuelles",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    250,
+    0
+   ],
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "CRED_GRIST",
+     "name": "Grist"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "jsCode": "// Colonnes à ajouter pour le mode storyboard (idempotent) et choix « planche prête » dans Statut\nconst cols = $input.first().json.columns || [];\nconst have = new Set(cols.map(c => c.id));\nconst wanted = [\n  { id: 'Storyboard', fields: { label: 'Storyboard', type: 'Text' } },\n  { id: 'Approuve',   fields: { label: 'Approuvé', type: 'Bool' } },\n];\nconst missing = wanted.filter(c => !have.has(c.id));\nconst statut = cols.find(c => c.id === 'Statut');\nlet opts = {};\ntry { opts = JSON.parse(statut?.fields?.widgetOptions || '{}'); } catch (e) {}\nconst choices = Array.isArray(opts.choices) ? opts.choices.slice() : ['à faire', 'en cours', 'fait', 'échec'];\nif (!choices.includes('planche prête')) choices.splice(Math.max(choices.indexOf('en cours') + 1, 1), 0, 'planche prête');\nopts.choices = choices;\nreturn [{ json: { missing, createBody: { columns: missing }, statutBody: { columns: [{ id: 'Statut', fields: { widgetOptions: JSON.stringify(opts) } }] }, choices } }];"
+   },
+   "name": "Quoi ajouter ?",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    500,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "c",
+       "leftValue": "={{ $json.missing.length > 0 }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   },
+   "name": "Colonnes manquantes ?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    750,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/Shorts/columns",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify($json.createBody) }}",
+    "options": {}
+   },
+   "name": "Créer les colonnes",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1000,
+    -100
+   ],
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "CRED_GRIST",
+     "name": "Grist"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "method": "PATCH",
+    "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/Shorts/columns",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify($('Quoi ajouter ?').first().json.statutBody) }}",
+    "options": {}
+   },
+   "name": "Choix de Statut",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1250,
+    0
+   ],
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "CRED_GRIST",
+     "name": "Grist"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "jsCode": "const q = $('Quoi ajouter ?').first().json;\nreturn [{ json: { ajoutees: q.missing.map(c => c.id), choix_statut: q.choices } }];"
+   },
+   "name": "Résultat",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1500,
+    0
+   ]
+  }
+ ],
+ "connections": {
+  "Lancer à la main": {
+   "main": [
+    [
+     {
+      "node": "Colonnes actuelles",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Colonnes actuelles": {
+   "main": [
+    [
+     {
+      "node": "Quoi ajouter ?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Quoi ajouter ?": {
+   "main": [
+    [
+     {
+      "node": "Colonnes manquantes ?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Colonnes manquantes ?": {
+   "main": [
+    [
+     {
+      "node": "Créer les colonnes",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Choix de Statut",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Créer les colonnes": {
+   "main": [
+    [
+     {
+      "node": "Choix de Statut",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Choix de Statut": {
+   "main": [
+    [
+     {
+      "node": "Résultat",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ }
+}

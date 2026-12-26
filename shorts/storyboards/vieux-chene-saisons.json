@@ -1,0 +1,122 @@
+{
+ "title": "Vieux Chêne et les quatre saisons",
+ "slug": "vieux-chene-saisons",
+ "style": "papier-decoupe",
+ "subject": "a big old oak tree alone on a small round green hill",
+ "narration": {
+  "fr": "Sur une colline vivait un grand arbre. Il s'appelait Vieux Chêne. Et chaque année, il changeait de costume. Au printemps, de petits bourgeons apparaissaient sur ses branches. Puis des feuilles toutes neuves. Les oiseaux venaient y faire leur nid. En été, il devenait tout vert et touffu. Il offrait son ombre pour se reposer. En automne, ses feuilles devenaient jaunes, orange et rouges. Elles tombaient en tourbillonnant. En hiver, ses branches étaient nues. La neige le recouvrait d'un manteau blanc. Il se reposait. Puis le printemps revenait. Et tout recommençait. Printemps, été, automne, hiver : ce sont les quatre saisons !",
+  "en": "On a hill lived a big tree called Old Oak. Every year, he changed his costume. In spring, tiny buds appeared on his branches. Then brand-new leaves. The birds came to build their nests. In summer, he grew green and bushy. He gave shade for resting. In autumn, his leaves turned yellow, orange, and red. They twirled down. In winter, his branches were bare. Snow covered him in a white coat. He rested. Then spring came back. And it all began again. Spring, summer, autumn, winter: those are the four seasons!"
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Sur une colline vivait un grand arbre. Il s'appelait Vieux Chêne. Et chaque année, il changeait de costume.",
+    "en": "On a hill lived a big tree called Old Oak. Every year, he changed his costume."
+   },
+   "visual": "wide shot, the old oak tree alone on its round hill under a soft sky, gentle light",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Au printemps, de petits bourgeons apparaissaient sur ses branches. Puis des feuilles toutes neuves.",
+    "en": "In spring, tiny buds appeared on his branches. Then brand-new leaves."
+   },
+   "visual": "close-up of the oak branches in early spring with tiny brown buds",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same oak branches covered in fresh light green new leaves"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Les oiseaux venaient y faire leur nid.",
+    "en": "The birds came to build their nests."
+   },
+   "visual": "close-up of a small bird nest in the green branches, two little birds landing beside it",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "En été, il devenait tout vert et touffu. Il offrait son ombre pour se reposer.",
+    "en": "In summer, he grew green and bushy. He gave shade for resting."
+   },
+   "visual": "wide shot, the oak tree full of thick green leaves in summer sun, a rabbit and a fox resting in its shade",
+   "camera": "slow pan right",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "En automne, ses feuilles devenaient jaunes, orange et rouges.",
+    "en": "In autumn, his leaves turned yellow, orange, and red."
+   },
+   "visual": "wide shot, the oak tree on its hill with bright yellow, orange and red autumn leaves",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Elles tombaient en tourbillonnant.",
+    "en": "They twirled down."
+   },
+   "visual": "the colorful leaves start falling from the oak tree, swirling in the wind",
+   "camera": "slow tilt down",
+   "continuity": "chain"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "En hiver, ses branches étaient nues. La neige le recouvrait d'un manteau blanc. Il se reposait.",
+    "en": "In winter, his branches were bare. Snow covered him in a white coat. He rested."
+   },
+   "visual": "wide shot, the oak tree with bare branches on its hill under a grey winter sky",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same oak tree and hill fully covered in white snow, quiet and peaceful"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Puis le printemps revenait. Et tout recommençait. Printemps, été, automne, hiver : ce sont les quatre saisons !",
+    "en": "Then spring came back. And it all began again. Spring, summer, autumn, winter: those are the four seasons!"
+   },
+   "visual": "wide shot, the oak tree on its green hill in spring, fresh leaves and flowers, birds flying, sunny sky",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 5,
+  "fr": {
+   "title": "Les quatre saisons expliquées aux enfants 🌳 Vieux Chêne",
+   "description": "Printemps, été, automne, hiver… Chaque année, Vieux Chêne change de costume ! Suis-le pendant une année entière. 🌸☀️🍂❄️\nUne histoire pour découvrir les quatre saisons, idéale pour la maternelle.\n\n#shorts #quatresaisons #maternelle #histoirepourenfant",
+   "tags": [
+    "les quatre saisons enfant",
+    "saisons maternelle",
+    "arbre",
+    "nature enfant",
+    "apprendre les saisons",
+    "histoire pour enfant"
+   ]
+  },
+  "en": {
+   "title": "Old Oak and the Four Seasons 🌳",
+   "description": "Every year, Old Oak changes his costume: buds in spring, green leaves in summer, golden leaves in autumn and a white coat in winter. 🍂❄️\nA gentle story to learn the four seasons.\n\n#shorts #kidsstory #fourseasons #nature #toddlerlearning",
+   "tags": [
+    "four seasons for kids",
+    "learn seasons",
+    "tree story",
+    "nature for kids",
+    "kids story",
+    "preschool learning"
+   ]
+  }
+ }
+}

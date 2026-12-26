@@ -1,0 +1,709 @@
+{
+  "id": "ShortsDeLaNuit",
+  "name": "Shorts de la nuit",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 23 * * *"
+            }
+          ]
+        }
+      },
+      "name": "Chaque nuit à 23 h",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        -100
+      ],
+      "id": "b2000000-0000-4000-8000-000000000001"
+    },
+    {
+      "parameters": {},
+      "name": "Test manuel",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        100
+      ],
+      "id": "b2000000-0000-4000-8000-000000000002"
+    },
+    {
+      "parameters": {
+        "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/Shorts/records",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {}
+      },
+      "name": "Lire les Shorts à faire",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        0
+      ],
+      "id": "b2000000-0000-4000-8000-000000000003",
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "CRED_GRIST",
+          "name": "Grist"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// Une ligne Grist = un travail, dans l'ordre de la table.\n// Sans storyboard : Statut vide ou « à faire » -> Short complet (chaîne d'origine).\n// Avec storyboard (depuis le 18 oct. 2026, sans relecture) : Statut vide ou « à faire » -> les trois passes d'un coup\n//                   (planche, clips, montage), Statut « fait » ; Statut « planche prête » -> clips + montage, Approuvé ou non.\n// Langues (colonne Langues, ex. « fr,en », depuis le 21 oct. 2026) : langues montées pour un storyboard ; vide = comme avant\n//                   (un storyboard bilingue monte alors toutes ses langues). Statut « traduire » -> seulement les langues listées,\n//                   images et clips réutilisés s'ils existent (pass lang), puis Statut « traduit ».\n// Garde-fou : une ligne « en cours » = une exécution précédente tourne encore (30 Shorts ≈ 30 h) : on ne lance rien.\n//             Après une panne, remettre la ligne « en cours » à vide pour débloquer.\nconst started = Math.floor(Date.now() / 1000);\nconst norm = s => String(s || '').trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');\nconst out = [];\nconst busy = $input.all().some(item => (item.json.records || []).some(r => norm((r.fields || {}).Statut) === 'en cours'));\nif (busy) return [];\nfor (const item of $input.all()) {\n  for (const r of (item.json.records || [])) {\n    const f = r.fields || {};\n    const st = norm(f.Statut), sb = String(f.Storyboard || '').trim();\n    const langs = String(f.Langues || '').toLowerCase().split(/[\\s,;]+/).filter(Boolean).join(',');\n    let pass = 'full', titre = f.Titre;\n    if (sb) {\n      if (st === '' || st === 'a faire') pass = 'all';\n      else if (st === 'planche prete') pass = 'render';\n      else if (st === 'traduire' && langs) pass = 'lang';\n      else continue;\n      try { titre = titre || JSON.parse(sb).title; } catch (e) { titre = titre || '(storyboard illisible)'; }\n    } else {\n      if (st !== '' && st !== 'a faire') continue;\n      if (!String(f.Titre || '').trim() || !String(f.Script || '').trim()) continue;   // ligne incomplète : ignorée\n    }\n    out.push({ json: { id: r.id, Titre: titre, Script: f.Script, Style: f.Style || '', Sujet: f.Sujet || '', Pas: f.Pas || null, Storyboard: sb, Pass: pass, Langues: langs, YT_Titre: f.YT_Titre || '', started } });\n  }\n}\nreturn out;"
+      },
+      "name": "Un Short par item",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        480,
+        0
+      ],
+      "id": "b2000000-0000-4000-8000-000000000004"
+    },
+    {
+      "parameters": {
+        "batchSize": 1,
+        "options": {}
+      },
+      "name": "Un par un",
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        720,
+        0
+      ],
+      "id": "b2000000-0000-4000-8000-000000000005"
+    },
+    {
+      "parameters": {
+        "method": "PATCH",
+        "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/Shorts/records",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ records: [{ id: $json.id, fields: { Statut: 'en cours', Erreur: '', ...(['render', 'lang'].includes($json.Pass) ? {} : { Fichier: '' }) } }] }) }}",
+        "options": {}
+      },
+      "name": "Marquer en cours",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        960,
+        100
+      ],
+      "id": "b2000000-0000-4000-8000-000000000006",
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "CRED_GRIST",
+          "name": "Grist"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://shorts-runner:8000/short",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ (() => { const s = $('Un par un').first().json; let b; if (s.Storyboard) { b = { storyboard: s.Storyboard, pass: s.Pass, notify: false }; if (s.Style) b.style = s.Style; if (s.Sujet) b.subject = s.Sujet; if (s.Langues) b.lang = s.Langues; } else { b = { title: s.Titre, script: s.Script, style: s.Style || 'default', subject: s.Sujet || '', notify: false }; } if (s.Pas) b.steps = Number(s.Pas); return JSON.stringify(b); })() }}",
+        "options": {}
+      },
+      "name": "Lancer le Short",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1200,
+        100
+      ],
+      "id": "b2000000-0000-4000-8000-000000000007",
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "c0",
+              "leftValue": "={{ !!$json.job }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "looseTypeValidation": true,
+        "options": {}
+      },
+      "name": "Lancé ?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1440,
+        100
+      ],
+      "id": "b2000000-0000-4000-8000-000000000008"
+    },
+    {
+      "parameters": {
+        "amount": 2,
+        "unit": "minutes"
+      },
+      "name": "Attendre 2 min",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        1680,
+        0
+      ],
+      "id": "b2000000-0000-4000-8000-000000000009"
+    },
+    {
+      "parameters": {
+        "url": "=http://shorts-runner:8000/jobs/{{ $('Lancer le Short').first().json.job }}",
+        "options": {}
+      },
+      "name": "État du travail",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1920,
+        0
+      ],
+      "id": "b2000000-0000-4000-8000-000000000010"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "c1",
+              "leftValue": "={{ $json.status }}",
+              "rightValue": "done",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "name": "Fini ?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        2160,
+        0
+      ],
+      "id": "b2000000-0000-4000-8000-000000000011"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "c2",
+              "leftValue": "={{ $json.status }}",
+              "rightValue": "failed",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "name": "Échec ?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        2400,
+        160
+      ],
+      "id": "b2000000-0000-4000-8000-000000000012"
+    },
+    {
+      "parameters": {
+        "method": "PATCH",
+        "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/Shorts/records",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ (() => { const s = $('Un par un').first().json; const r = $json.report || {}; const now = Math.floor(Date.now() / 1000); const vram = Math.round((r.vram_peak_mib || r.passes?.keyframes?.vram_peak_mib || 0) / 102.4) / 10; const files = $json.outputs ? Object.values($json.outputs).join('\\n') : ($json.output || ''); let fields; if (s.Pass === 'keyframes') fields = { Statut: 'planche prête', Fichier: $json.output || '', Plans: r.shots || null, Minutes: Math.round((r.passes?.keyframes?.seconds || 0) / 6) / 10, VRAM_Go: vram, Erreur: '', Fait_le: now }; else fields = { Statut: s.Pass === 'lang' ? 'traduit' : 'fait', Fichier: files, Minutes: Math.round((r.seconds || 0) / 6) / 10, Plans: r.plans || r.shots || null, VRAM_Go: vram, Erreur: '', Fait_le: now }; if ($json.outputs && $json.outputs.en) { try { const e = (JSON.parse(s.Storyboard || '{}').youtube || {}).en; if (e) Object.assign(fields, { YT_Titre_en: e.title || '', YT_Description_en: e.description || '', YT_Tags_en: (e.tags || []).join(', ') }); } catch (err) {} } if ($json.outputs && $json.outputs.fr && !s.YT_Titre) { try { const y = JSON.parse(s.Storyboard || '{}').youtube || {}; const e = y.fr || (y.title ? y : null); if (e && e.title) Object.assign(fields, { YT_Titre: e.title, YT_Description: e.description || '', YT_Tags: (e.tags || []).join(', ') }); } catch (err) {} } return JSON.stringify({ records: [{ id: s.id, fields }] }); })() }}",
+        "options": {}
+      },
+      "name": "Marquer fait",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2400,
+        -160
+      ],
+      "id": "b2000000-0000-4000-8000-000000000013",
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "CRED_GRIST",
+          "name": "Grist"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "method": "PATCH",
+        "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/Shorts/records",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ (() => { const e = $json.error; const msg = !e ? 'échec sans message' : (typeof e === 'string' ? e : (e.message || e.description || JSON.stringify(e))); const tail = ($json.log_tail || []).join('\\n'); return JSON.stringify({ records: [{ id: $('Un par un').first().json.id, fields: { Statut: 'échec', Erreur: (msg + (tail ? '\\n' + tail : '')).slice(0, 2000), Fait_le: Math.floor(Date.now() / 1000) } }] }); })() }}",
+        "options": {}
+      },
+      "name": "Marquer échec",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2640,
+        260
+      ],
+      "id": "b2000000-0000-4000-8000-000000000014",
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "CRED_GRIST",
+          "name": "Grist"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/Shorts/records",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {}
+      },
+      "name": "Relire la table",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        960,
+        -200
+      ],
+      "id": "b2000000-0000-4000-8000-000000000015",
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "CRED_GRIST",
+          "name": "Grist"
+        }
+      },
+      "executeOnce": true
+    },
+    {
+      "parameters": {
+        "jsCode": "// Bilan des lignes traitées pendant cette exécution (Fait_le >= début)\nconst started = $('Un Short par item').first().json.started;\nconst ids = new Set($('Un Short par item').all().map(i => i.json.id));\nconst rows = [];\nfor (const item of $input.all()) for (const r of (item.json.records || [])) if (ids.has(r.id)) rows.push({ id: r.id, ...r.fields });\nconst faits = rows.filter(r => r.Statut === 'fait' || r.Statut === 'traduit'), planches = rows.filter(r => r.Statut === 'planche prête'), echecs = rows.filter(r => r.Statut === 'échec'), autres = rows.filter(r => !['fait', 'traduit', 'planche prête', 'échec'].includes(r.Statut));\nconst lignes = [];\nfor (const r of faits) lignes.push('OK ' + r.Titre + ' [' + (r.Style || 'default') + (r.Langues ? ', ' + r.Langues : '') + '] : ' + String(r.Fichier || '').split('\\n').join(' + ') + ' (' + (r.Minutes || '?') + ' min, ' + (r.Plans || '?') + ' plans)');\nfor (const r of planches) lignes.push('PLANCHE ' + r.Titre + ' : ' + (r.Fichier || '') + ' -> relire, puis cocher Approuvé');\nfor (const r of echecs) lignes.push('ECHEC ' + r.Titre + ' [' + (r.Style || 'default') + '] : ' + String(r.Erreur || '').split('\\n')[0]);\nfor (const r of autres) lignes.push('? ' + r.Titre + ' : statut ' + r.Statut);\nconst duree = Math.round((Date.now() / 1000 - started) / 60);\nreturn [{ json: { faits: faits.length, echecs: echecs.length, total: rows.length, duree,\n  titre: 'Shorts de la nuit : ' + faits.length + ' fait(s), ' + planches.length + ' planche(s), ' + echecs.length + ' echec(s)',\n  message: lignes.join('\\n') + '\\n' + duree + ' min au total. Table : https://grist.lan.example.com/o/docs/GRIST_DOC_ID/Shorts' } }];"
+      },
+      "name": "Bilan",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1200,
+        -200
+      ],
+      "id": "b2000000-0000-4000-8000-000000000016"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://ntfy:80/journal",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Title",
+              "value": "={{ $json.titre }}"
+            },
+            {
+              "name": "Tags",
+              "value": "={{ $json.echecs ? 'warning' : 'clapper' }}"
+            },
+            {
+              "name": "Click",
+              "value": "https://grist.lan.example.com/o/docs/GRIST_DOC_ID/Shorts"
+            }
+          ]
+        },
+        "sendBody": true,
+        "contentType": "raw",
+        "rawContentType": "text/plain; charset=utf-8",
+        "body": "={{ $json.message }}",
+        "options": {}
+      },
+      "name": "Notifier le bilan",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1440,
+        -200
+      ],
+      "id": "b2000000-0000-4000-8000-000000000017",
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "CRED_NTFY",
+          "name": "Header Auth account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "c",
+              "leftValue": "={{ $('Un par un').first().json.Pass === 'keyframes' }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "name": "Planche ?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        2300,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://ntfy:80/journal",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Title",
+              "value": "Planche-contact prete"
+            },
+            {
+              "name": "Tags",
+              "value": "frame_with_picture"
+            },
+            {
+              "name": "Click",
+              "value": "https://grist.lan.example.com/o/docs/GRIST_DOC_ID/Shorts"
+            }
+          ]
+        },
+        "sendBody": true,
+        "contentType": "raw",
+        "rawContentType": "text/plain; charset=utf-8",
+        "body": "=Planche-contact prête : {{ $('Un par un').first().json.Titre }}\n{{ $('État du travail').first().json.output }}\nÀ regarder par Samba, puis cocher « Approuvé » dans la table : les clips et le montage partiront à la prochaine exécution (23 h, ou Test manuel).",
+        "options": {}
+      },
+      "name": "Notifier planche",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2550,
+        200
+      ],
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "CRED_NTFY",
+          "name": "Header Auth account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Chaque nuit à 23 h": {
+      "main": [
+        [
+          {
+            "node": "Lire les Shorts à faire",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Test manuel": {
+      "main": [
+        [
+          {
+            "node": "Lire les Shorts à faire",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lire les Shorts à faire": {
+      "main": [
+        [
+          {
+            "node": "Un Short par item",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Un Short par item": {
+      "main": [
+        [
+          {
+            "node": "Un par un",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Un par un": {
+      "main": [
+        [
+          {
+            "node": "Relire la table",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Marquer en cours",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Marquer en cours": {
+      "main": [
+        [
+          {
+            "node": "Lancer le Short",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lancer le Short": {
+      "main": [
+        [
+          {
+            "node": "Lancé ?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lancé ?": {
+      "main": [
+        [
+          {
+            "node": "Attendre 2 min",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Marquer échec",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Attendre 2 min": {
+      "main": [
+        [
+          {
+            "node": "État du travail",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "État du travail": {
+      "main": [
+        [
+          {
+            "node": "Fini ?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fini ?": {
+      "main": [
+        [
+          {
+            "node": "Marquer fait",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Échec ?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Échec ?": {
+      "main": [
+        [
+          {
+            "node": "Marquer échec",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Attendre 2 min",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Marquer fait": {
+      "main": [
+        [
+          {
+            "node": "Planche ?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Marquer échec": {
+      "main": [
+        [
+          {
+            "node": "Un par un",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Relire la table": {
+      "main": [
+        [
+          {
+            "node": "Bilan",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Bilan": {
+      "main": [
+        [
+          {
+            "node": "Notifier le bilan",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Planche ?": {
+      "main": [
+        [
+          {
+            "node": "Notifier planche",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Un par un",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Notifier planche": {
+      "main": [
+        [
+          {
+            "node": "Un par un",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Europe/Paris",
+    "errorWorkflow": "ErreurN8nNtfy",
+    "saveManualExecutions": true
+  }
+}

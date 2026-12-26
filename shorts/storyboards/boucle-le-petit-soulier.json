@@ -1,0 +1,133 @@
+{
+  "title": "Boucle, le petit soulier au pied du sapin",
+  "slug": "boucle-le-petit-soulier",
+  "style": "papier-decoupe",
+  "subject": "a small brown child's shoe with a silver buckle, little eyes and a worried smile",
+  "narration": {
+    "fr": "La veille de Noël, au pied du sapin, on alignait les souliers. Les bottes de Papa. Les baskets du grand frère. Et Boucle, le petit soulier de Lili. Boucle était tout petit. « Jamais un cadeau n'entrera dans moi », pensait-il. La nuit vint. La maison s'endormit. Boucle, lui, gardait les yeux ouverts. Il entendit la cheminée craquer. Un petit frôlement. Puis plus rien. Au matin, les grandes bottes débordaient de paquets. Les baskets aussi. Et dans Boucle ? Une minuscule boîte. Lili l'ouvrit en retenant son souffle. Dedans, un oiseau de bois. Quand on soufflait, il sifflait comme au printemps. Lili le serra contre elle. Le plus petit cadeau, le plus doux.",
+    "en": "On Christmas Eve, shoes were lined up under the tree. Dad's tall boots. Big brother's muddy sneakers. And Buckle, little Lily's tiny shoe. Buckle was tiny. \"No present will fit in me.\" Night came. The house slept. Buckle kept his eyes open. He heard the chimney creak. A rustle. Then nothing. Morning came. The boots overflowed. So did the sneakers. And in Buckle? A tiny box. Lily opened it, breathless. Inside, a wooden bird. When you blew, it whistled like springtime. Lily hugged it tight. The smallest present, and the sweetest."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "La veille de Noël, au pied du sapin, on alignait les souliers.",
+        "en": "On Christmas Eve, shoes were lined up under the tree."
+      },
+      "visual": "wide shot, a living room on Christmas Eve, a glowing tree, a row of shoes lined up on the rug beneath it, a fire in the fireplace, warm light",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Les bottes de Papa. Les baskets du grand frère. Et Boucle, le petit soulier de Lili.",
+        "en": "Dad's tall boots. Big brother's muddy sneakers. And Buckle, little Lily's tiny shoe."
+      },
+      "visual": "medium shot, the row of shoes under the tree, tall boots, worn sneakers, and the little shoe at the very end, fairy lights reflecting on the floor",
+      "camera": "slow pan right",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "Boucle était tout petit. « Jamais un cadeau n'entrera dans moi », pensait-il.",
+        "en": "Buckle was tiny. \"No present will fit in me.\""
+      },
+      "visual": "close-up, the little shoe looking up at the huge boots beside it, the tree towering above, no presents yet, soft lamplight",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "La nuit vint. La maison s'endormit. Boucle, lui, gardait les yeux ouverts.",
+        "en": "Night came. The house slept. Buckle kept his eyes open."
+      },
+      "visual": "wide shot, the living room with the lamps still on, the family heading upstairs, the shoes in a row under the tree, the little shoe at the end",
+      "camera": "static camera",
+      "continuity": "flf",
+      "end_visual": "wide shot, the same living room dark and still, only moonlight through the window and the tree lights, the little shoe wide awake at the end of the row"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Il entendit la cheminée craquer. Un petit frôlement. Puis plus rien.",
+        "en": "He heard the chimney creak. A rustle. Then nothing."
+      },
+      "visual": "close-up, the little shoe near the fireplace, a few sparks and a puff of soot drifting down the chimney, a faint shadow passing, dim embers",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Au matin, les grandes bottes débordaient de paquets. Les baskets aussi.",
+        "en": "Morning came. The boots overflowed. So did the sneakers."
+      },
+      "visual": "wide shot, morning light, the tall boots and the sneakers overflowing with wrapped presents under the tree, ribbons everywhere, the little shoe at the end",
+      "camera": "slow pan right",
+      "continuity": "cut"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "Et dans Boucle ? Une minuscule boîte. Lili l'ouvrit en retenant son souffle.",
+        "en": "And in Buckle? A tiny box. Lily opened it, breathless."
+      },
+      "visual": "close-up, a little girl in pajamas kneeling, lifting a tiny box out of the little shoe and opening it carefully, bright morning light",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Dedans, un oiseau de bois. Quand on soufflait, il sifflait comme au printemps.",
+        "en": "Inside, a wooden bird. When you blew, it whistled like springtime."
+      },
+      "visual": "she holds a small carved wooden bird in her palm and blows gently, tiny sparkles floating from it, the little shoe beside her",
+      "camera": "static camera",
+      "continuity": "chain"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "Lili le serra contre elle. Le plus petit cadeau, le plus doux.",
+        "en": "Lily hugged it tight. The smallest present, and the sweetest."
+      },
+      "visual": "medium shot, the little girl sitting under the tree hugging the wooden bird, the little shoe at her feet, the family around her, calm morning glow",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 1,
+    "fr": {
+      "title": "Boucle, le petit soulier au pied du sapin 👞",
+      "description": "La veille de Noël, on aligne les souliers au pied du sapin. Boucle, le petit soulier de Lili, est bien trop petit pour un cadeau… croit-il. 👞🎁\nUne histoire du soir de Noël sur les petites choses précieuses.\n\n#shorts #histoirepourenfant #noel #soulier #histoiredusoir",
+      "tags": [
+        "histoire pour enfant",
+        "conte de noël",
+        "petit soulier",
+        "veille de noël",
+        "histoire du soir",
+        "cadeau",
+        "histoire de noël"
+      ]
+    },
+    "en": {
+      "title": "Buckle, the Little Shoe Under the Tree 👞",
+      "description": "On Christmas Eve, the shoes are lined up under the tree. Buckle, Lily's little shoe, is far too small for a present… or so he thinks. 👞🎁\nA gentle Christmas bedtime story about small, precious things.\n\n#shorts #bedtimestory #christmas #christmaseve #kidsstory",
+      "tags": [
+        "bedtime story for kids",
+        "christmas story",
+        "little shoe",
+        "christmas eve",
+        "kids story",
+        "tiny present",
+        "story for toddlers"
+      ]
+    }
+  }
+}

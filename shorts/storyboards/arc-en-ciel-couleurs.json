@@ -1,0 +1,121 @@
+{
+ "title": "L'arc-en-ciel qui avait perdu ses couleurs",
+ "slug": "arc-en-ciel-couleurs",
+ "style": "cartoon-pastel",
+ "subject": "a soft pastel rainbow arching across a blue sky",
+ "narration": {
+  "fr": "Après la pluie, un arc-en-ciel apparut dans le ciel. Mais quelque chose n'allait pas. Ses couleurs avaient disparu ! Il était tout gris. Vite, il partit les chercher. Il trouva le rouge dans une fraise. L'orange dans une carotte. Le jaune dans le soleil. Le vert dans une feuille. Le bleu dans la mer. Et le violet dans une fleur de lavande. « Merci ! » dit-il à chacun. Et il retrouva toutes ses couleurs. Le voilà tout beau ! Et toi, peux-tu les dire avec lui ? Rouge, orange, jaune, vert, bleu, violet !",
+  "en": "After the rain, a rainbow appeared in the sky. But something was wrong. Its colors were gone! It was all gray. Quickly, it went to find them. It found red in a strawberry. Orange in a carrot. Yellow in the sun. Green in a leaf. Blue in the sea. And purple in a lavender flower. \"Thank you!\" it said to each one. And all its colors came back. How beautiful it is now! Can you say them too? Red, orange, yellow, green, blue, purple!"
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Après la pluie, un arc-en-ciel apparut dans le ciel. Mais quelque chose n'allait pas.",
+    "en": "After the rain, a rainbow appeared in the sky. But something was wrong."
+   },
+   "visual": "wide shot, green hills wet after the rain, clouds opening, a pale rainbow appearing in the sky",
+   "camera": "slow tilt up",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Ses couleurs avaient disparu ! Il était tout gris.",
+    "en": "Its colors were gone! It was all gray."
+   },
+   "visual": "medium shot, the rainbow completely grey and colorless in the sky, looking sad",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Vite, il partit les chercher. Il trouva le rouge dans une fraise.",
+    "en": "Quickly, it went to find them. It found red in a strawberry."
+   },
+   "visual": "close-up of a bright red strawberry on a green plant in a garden",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "L'orange dans une carotte. Le jaune dans le soleil.",
+    "en": "Orange in a carrot. Yellow in the sun."
+   },
+   "visual": "medium shot, an orange carrot in a vegetable garden under a big bright yellow sun",
+   "camera": "slow tilt up",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Le vert dans une feuille. Le bleu dans la mer.",
+    "en": "Green in a leaf. Blue in the sea."
+   },
+   "visual": "a big green leaf in the foreground with a deep blue sea behind it",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Et le violet dans une fleur de lavande. « Merci ! » dit-il à chacun.",
+    "en": "And purple in a lavender flower. \"Thank you!\" it said to each one."
+   },
+   "visual": "close-up of purple lavender flowers in a sunny field",
+   "camera": "slow drift right",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Et il retrouva toutes ses couleurs. Le voilà tout beau !",
+    "en": "And all its colors came back. How beautiful it is now!"
+   },
+   "visual": "wide shot, the grey colorless rainbow arching over green hills",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same rainbow arching over the green hills, now bright with red, orange, yellow, green, blue and purple"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Et toi, peux-tu les dire avec lui ? Rouge, orange, jaune, vert, bleu, violet !",
+    "en": "Can you say them too? Red, orange, yellow, green, blue, purple!"
+   },
+   "visual": "wide shot, a bright colorful rainbow over green hills and a blue sky, sunny and joyful",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 8,
+  "fr": {
+   "title": "L'arc-en-ciel qui avait perdu ses couleurs 🌈 Apprendre les couleurs",
+   "description": "Oh non ! L'arc-en-ciel a perdu toutes ses couleurs ! Aide-le à les retrouver : une fraise, une carotte, le soleil… 🍓🥕☀️\nUne histoire pour apprendre les couleurs en s'amusant, idéale pour les tout-petits.\n\n#shorts #apprendrelescouleurs #arcenciel #histoirepourenfant",
+   "tags": [
+    "apprendre les couleurs",
+    "couleurs enfant",
+    "arc-en-ciel",
+    "maternelle",
+    "histoire pour enfant",
+    "éveil tout-petit"
+   ]
+  },
+  "en": {
+   "title": "The Rainbow Who Lost Its Colors 🌈",
+   "description": "After the rain, a rainbow wakes up all gray! It goes looking for its colors in a strawberry, a carrot, the sun and more. 🍓🥕☀️\nA colorful story to learn the colors of the rainbow.\n\n#shorts #kidsstory #learncolors #rainbow #toddlerlearning",
+   "tags": [
+    "learn colors for kids",
+    "rainbow story",
+    "colors for toddlers",
+    "kids story",
+    "educational story",
+    "preschool learning"
+   ]
+  }
+ }
+}

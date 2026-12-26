@@ -1,0 +1,121 @@
+{
+ "title": "Rousse, la feuille qui ne voulait pas tomber",
+ "slug": "rousse-la-feuille",
+ "style": "papier-decoupe",
+ "subject": "a small oak leaf turning from green to bright orange-red",
+ "narration": {
+  "fr": "Tout en haut d’un grand chêne vivait une petite feuille. Elle s’appelait Rousse. L’été, elle était verte et brillante. Puis l’automne arriva. Rousse devint jaune, puis orange, puis rouge. Autour d’elle, les autres feuilles se détachaient et s’envolaient. Mais Rousse s’accrochait de toutes ses forces. « Je ne veux pas partir ! J’ai peur ! » Un matin, le vent souffla tout doucement. Rousse lâcha la branche. Elle tourna. Elle dansa dans l’air. C’était merveilleux ! Elle se posa sur un tapis de feuilles toutes douces. Changer fait parfois peur. Mais c’est aussi le début d’une nouvelle aventure.",
+  "en": "High in a big oak tree lived a little leaf named Rousse. In summer, she was shiny and green. In autumn, she turned yellow, then orange, then red. All around her, the other leaves floated away. But Rousse held on with all her might. \"I don't want to go! I'm scared!\" One morning, a soft wind blew. Rousse let go. She twirled. She danced in the air. How wonderful! She landed on a carpet of soft leaves. Change can feel scary. But it's also a brand new adventure."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Tout en haut d’un grand chêne vivait une petite feuille. Elle s’appelait Rousse.",
+    "en": "High in a big oak tree lived a little leaf named Rousse."
+   },
+   "visual": "wide shot, a big old oak tree on a green hill under a summer sky, the camera rising toward a small leaf at the top",
+   "camera": "slow tilt up",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "L’été, elle était verte et brillante. Puis l’automne arriva. Rousse devint jaune, puis orange, puis rouge.",
+    "en": "In summer, she was shiny and green. In autumn, she turned yellow, then orange, then red."
+   },
+   "visual": "close-up of the small leaf on an oak branch, bright green and shiny, summer light, other green leaves around",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same small leaf on the same branch turned bright red, the leaves around it yellow and orange, soft autumn light"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Autour d’elle, les autres feuilles se détachaient et s’envolaient.",
+    "en": "All around her, the other leaves floated away."
+   },
+   "visual": "medium shot, an oak branch in autumn, many yellow and orange leaves letting go and flying away in the wind",
+   "camera": "slow pan right",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Mais Rousse s’accrochait de toutes ses forces. « Je ne veux pas partir ! J’ai peur ! »",
+    "en": "But Rousse held on with all her might. \"I don't want to go! I'm scared!\""
+   },
+   "visual": "close-up of the red leaf clinging alone to a bare twig, trembling, grey autumn sky behind",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Un matin, le vent souffla tout doucement. Rousse lâcha la branche.",
+    "en": "One morning, a soft wind blew. Rousse let go."
+   },
+   "visual": "medium shot, a bare oak branch in soft morning light, the red leaf letting go of the twig",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Elle tourna. Elle dansa dans l’air. C’était merveilleux !",
+    "en": "She twirled. She danced in the air. How wonderful!"
+   },
+   "visual": "the red leaf keeps drifting down away from the branch, spinning and twirling gracefully in the air",
+   "camera": "slow tilt down",
+   "continuity": "chain"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Elle se posa sur un tapis de feuilles toutes douces.",
+    "en": "She landed on a carpet of soft leaves."
+   },
+   "visual": "close-up of the red leaf landing gently on a soft carpet of yellow, orange and brown autumn leaves",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Changer fait parfois peur. Mais c’est aussi le début d’une nouvelle aventure.",
+    "en": "Change can feel scary. But it's also a brand new adventure."
+   },
+   "visual": "wide shot, the big oak tree with bare branches on the hill, the ground covered in colorful leaves, gentle golden morning light",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 8,
+  "fr": {
+   "title": "Rousse, la feuille qui ne voulait pas tomber 🍂",
+   "description": "Rousse est une petite feuille de chêne. L'automne arrive et toutes ses amies s'envolent, mais elle a peur de lâcher sa branche… 🍁\nUne histoire d'automne pour aider les enfants à apprivoiser le changement.\n\n#shorts #automne #histoirepourenfant #changement",
+   "tags": [
+    "automne enfant",
+    "feuille",
+    "peur du changement",
+    "conte pour enfant",
+    "saisons",
+    "histoire du soir"
+   ]
+  },
+  "en": {
+   "title": "Rousse, the Leaf Who Didn't Want to Fall 🍂",
+   "description": "Rousse is a little oak leaf. Autumn is here and all her friends are flying away, but she is scared to let go of her branch… 🍁\nAn autumn story to help children feel brave about change.\n\n#shorts #autumn #bedtimestory #kidsstory #change",
+   "tags": [
+    "autumn story for kids",
+    "leaf story",
+    "bedtime story for kids",
+    "change",
+    "kids story",
+    "fall"
+   ]
+  }
+ }
+}

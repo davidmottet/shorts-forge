@@ -1,0 +1,120 @@
+{
+ "title": "Plouf, le caneton qui n'osait pas nager",
+ "slug": "plouf-le-caneton",
+ "style": "cartoon-pastel",
+ "subject": "a small fluffy yellow duckling with a little orange beak",
+ "narration": {
+  "fr": "Plouf était un petit caneton. Ses frères et sœurs nageaient déjà sur la mare. Mais Plouf, lui, restait sur le bord. L'eau avait l'air froide. Et profonde. Et un peu effrayante. « Et si je coulais ? » Maman cane l'attendait au milieu de la mare. « Essaie juste avec une patte », dit-elle. Plouf posa une patte. L'eau était douce. Il posa la deuxième. Puis il se laissa glisser. Et… il flottait ! Ses petites pattes pédalaient toutes seules. Il nageait ! Plouf fit le tour de la mare en riant. La première fois, ça fait toujours un peu peur. Mais c'est comme ça qu'on découvre des choses merveilleuses.",
+  "en": "Splash was a little duckling. His brothers and sisters were already swimming. But Splash stayed on the bank. The water looked cold. And deep. And a bit scary. \"What if I sink?\" Mother Duck waited in the middle of the pond. \"Just try one foot,\" she said. Splash dipped one foot. The water was soft. Then the other. Then he slid in. And… he was floating! His little feet paddled by themselves. He was swimming! Splash swam around the pond, laughing. The first time is always a little scary. But that's how we discover wonderful things."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Plouf était un petit caneton. Ses frères et sœurs nageaient déjà sur la mare.",
+    "en": "Splash was a little duckling. His brothers and sisters were already swimming."
+   },
+   "visual": "wide shot, a sunny pond surrounded by reeds, several ducklings swimming on the water, one duckling standing alone on the grassy bank",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Mais Plouf, lui, restait sur le bord. L'eau avait l'air froide. Et profonde. Et un peu effrayante.",
+    "en": "But Splash stayed on the bank. The water looked cold. And deep. And a bit scary."
+   },
+   "visual": "close-up of the duckling on the edge of the pond, looking down at the dark water, worried",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "« Et si je coulais ? » Maman cane l'attendait au milieu de la mare. « Essaie juste avec une patte », dit-elle.",
+    "en": "\"What if I sink?\" Mother Duck waited in the middle of the pond. \"Just try one foot,\" she said."
+   },
+   "visual": "medium shot, a mother duck floating in the middle of the pond, turned toward the bank, smiling and encouraging",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Plouf posa une patte. L'eau était douce. Il posa la deuxième.",
+    "en": "Splash dipped one foot. The water was soft. Then the other."
+   },
+   "visual": "close-up of a small orange webbed foot touching the surface of the pond, gentle ripples spreading",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Puis il se laissa glisser. Et… il flottait !",
+    "en": "Then he slid in. And… he was floating!"
+   },
+   "visual": "medium shot, the duckling floating on the pond for the first time, eyes wide, surprised and happy, ripples around it",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Ses petites pattes pédalaient toutes seules. Il nageait !",
+    "en": "His little feet paddled by themselves. He was swimming!"
+   },
+   "visual": "the duckling starts swimming forward on the pond, small ripples trailing behind it, smiling",
+   "camera": "slow drift right",
+   "continuity": "chain"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Plouf fit le tour de la mare en riant.",
+    "en": "Splash swam around the pond, laughing."
+   },
+   "visual": "wide shot, the duckling swimming happily around the pond with its brothers and sisters, laughing, reeds and lily pads",
+   "camera": "slow pan left",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "La première fois, ça fait toujours un peu peur. Mais c'est comme ça qu'on découvre des choses merveilleuses.",
+    "en": "The first time is always a little scary. But that's how we discover wonderful things."
+   },
+   "visual": "wide shot, the mother duck and all the ducklings floating together on the calm pond in golden evening light",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 5,
+  "fr": {
+   "title": "Plouf, le petit caneton qui n'osait pas nager 🐥",
+   "description": "Tous les canetons nagent déjà… sauf Plouf, qui a un peu peur de l'eau. Avec l'aide de sa maman, il va tenter sa toute première fois. 💦\nUne histoire pour encourager les enfants à essayer de nouvelles choses.\n\n#shorts #histoirepourenfant #courage #caneton",
+   "tags": [
+    "courage enfant",
+    "essayer nouvelles choses",
+    "caneton",
+    "peur de l'eau",
+    "conte pour enfant",
+    "histoire courte enfant"
+   ]
+  },
+  "en": {
+   "title": "Splash, the Little Duckling Who Was Afraid to Swim 🐥",
+   "description": "All his brothers and sisters are swimming, but Splash stays on the bank. With his mommy's help, he tries… just one little foot. 🐥💧\n\n#shorts #bedtimestory #kidsstory #courage #duckling",
+   "tags": [
+    "bedtime story for kids",
+    "duckling story",
+    "courage",
+    "first time",
+    "kids story",
+    "story for toddlers"
+   ]
+  }
+ }
+}

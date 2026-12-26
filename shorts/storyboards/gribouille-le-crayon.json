@@ -1,0 +1,131 @@
+{
+  "title": "Gribouille, le crayon qui avait peur de rater",
+  "slug": "gribouille-le-crayon",
+  "style": "papier-decoupe",
+  "subject": "a small red wax crayon with a round friendly face and tiny arms",
+  "narration": {
+    "fr": "Dans une jolie trousse bleue vivait un petit crayon rouge. Il s'appelait Gribouille. Gribouille n'osait jamais dessiner. « Et si je dépasse ? Et si c'est raté ? » Un soir, une petite fille ouvrit la trousse et le prit dans sa main. Elle voulut dessiner un soleil. Oups ! Le trait fila tout de travers. Gribouille voulut se cacher. Mais la petite fille regardait le trait en souriant. « Regarde, on dirait une queue ! » Elle ajouta deux oreilles et des moustaches. Le soleil raté était devenu un chat tout rond, tout joyeux. Gribouille n'en revenait pas. Une erreur pouvait donc devenir une surprise ! Ce soir-là, Gribouille s'endormit en rêvant de nouveaux dessins.",
+    "en": "In a blue pencil case lived Scribble, a little red crayon. Scribble never dared to draw. \"What if I go wrong?\" One evening, a little girl opened the case and picked him up. She drew a sun. Oops! The line went all wobbly. Scribble wanted to hide. But the girl smiled at the line. \"Look, like a tail!\" She added two ears and whiskers. The wobbly sun had become a round, happy cat. Scribble was amazed. A mistake could be a surprise! That night, Scribble drifted off, dreaming of drawings."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Dans une jolie trousse bleue vivait un petit crayon rouge. Il s'appelait Gribouille.",
+        "en": "In a blue pencil case lived Scribble, a little red crayon."
+      },
+      "visual": "wide shot, a child's wooden desk in a cosy bedroom at evening, an open blue pencil case among sheets of paper, the crayon peeking out between other crayons, warm lamp light",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Gribouille n'osait jamais dessiner. « Et si je dépasse ? Et si c'est raté ? »",
+        "en": "Scribble never dared to draw. \"What if I go wrong?\""
+      },
+      "visual": "close-up, the crayon huddled at the bottom of the pencil case, looking worriedly at a blank white sheet of paper lying nearby, soft lamp light",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "Un soir, une petite fille ouvrit la trousse et le prit dans sa main.",
+        "en": "One evening, a little girl opened the case and picked him up."
+      },
+      "visual": "medium shot, a little girl in pyjamas sitting at the desk, opening the pencil case and lifting the crayon in her small hand, warm lamp light",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Elle voulut dessiner un soleil. Oups ! Le trait fila tout de travers.",
+        "en": "She drew a sun. Oops! The line went all wobbly."
+      },
+      "visual": "close-up of a white sheet of paper, a small hand holding the crayon and drawing a round shape, the red line slipping sideways into a crooked wobbly tail",
+      "camera": "slow drift right",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Gribouille voulut se cacher. Mais la petite fille regardait le trait en souriant.",
+        "en": "Scribble wanted to hide. But the girl smiled at the line."
+      },
+      "visual": "the hand lifting the crayon away from the paper, the crayon looking embarrassed, the girl's smiling face leaning closer to the crooked red line",
+      "camera": "static camera",
+      "continuity": "chain"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "« Regarde, on dirait une queue ! » Elle ajouta deux oreilles et des moustaches.",
+        "en": "\"Look, like a tail!\" She added two ears and whiskers."
+      },
+      "visual": "medium shot, the girl laughing and pointing at the crooked line on the paper, the crayon in her other hand, warm lamp light on the desk",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "Le soleil raté était devenu un chat tout rond, tout joyeux.",
+        "en": "The wobbly sun had become a round, happy cat."
+      },
+      "visual": "top-down shot of the sheet of paper on the desk, a crooked red circle with a wobbly line trailing from it, warm lamp light",
+      "camera": "static camera",
+      "continuity": "flf",
+      "end_visual": "top-down shot of the same sheet of paper, the red circle now a round smiling cat drawing with pointy ears, whiskers and a curly tail"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Gribouille n'en revenait pas. Une erreur pouvait donc devenir une surprise !",
+        "en": "Scribble was amazed. A mistake could be a surprise!"
+      },
+      "visual": "close-up, the crayon standing upright on the desk beside the cat drawing, eyes wide with wonder, warm lamp light",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "Ce soir-là, Gribouille s'endormit en rêvant de nouveaux dessins.",
+        "en": "That night, Scribble drifted off, dreaming of drawings."
+      },
+      "visual": "wide shot, the quiet bedroom at night, the crayon asleep in the open pencil case on the desk, the cat drawing pinned on the wall, soft moonlight from the window",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 1,
+    "fr": {
+      "title": "Gribouille, le crayon qui avait peur de rater ✏️",
+      "description": "Gribouille, le petit crayon rouge, n'ose jamais dessiner : et s'il ratait ? Un soir, un trait de travers va lui réserver une belle surprise. ✏️🐱\nUne histoire du soir pour apprendre que les erreurs peuvent devenir magiques.\n\n#shorts #histoirepourenfant #contedusoir #dessin",
+      "tags": [
+        "histoire pour enfant",
+        "conte du soir",
+        "crayon",
+        "dessin",
+        "droit à l'erreur",
+        "histoire du soir"
+      ]
+    },
+    "en": {
+      "title": "Scribble, the Crayon Who Was Afraid of Mistakes ✏️",
+      "description": "Scribble the little red crayon never dares to draw. What if he goes wrong? One evening, a wobbly line turns into a wonderful surprise. ✏️🐱\nA gentle bedtime story about mistakes and creativity.\n\n#shorts #bedtimestory #kidsstory #drawing",
+      "tags": [
+        "bedtime story for kids",
+        "crayon story",
+        "mistakes are ok",
+        "drawing",
+        "kids story",
+        "story for toddlers"
+      ]
+    }
+  }
+}

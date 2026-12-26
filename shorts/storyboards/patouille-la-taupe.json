@@ -1,0 +1,131 @@
+{
+  "title": "Patouille, la taupe qui n'avait jamais vu le ciel",
+  "slug": "patouille-la-taupe",
+  "style": "papier-decoupe",
+  "subject": "a small round dark grey mole with a pink nose and tiny pink paws",
+  "narration": {
+    "fr": "Sous un grand jardin, dans un tunnel tout noir, vivait Patouille la petite taupe. Patouille connaissait chaque racine, chaque caillou. Mais elle n'avait jamais vu le ciel. « Là-haut, il paraît qu'il y a des lumières », lui dit un ver de terre. Alors, une nuit, Patouille creusa, creusa, tout droit vers le haut. Et pop ! Son petit nez sortit dans l'herbe fraîche. Elle leva la tête. Le ciel était plein de petits points qui brillaient. « Oh ! Des petits cailloux de lumière ! » chuchota-t-elle, tout émerveillée. Elle resta longtemps à les regarder, le museau dans le vent. Puis elle redescendit dans son tunnel, avec des étoiles plein les yeux.",
+    "en": "Under a big garden, in a dark tunnel, lived Pip the mole. Pip knew every root and pebble. She'd never seen the sky. \"They say there are little lights up there,\" an earthworm told her. So one night, Pip dug and dug, straight up. Pop! Her nose poked into the cool grass. She looked up. The sky was full of tiny shining dots. \"Oh! Little pebbles of light!\" she whispered, amazed. She gazed and gazed, her nose in the breeze. Then she slipped back down, with stars in her eyes."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Sous un grand jardin, dans un tunnel tout noir, vivait Patouille la petite taupe.",
+        "en": "Under a big garden, in a dark tunnel, lived Pip the mole."
+      },
+      "visual": "wide cross-section shot of a garden at night, flowers and grass on top, below the earth a network of dark tunnels with the mole in a small round burrow",
+      "camera": "slow tilt down",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Patouille connaissait chaque racine, chaque caillou. Mais elle n'avait jamais vu le ciel.",
+        "en": "Pip knew every root and pebble. She'd never seen the sky."
+      },
+      "visual": "medium shot inside an earthy tunnel, the mole touching tangled roots and smooth pebbles with its paws, dim warm glow",
+      "camera": "slow pan right",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "« Là-haut, il paraît qu'il y a des lumières », lui dit un ver de terre.",
+        "en": "\"They say there are little lights up there,\" an earthworm told her."
+      },
+      "visual": "close-up inside the tunnel, a friendly pink earthworm poking out of the earth wall and talking to the mole, soft dim light",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Alors, une nuit, Patouille creusa, creusa, tout droit vers le haut.",
+        "en": "So one night, Pip dug and dug, straight up."
+      },
+      "visual": "medium shot, the mole digging upward through brown soil, little clumps of earth flying, a narrow vertical tunnel opening above it",
+      "camera": "slow tilt up",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Et pop ! Son petit nez sortit dans l'herbe fraîche.",
+        "en": "Pop! Her nose poked into the cool grass."
+      },
+      "visual": "close-up at ground level at night, the mole's head popping out of a small mound of earth in dewy grass, moonlight",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Elle leva la tête. Le ciel était plein de petits points qui brillaient.",
+        "en": "She looked up. The sky was full of tiny shining dots."
+      },
+      "visual": "the mole lifting its head out of the earth mound and looking up, wide-eyed, at the starry night sky above the garden",
+      "camera": "slow tilt up",
+      "continuity": "chain"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "« Oh ! Des petits cailloux de lumière ! » chuchota-t-elle, tout émerveillée.",
+        "en": "\"Oh! Little pebbles of light!\" she whispered, amazed."
+      },
+      "visual": "close-up, the mole's face turned upward in amazement, its tiny paws pressed together, soft starlight on its fur",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Elle resta longtemps à les regarder, le museau dans le vent.",
+        "en": "She gazed and gazed, her nose in the breeze."
+      },
+      "visual": "wide shot from behind, the mole sitting on its earth mound in the quiet garden, the night sky deep blue with only a few stars",
+      "camera": "static camera",
+      "continuity": "flf",
+      "end_visual": "same wide shot from behind, the sky now filled with countless bright stars and a glowing moon risen above the trees, the mole still gazing up"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "Puis elle redescendit dans son tunnel, avec des étoiles plein les yeux.",
+        "en": "Then she slipped back down, with stars in her eyes."
+      },
+      "visual": "wide cross-section shot of the garden at night, the mole curled up asleep in its round burrow underground, stars twinkling in the sky above",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 8,
+    "fr": {
+      "title": "Patouille, la taupe qui n'avait jamais vu le ciel 🌟",
+      "description": "Patouille la petite taupe connaît chaque racine de son tunnel, mais elle n'a jamais vu le ciel. Une nuit, elle creuse tout droit vers le haut… et découvre les étoiles. 🌟\nUne histoire du soir douce et émerveillée, pour bien s'endormir.\n\n#shorts #histoirepourenfant #contedusoir #etoiles",
+      "tags": [
+        "histoire pour enfant",
+        "conte du soir",
+        "taupe",
+        "étoiles",
+        "découverte",
+        "histoire pour dormir"
+      ]
+    },
+    "en": {
+      "title": "Pip the Mole Sees the Sky for the First Time 🌟",
+      "description": "Pip the little mole knows every root in her tunnel, but she has never seen the sky. One night she digs straight up and finds the stars. 🌟\nA gentle, wonder-filled bedtime story to drift off to.\n\n#shorts #bedtimestory #kidsstory #stars",
+      "tags": [
+        "bedtime story for kids",
+        "mole story",
+        "stars",
+        "sleepy story",
+        "kids story",
+        "story for toddlers"
+      ]
+    }
+  }
+}

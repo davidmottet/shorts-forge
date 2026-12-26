@@ -1,0 +1,98 @@
+{
+  "title": "Nouk, le petit pingouin qui avait peur de l'eau",
+  "slug": "nouk-le-pingouin",
+  "style": "papier-decoupe",
+  "subject": "a small round baby penguin with fluffy grey down and big shiny black eyes",
+  "narration": {
+    "fr": "Sur la banquise, tous les pingouins plongeaient dans la mer. Tous, sauf Nouk. Nouk restait au bord. L'eau était si grande, si froide, si profonde. « Et si je coulais ? » pensait-il, les pattes toutes tremblantes. Sa maman s'approcha doucement et lui prit l'aile. « On y va ensemble. Juste un petit pas. » Nouk ferma les yeux… et plouf ! Il ouvrit les yeux. Sous l'eau, tout était bleu, calme et plein de poissons brillants. Nouk battit des ailes. Il ne coulait pas : il volait dans l'eau ! Ce soir-là, sur la banquise, Nouk souriait. Sa peur était restée au bord.",
+    "en": "On the ice, all the little penguins were diving into the sea. All of them, except Nouk. Nouk stayed at the edge. The water was so big, so cold, so deep. \"What if I sink?\" he thought, his little feet trembling. His mommy came close and gently took his wing. \"We'll go together. Just one little step.\" Nouk closed his eyes… and splash! He opened his eyes. Under the water, everything was blue and calm, and full of shiny little fish. Nouk flapped his wings. He wasn't sinking. He was flying through the water! That night, on the ice, Nouk was smiling. His fear had stayed behind, at the edge."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {"fr": "Sur la banquise, tous les pingouins plongeaient dans la mer. Tous, sauf Nouk.",
+                    "en": "On the ice, all the little penguins were diving into the sea. All of them, except Nouk."},
+      "visual": "wide shot, a paper-cut ice floe under a pale blue sky, several adult penguins diving into the dark blue sea, the small penguin standing alone at the back",
+      "camera": "slow pan right",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {"fr": "Nouk restait au bord. L'eau était si grande, si froide, si profonde.",
+                    "en": "Nouk stayed at the edge. The water was so big, so cold, so deep."},
+      "visual": "medium shot, the small penguin standing at the very edge of the ice, looking down at the wide dark water below, tiny waves",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {"fr": "« Et si je coulais ? » pensait-il, les pattes toutes tremblantes.",
+                    "en": "\"What if I sink?\" he thought, his little feet trembling."},
+      "visual": "close-up of the small penguin at the ice edge, worried big eyes looking down, its little feet trembling, small ripples in the water below",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {"fr": "Sa maman s'approcha doucement et lui prit l'aile.",
+                    "en": "His mommy came close and gently took his wing."},
+      "visual": "medium shot, a tall adult penguin mother walking up beside the small penguin on the ice and gently touching its wing with hers",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {"fr": "« On y va ensemble. Juste un petit pas. »",
+                    "en": "\"We'll go together. Just one little step.\""},
+      "visual": "the mother and the small penguin now standing side by side at the ice edge, wing in wing, both turning to face the water",
+      "camera": "slow push in",
+      "continuity": "chain"
+    },
+    {
+      "id": 6,
+      "narration": {"fr": "Nouk ferma les yeux… et plouf !",
+                    "en": "Nouk closed his eyes… and splash!"},
+      "visual": "wide shot, the small penguin jumping from the ice edge into the sea with a big splash of white water drops",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 7,
+      "narration": {"fr": "Il ouvrit les yeux. Sous l'eau, tout était bleu, calme et plein de poissons brillants.",
+                    "en": "He opened his eyes. Under the water, everything was blue and calm, and full of shiny little fish."},
+      "visual": "underwater wide shot, the small penguin floating in calm bright blue water, eyes wide open, surrounded by small shiny silver fish and soft light rays",
+      "camera": "slow drift right",
+      "continuity": "cut"
+    },
+    {
+      "id": 8,
+      "narration": {"fr": "Nouk battit des ailes. Il ne coulait pas : il volait dans l'eau !",
+                    "en": "Nouk flapped his wings. He wasn't sinking. He was flying through the water!"},
+      "visual": "the small penguin starting to swim fast with wings spread like flying, bubbles trailing behind, the fish swirling around it",
+      "camera": "slow pan left",
+      "continuity": "chain"
+    },
+    {
+      "id": 9,
+      "narration": {"fr": "Ce soir-là, sur la banquise, Nouk souriait. Sa peur était restée au bord.",
+                    "en": "That night, on the ice, Nouk was smiling. His fear had stayed behind, at the edge."},
+      "visual": "wide shot at dusk, the ice floe under an orange and pink sky, the small penguin sitting next to its mother, both calm, the sea quiet",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 7,
+    "fr": {
+      "title": "Nouk, le petit pingouin qui avait peur de l'eau 🐧",
+      "description": "Tous les pingouins plongent… sauf Nouk, qui a peur de l'eau. Avec sa maman, il va faire un tout petit pas, et découvrir un monde merveilleux. 🐧💙\nUne histoire du soir sur la peur et le courage.\n\n#shorts #histoirepourenfant #pingouin #courage",
+      "tags": ["histoire pour enfant", "pingouin", "peur de l'eau", "courage", "conte du soir", "histoire du soir"]
+    },
+    "en": {
+      "title": "Nouk, the Little Penguin Who Was Afraid of Water 🐧",
+      "description": "All the penguins dive into the sea… except Nouk, who is scared of the water. With his mommy, he takes one little step and discovers a wonderful world. 🐧💙\nA gentle bedtime story about fear and courage.\n\n#shorts #bedtimestory #kidsstory #penguin",
+      "tags": ["bedtime story for kids", "penguin story", "afraid of water", "courage", "kids story", "story for toddlers"]
+    }
+  }
+}

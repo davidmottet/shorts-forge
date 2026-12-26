@@ -1,0 +1,535 @@
+{
+ "id": "ShortsContesDuJour",
+ "name": "Shorts : contes du jour (API Claude)",
+ "active": true,
+ "settings": {
+  "executionOrder": "v1",
+  "timezone": "Europe/Paris",
+  "errorWorkflow": "ErreurN8nNtfy",
+  "saveManualExecutions": true
+ },
+ "nodes": [
+  {
+   "id": "d1",
+   "name": "Chaque soir à 20 h",
+   "type": "n8n-nodes-base.scheduleTrigger",
+   "typeVersion": 1.2,
+   "position": [
+    0,
+    0
+   ],
+   "parameters": {
+    "rule": {
+     "interval": [
+      {
+       "field": "cronExpression",
+       "expression": "0 20 * * *"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "d2",
+   "name": "Test manuel",
+   "type": "n8n-nodes-base.manualTrigger",
+   "typeVersion": 1,
+   "position": [
+    0,
+    200
+   ],
+   "parameters": {}
+  },
+  {
+   "id": "d0",
+   "name": "Depuis la page",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    0,
+    400
+   ],
+   "webhookId": "c0ntes-l4nc3r-0001-0001-000000000001",
+   "parameters": {
+    "httpMethod": "POST",
+    "path": "contes-lancer",
+    "responseMode": "onReceived",
+    "options": {}
+   }
+  },
+  {
+   "id": "d4",
+   "name": "Préparer",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    240,
+    200
+   ],
+   "parameters": {
+    "jsCode": "// Réglages lus sur le site contes (http://contes:8000/config) : thème, nombre, pause, modèle, effort.\n// Depuis la page (webhook) : jeton X-Contes-Token obligatoire, lancement même en pause, thème/nombre du corps prioritaires.\nconst inp = $input.first().json || {};\nlet manual = false, over = {};\nif (inp.headers) {\n  if ((inp.headers['x-contes-token'] || '') !== '__CONTES_TOKEN__') { console.log('contes-lancer : jeton invalide'); return []; }\n  manual = true; over = inp.body || {};\n}\nconst cfg = await this.helpers.httpRequest({ url: 'http://contes:8000/config', json: true });\nif (!manual && !cfg.active) { console.log('contes : en pause'); return []; }\nif (!manual && (cfg.source || 'api') !== 'api') { console.log('contes : source = ' + cfg.source + ', le lot API ne part pas'); return []; }\nconst theme = String(over.theme || cfg.theme || '').trim();\nif (!theme) return [];\nreturn [{ json: { theme, count: Math.min(10, Math.max(1, Number(over.count || cfg.count) || 5)), model: cfg.model || null, effort: cfg.effort || null, manual } }];"
+   }
+  },
+  {
+   "id": "d5",
+   "name": "Lire les titres existants",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    480,
+    200
+   ],
+   "parameters": {
+    "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/Shorts/records",
+    "options": {},
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth"
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "CRED_GRIST",
+     "name": "Grist"
+    }
+   }
+  },
+  {
+   "id": "d6",
+   "name": "Préparer la demande",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    720,
+    200
+   ],
+   "parameters": {
+    "jsCode": "// Tous les titres et slugs déjà dans la table Shorts : le modèle doit les éviter (contes_api.py y ajoute storyboards/).\nconst cfg = $('Préparer').first().json;\nconst titles = [], slugs = [];\nfor (const r of ($input.first().json.records || [])) {\n  if (r.fields.Titre) titles.push(r.fields.Titre);\n  try { const s = JSON.parse(r.fields.Storyboard || ''); if (s.slug) slugs.push(s.slug); } catch (e) {}\n}\nconst body = { theme: cfg.theme, count: cfg.count, exclude_titles: titles, exclude_slugs: slugs };\nif (cfg.model) body.model = cfg.model;\nif (cfg.effort) body.effort = cfg.effort;\nreturn [{ json: body }];"
+   }
+  },
+  {
+   "id": "d7",
+   "name": "Lancer les contes",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    960,
+    200
+   ],
+   "parameters": {
+    "url": "http://shorts-runner:8000/tales",
+    "options": {},
+    "method": "POST",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify($json) }}"
+   }
+  },
+  {
+   "id": "d8",
+   "name": "Attendre 1 min",
+   "type": "n8n-nodes-base.wait",
+   "typeVersion": 1.1,
+   "position": [
+    1200,
+    200
+   ],
+   "parameters": {
+    "amount": 1,
+    "unit": "minutes"
+   }
+  },
+  {
+   "id": "d9",
+   "name": "État du travail",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1440,
+    200
+   ],
+   "parameters": {
+    "url": "=http://shorts-runner:8000/jobs/{{ $('Lancer les contes').first().json.job }}",
+    "options": {}
+   }
+  },
+  {
+   "id": "d10",
+   "name": "Fini ?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    1680,
+    200
+   ],
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "strict",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "d10c",
+       "leftValue": "={{ $json.status }}",
+       "rightValue": "done",
+       "operator": {
+        "type": "string",
+        "operation": "equals"
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   }
+  },
+  {
+   "id": "d11",
+   "name": "Échec ?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    1680,
+    400
+   ],
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "strict",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "d11c",
+       "leftValue": "={{ $json.status }}",
+       "rightValue": "failed",
+       "operator": {
+        "type": "string",
+        "operation": "equals"
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   }
+  },
+  {
+   "id": "d12",
+   "name": "Lignes Grist",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1920,
+    100
+   ],
+   "parameters": {
+    "jsCode": "// Un conte valide = une ligne Shorts (Titre + Storyboard) ; Statut, Langues et Style vides : tout vient du JSON.\nconst r = $json.result || {};\nconst tales = r.tales || [];\nreturn [{ json: { records: tales.map(t => ({ fields: { Titre: t.title, Storyboard: JSON.stringify(t, null, 2) } })),\n  titles: tales.map(t => t.title), rejected: r.rejected || [], cost: r.cost_usd, rounds: r.rounds, seconds: r.seconds, model: r.model } }];"
+   }
+  },
+  {
+   "id": "d13",
+   "name": "Ajouter à Grist",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    2160,
+    100
+   ],
+   "parameters": {
+    "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/Shorts/records",
+    "options": {},
+    "method": "POST",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ records: $json.records }) }}"
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "CRED_GRIST",
+     "name": "Grist"
+    }
+   }
+  },
+  {
+   "id": "d14",
+   "name": "Bilan",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    2400,
+    100
+   ],
+   "parameters": {
+    "jsCode": "const l = $('Lignes Grist').first().json;\nconst cfg = $('Préparer').first().json;\nconst lignes = [`${l.titles.length} conte(s) ajouté(s) pour cette nuit (thème : ${cfg.theme}${cfg.manual ? ', lancé depuis la page' : ''})`];\nfor (const t of l.titles) lignes.push('• ' + t);\nfor (const r of l.rejected) lignes.push(`✗ rejeté : ${r.title} (${(r.issues || []).slice(0, 2).join(' ; ')})`);\nlignes.push(`${l.model}, ${l.rounds} tour(s), ${Math.round((l.seconds || 0) / 60)} min, ${l.cost} $`);\nreturn [{ json: { titre: `Contes du jour : ${l.titles.length} ajouté(s)`, message: lignes.join('\\n'), tags: l.rejected.length ? 'warning' : 'books' } }];"
+   }
+  },
+  {
+   "id": "d15",
+   "name": "Notifier",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    2640,
+    100
+   ],
+   "parameters": {
+    "url": "http://ntfy:80/journal",
+    "options": {},
+    "method": "POST",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendHeaders": true,
+    "headerParameters": {
+     "parameters": [
+      {
+       "name": "Title",
+       "value": "={{ $json.titre }}"
+      },
+      {
+       "name": "Tags",
+       "value": "={{ $json.tags }}"
+      },
+      {
+       "name": "Click",
+       "value": "https://contes.lan.example.com"
+      }
+     ]
+    },
+    "sendBody": true,
+    "contentType": "raw",
+    "rawContentType": "text/plain; charset=utf-8",
+    "body": "={{ $json.message }}"
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "CRED_NTFY",
+     "name": "Header Auth account"
+    }
+   }
+  },
+  {
+   "id": "d16",
+   "name": "Notifier l'échec",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1920,
+    400
+   ],
+   "parameters": {
+    "url": "http://ntfy:80/journal",
+    "options": {},
+    "method": "POST",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendHeaders": true,
+    "headerParameters": {
+     "parameters": [
+      {
+       "name": "Title",
+       "value": "Contes du jour : échec"
+      },
+      {
+       "name": "Tags",
+       "value": "warning"
+      },
+      {
+       "name": "Priority",
+       "value": "high"
+      },
+      {
+       "name": "Click",
+       "value": "https://contes.lan.example.com"
+      }
+     ]
+    },
+    "sendBody": true,
+    "contentType": "raw",
+    "rawContentType": "text/plain; charset=utf-8",
+    "body": "=Contes du jour : échec de contes_api.py\n{{ (typeof $json.error === 'string' ? $json.error : JSON.stringify($json.error || '')).slice(0, 1500) }}\n{{ ($json.log_tail || []).join('\\n') }}"
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "CRED_NTFY",
+     "name": "Header Auth account"
+    }
+   }
+  }
+ ],
+ "connections": {
+  "Chaque soir à 20 h": {
+   "main": [
+    [
+     {
+      "node": "Préparer",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Test manuel": {
+   "main": [
+    [
+     {
+      "node": "Préparer",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Depuis la page": {
+   "main": [
+    [
+     {
+      "node": "Préparer",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Préparer": {
+   "main": [
+    [
+     {
+      "node": "Lire les titres existants",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Lire les titres existants": {
+   "main": [
+    [
+     {
+      "node": "Préparer la demande",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Préparer la demande": {
+   "main": [
+    [
+     {
+      "node": "Lancer les contes",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Lancer les contes": {
+   "main": [
+    [
+     {
+      "node": "Attendre 1 min",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Attendre 1 min": {
+   "main": [
+    [
+     {
+      "node": "État du travail",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "État du travail": {
+   "main": [
+    [
+     {
+      "node": "Fini ?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Fini ?": {
+   "main": [
+    [
+     {
+      "node": "Lignes Grist",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Échec ?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Lignes Grist": {
+   "main": [
+    [
+     {
+      "node": "Ajouter à Grist",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Ajouter à Grist": {
+   "main": [
+    [
+     {
+      "node": "Bilan",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Bilan": {
+   "main": [
+    [
+     {
+      "node": "Notifier",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Échec ?": {
+   "main": [
+    [
+     {
+      "node": "Notifier l'échec",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Attendre 1 min",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "title": "Flo, le flocon pas comme les autres",
+ "slug": "flo-le-flocon-unique",
+ "style": "papier-decoupe",
+ "subject": "a delicate six-pointed white snowflake with a soft blue glow",
+ "narration": {
+  "fr": "Il neigeait sur la montagne. Parmi des millions de flocons, il y avait Flo. Flo regardait les autres flocons. Et il s’inquiétait. « Je ne leur ressemble pas. Mes branches sont toutes différentes. » Il se sentait bizarre. Un peu seul. Puis il s’approcha d’un autre flocon. Lui aussi était différent. Et le suivant aussi ! Flo comprit alors un secret. Aucun flocon n’est pareil à un autre. Pas un seul, dans le monde entier. Chacun a sa forme à lui. Et tous ensemble, ils recouvrent la montagne d’un grand manteau blanc. Être différent, c’est ce qui nous rend uniques.",
+  "en": "Snow fell on the mountain. Among millions of snowflakes, there was Flo. Flo watched the others. And he began to worry. \"I don't look like them. My branches are all different.\" He felt strange. A little alone. Then he drifted to another snowflake. It was different too. And so was the next! Then Flo learned a secret. No two snowflakes are the same. Not one, in the whole world. Each one has its own shape. And together, they cover the mountain in a soft white blanket. Being different makes each of us special."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Il neigeait sur la montagne.",
+    "en": "Snow fell on the mountain."
+   },
+   "visual": "wide shot, a tall mountain at night under a deep blue sky, thick snow falling slowly over the slopes and pine trees",
+   "camera": "slow tilt down",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Parmi des millions de flocons, il y avait Flo. Flo regardait les autres flocons. Et il s’inquiétait.",
+    "en": "Among millions of snowflakes, there was Flo. Flo watched the others. And he began to worry."
+   },
+   "visual": "medium shot, one glowing snowflake floating among many plain identical white snowflakes, turned toward them, worried",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "« Je ne leur ressemble pas. Mes branches sont toutes différentes. » Il se sentait bizarre. Un peu seul.",
+    "en": "\"I don't look like them. My branches are all different.\" He felt strange. A little alone."
+   },
+   "visual": "close-up of the glowing snowflake alone in a dark blue sky, its six branches each shaped differently, its glow dim",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Puis il s’approcha d’un autre flocon. Lui aussi était différent. Et le suivant aussi !",
+    "en": "Then he drifted to another snowflake. It was different too. And so was the next!"
+   },
+   "visual": "medium shot, the glowing snowflake next to a second snowflake with clearly different branches, a third different one drifting in beside them",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Flo comprit alors un secret. Aucun flocon n’est pareil à un autre.",
+    "en": "Then Flo learned a secret. No two snowflakes are the same."
+   },
+   "visual": "a row of large snowflakes floating side by side in the night sky, every one with a unique shape, the glowing one among them",
+   "camera": "slow pan right",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Pas un seul, dans le monde entier.",
+    "en": "Not one, in the whole world."
+   },
+   "visual": "wide shot, snow falling over a whole valley at night, a small village with warm lit windows far below, mountains all around",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Chacun a sa forme à lui. Et tous ensemble, ils recouvrent la montagne d’un grand manteau blanc.",
+    "en": "Each one has its own shape. And together, they cover the mountain in a soft white blanket."
+   },
+   "visual": "wide shot, the mountain with dark rocks and bare slopes, snowflakes settling on it, first light of dawn",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same mountain fully covered in a smooth thick white blanket of snow, soft pink dawn sky"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Être différent, c’est ce qui nous rend uniques.",
+    "en": "Being different makes each of us special."
+   },
+   "visual": "close-up of the glowing snowflake resting on fresh snow among other sparkling flakes, warm morning sunlight",
+   "camera": "static camera",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 2,
+  "fr": {
+   "title": "Flo, le flocon pas comme les autres ❄️",
+   "description": "Flo est un petit flocon qui se trouve différent des autres. Mais il va découvrir un grand secret sur les flocons de neige… ❄️\nUne histoire d'hiver sur la différence et la confiance en soi.\n\n#shorts #hiver #histoirepourenfant #difference",
+   "tags": [
+    "histoire hiver enfant",
+    "flocon de neige",
+    "différence",
+    "confiance en soi",
+    "conte pour enfant",
+    "histoire du soir"
+   ]
+  },
+  "en": {
+   "title": "Flo, the One-of-a-Kind Snowflake ❄️",
+   "description": "Flo is a little snowflake who feels different from all the others. But he is about to discover a big secret about snowflakes… ❄️\nA gentle winter story about being different and believing in yourself.\n\n#shorts #bedtimestory #kidsstory #winter",
+   "tags": [
+    "bedtime story for kids",
+    "snowflake story",
+    "being different",
+    "self-confidence",
+    "winter story",
+    "kids story"
+   ]
+  }
+ }
+}

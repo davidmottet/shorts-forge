@@ -1,0 +1,122 @@
+{
+ "title": "Pompon, la petite citrouille",
+ "slug": "pompon-la-citrouille",
+ "style": "papier-decoupe",
+ "subject": "a small round orange pumpkin with a short curly green stem",
+ "narration": {
+  "fr": "Dans un champ d’automne poussait une petite citrouille. Elle s’appelait Pompon. Elle était plus petite que les autres. Une à une, les grosses citrouilles partaient vers les maisons. Pompon, elle, restait seule dans le champ. Puis le soir d’Halloween arriva. Une petite fille la trouva. « Tu es parfaite ! » dit-elle. Elle l’emporta chez elle. Elle lui dessina un grand sourire. Puis elle posa une petite bougie à l’intérieur. Pompon se mit à briller. Devant la maison, tous les enfants déguisés s’arrêtaient pour la regarder. Pompon n’était pas la plus grosse. Mais c’était la plus souriante.",
+  "en": "In an autumn field grew a little pumpkin named Pompon. She was smaller than the others. One by one, the big pumpkins were taken home. Pompon was left alone in the field. Then Halloween night came. A little girl found her. \"You're perfect!\" she said. She took her home and drew her a big smile. Then she put a little candle inside. Pompon began to glow. Outside, all the children in costumes stopped to look. Pompon wasn't the biggest. But she had the brightest smile."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Dans un champ d’automne poussait une petite citrouille. Elle s’appelait Pompon.",
+    "en": "In an autumn field grew a little pumpkin named Pompon."
+   },
+   "visual": "wide shot, an autumn field with orange and brown leaves, pumpkins in rows, warm afternoon light, one small pumpkin in the foreground",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Elle était plus petite que les autres.",
+    "en": "She was smaller than the others."
+   },
+   "visual": "medium shot, the small pumpkin between two huge round pumpkins that tower over it",
+   "camera": "slow tilt up",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Une à une, les grosses citrouilles partaient vers les maisons. Pompon, elle, restait seule dans le champ.",
+    "en": "One by one, the big pumpkins were taken home. Pompon was left alone in the field."
+   },
+   "visual": "wide shot, the autumn field full of big pumpkins around the small pumpkin, houses far away",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same autumn field almost empty, only the small pumpkin left alone among dry leaves, evening light"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Puis le soir d’Halloween arriva. Une petite fille la trouva. « Tu es parfaite ! » dit-elle.",
+    "en": "Then Halloween night came. A little girl found her. \"You're perfect!\" she said."
+   },
+   "visual": "medium shot, a little girl in a witch costume kneeling in the field at dusk, smiling at the small pumpkin, purple sky",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Elle l’emporta chez elle. Elle lui dessina un grand sourire.",
+    "en": "She took her home and drew her a big smile."
+   },
+   "visual": "close-up on a kitchen table, the small pumpkin with a big friendly smile carved into it, the girl's hands beside it",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Puis elle posa une petite bougie à l’intérieur. Pompon se mit à briller.",
+    "en": "Then she put a little candle inside. Pompon began to glow."
+   },
+   "visual": "close-up of the smiling carved pumpkin on a table in a dark room, unlit",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same smiling carved pumpkin glowing warm orange from a candle inside, soft light spreading on the table"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Devant la maison, tous les enfants déguisés s’arrêtaient pour la regarder.",
+    "en": "Outside, all the children in costumes stopped to look."
+   },
+   "visual": "wide shot, a house porch at night, the glowing smiling pumpkin on the steps, children in costumes gathered around it",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Pompon n’était pas la plus grosse. Mais c’était la plus souriante.",
+    "en": "Pompon wasn't the biggest. But she had the brightest smile."
+   },
+   "visual": "close-up of the glowing smiling pumpkin on the porch steps at night, calm and proud",
+   "camera": "static camera",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 7,
+  "fr": {
+   "title": "Pompon, la petite citrouille 🎃",
+   "description": "Pompon est la plus petite citrouille du champ. Personne ne la choisit… jusqu'au soir d'Halloween ! 🎃\nUne histoire d'Halloween douce pour les enfants : pas besoin d'être le plus gros pour briller.\n\n#shorts #halloween #histoirepourenfant #citrouille",
+   "tags": [
+    "halloween enfant",
+    "citrouille",
+    "histoire halloween",
+    "conte pour enfant",
+    "confiance en soi",
+    "automne"
+   ]
+  },
+  "en": {
+   "title": "Pompon, the Little Pumpkin 🎃",
+   "description": "Pompon is the smallest pumpkin in the field. Nobody picks her… until Halloween night! 🎃\nA gentle Halloween story for kids: you don't have to be the biggest to shine.\n\n#shorts #halloween #bedtimestory #kidsstory #pumpkin",
+   "tags": [
+    "halloween story for kids",
+    "pumpkin story",
+    "bedtime story for kids",
+    "self-confidence",
+    "kids story",
+    "halloween"
+   ]
+  }
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "title": "Lila, la luciole qui avait peur du noir",
+ "slug": "lila-la-luciole",
+ "style": "papier-decoupe",
+ "subject": "a tiny firefly with a glowing warm yellow tail and small round wings",
+ "narration": {
+  "fr": "Lila était une petite luciole. Mais elle avait un secret. Elle avait peur du noir. Chaque soir, elle se cachait sous une feuille. Les autres lucioles dansaient dans la nuit. Lila, elle, tremblait. Un soir, un petit lapin se perdit dans la forêt. Il ne voyait plus rien. Il pleurait. Lila l’entendit. Elle avait peur. Mais le lapin avait encore plus peur qu’elle. Alors, elle sortit de sa cachette. Et sa lumière s’alluma, toute douce. Le lapin la suivit jusqu’à son terrier. Ce soir-là, Lila comprit une chose. Quand on a peur du noir, on peut devenir la lumière.",
+  "en": "Lila was a little firefly with a secret. She feared the dark. Every night, she hid under a leaf. The other fireflies danced all night. Lila just trembled. One night, a little bunny got lost in the woods. He couldn't see. He cried. Lila heard him. She was scared, but the bunny was more scared. So she crept out, and her light glowed, soft and warm. The bunny followed her home. That night, Lila learned something. When you're afraid of the dark, you can become the light."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Lila était une petite luciole. Mais elle avait un secret.",
+    "en": "Lila was a little firefly with a secret."
+   },
+   "visual": "wide shot, a quiet forest at dusk under a deep blue sky, tall dark trees, one tiny warm light glowing low among the ferns",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Elle avait peur du noir. Chaque soir, elle se cachait sous une feuille.",
+    "en": "She feared the dark. Every night, she hid under a leaf."
+   },
+   "visual": "close-up of the firefly hiding under a large green leaf, peeking out shyly, its glow very faint",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Les autres lucioles dansaient dans la nuit. Lila, elle, tremblait.",
+    "en": "The other fireflies danced all night. Lila just trembled."
+   },
+   "visual": "wide shot, dozens of glowing fireflies dancing above a dark meadow at night, a big leaf in the foreground hiding a faint light",
+   "camera": "slow pan left",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Un soir, un petit lapin se perdit dans la forêt. Il ne voyait plus rien. Il pleurait.",
+    "en": "One night, a little bunny got lost in the woods. He couldn't see. He cried."
+   },
+   "visual": "medium shot, a small grey bunny alone on a dark forest path at night, ears drooping, crying, tall black tree trunks around",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Lila l’entendit. Elle avait peur. Mais le lapin avait encore plus peur qu’elle.",
+    "en": "Lila heard him. She was scared, but the bunny was more scared."
+   },
+   "visual": "close-up of the firefly at the edge of the leaf, turning toward the darkness, hesitant, dim glow",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Alors, elle sortit de sa cachette. Et sa lumière s’alluma, toute douce.",
+    "en": "So she crept out, and her light glowed, soft and warm."
+   },
+   "visual": "medium shot, the firefly hovering just outside the leaf in a dark forest, its tail barely glowing",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the firefly hovering in the open, its tail glowing bright and warm, soft golden light spreading over the leaves and ferns around it"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Le lapin la suivit jusqu’à son terrier.",
+    "en": "The bunny followed her home."
+   },
+   "visual": "wide shot, the glowing firefly leading the small grey bunny along a winding forest path at night toward a cozy burrow under a tree root",
+   "camera": "slow drift right",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Ce soir-là, Lila comprit une chose. Quand on a peur du noir, on peut devenir la lumière.",
+    "en": "That night, Lila learned something. When you're afraid of the dark, you can become the light."
+   },
+   "visual": "wide shot, the firefly glowing calmly above a burrow entrance at the foot of a big tree, a starry night sky above, peaceful",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 7,
+  "fr": {
+   "title": "Lila, la luciole qui avait peur du noir ✨",
+   "description": "Lila est une petite luciole qui a peur du noir. Mais une nuit, un petit lapin perdu a besoin de sa lumière… 🐰\nUne histoire du soir pour les enfants qui ont peur du noir.\n\n#shorts #peurdunoir #histoiredusoir #histoirepourenfant",
+   "tags": [
+    "peur du noir",
+    "histoire du soir",
+    "luciole",
+    "conte pour enfant",
+    "courage",
+    "histoire pour dormir"
+   ]
+  },
+  "en": {
+   "title": "Lila, the Firefly Who Was Afraid of the Dark ✨",
+   "description": "Lila is a little firefly who is scared of the dark. But one night, a lost little bunny needs her light… 🐰\nA bedtime story for children who are afraid of the dark.\n\n#shorts #bedtimestory #kidsstory #afraidofthedark",
+   "tags": [
+    "bedtime story for kids",
+    "afraid of the dark",
+    "firefly story",
+    "courage",
+    "kids story",
+    "story for toddlers"
+   ]
+  }
+ }
+}

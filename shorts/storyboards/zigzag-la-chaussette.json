@@ -1,0 +1,130 @@
+{
+  "title": "Zigzag, la chaussette qui avait perdu sa paire",
+  "slug": "zigzag-la-chaussette",
+  "style": "papier-decoupe",
+  "subject": "a small sock with bright red and yellow stripes and two button eyes",
+  "narration": {
+    "fr": "Au fond du panier à linge vivait Zigzag, une chaussette à rayures. Un matin, Zigzag se réveilla toute seule. Sa jumelle avait disparu ! Elle chercha sous le lit, derrière le radiateur, et même dans la machine à laver. Personne. Zigzag se sentait toute molle et toute triste. Soudain, une petite voix sortit d'un tiroir. « Moi aussi, j'ai perdu ma paire. » C'était une chaussette verte à pois, avec un trou au bout. Zigzag la regarda. Rayures et pois… ça n'allait pas du tout ensemble ! Mais le lendemain, un petit garçon les enfila toutes les deux en riant. Depuis, les deux chaussettes dansent ensemble chaque jour. Pas pareilles, mais vraies copines.",
+    "en": "Deep in the laundry basket lived Ziggy, a stripy sock. One morning, Ziggy woke alone. Her twin was gone! She looked under the bed, behind the heater, even in the washing machine. No one. Ziggy felt all floppy and sad. A voice came from a drawer. \"I lost my pair too.\" It was a spotty green sock with a hole. Ziggy stared. Stripes and spots? They didn't match at all! But next day, a little boy pulled them both on, giggling. Now the two socks dance every day. Different, but best friends."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Au fond du panier à linge vivait Zigzag, une chaussette à rayures.",
+        "en": "Deep in the laundry basket lived Ziggy, a stripy sock."
+      },
+      "visual": "wide shot, a cosy laundry room with a wicker basket full of clothes, the sock peeking out on top, soft morning light from a small window",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Un matin, Zigzag se réveilla toute seule. Sa jumelle avait disparu !",
+        "en": "One morning, Ziggy woke alone. Her twin was gone!"
+      },
+      "visual": "medium shot, the sock alone on top of folded clothes in the basket, looking around in surprise, an empty hollow beside it, morning light",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "Elle chercha sous le lit, derrière le radiateur, et même dans la machine à laver.",
+        "en": "She looked under the bed, behind the heater, even in the washing machine."
+      },
+      "visual": "wide shot of a child's bedroom, the sock peering under a bed, a white radiator on the wall and a round washing machine door visible through an open door, daylight",
+      "camera": "slow pan right",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Personne. Zigzag se sentait toute molle et toute triste.",
+        "en": "No one. Ziggy felt all floppy and sad."
+      },
+      "visual": "close-up, the sock lying limp and droopy on a wooden floor, eyes half closed, a soft beam of afternoon light",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Soudain, une petite voix sortit d'un tiroir. « Moi aussi, j'ai perdu ma paire. »",
+        "en": "A voice came from a drawer. \"I lost my pair too.\""
+      },
+      "visual": "medium shot, a wooden chest of drawers, one drawer slightly open, the sock on the floor in front of it turning its head toward the drawer",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "C'était une chaussette verte à pois, avec un trou au bout.",
+        "en": "It was a spotty green sock with a hole."
+      },
+      "visual": "the drawer sliding further open, a green sock with white polka dots and a small hole at its toe leaning out over the edge and waving",
+      "camera": "static camera",
+      "continuity": "chain"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "Zigzag la regarda. Rayures et pois… ça n'allait pas du tout ensemble !",
+        "en": "Ziggy stared. Stripes and spots? They didn't match at all!"
+      },
+      "visual": "close-up, the striped sock and the green polka dot sock face to face on the wooden floor, looking at each other doubtfully, afternoon light",
+      "camera": "slow drift left",
+      "continuity": "cut"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Mais le lendemain, un petit garçon les enfila toutes les deux en riant.",
+        "en": "But next day, a little boy pulled them both on, giggling."
+      },
+      "visual": "wide shot, a sunny bedroom, a laughing little boy sitting on his bed wearing the striped sock on one foot and the green polka dot sock on the other, wiggling his feet",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "Depuis, les deux chaussettes dansent ensemble chaque jour. Pas pareilles, mais vraies copines.",
+        "en": "Now the two socks dance every day. Different, but best friends."
+      },
+      "visual": "wide shot, a quiet bedroom at night, the striped sock and the green polka dot sock resting side by side on the edge of the bed, moonlight through the window",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 8,
+    "fr": {
+      "title": "Zigzag, la chaussette qui avait perdu sa paire 🧦",
+      "description": "Un matin, Zigzag la chaussette à rayures se réveille toute seule : sa jumelle a disparu ! Elle va trouver une amie bien différente d'elle. 🧦💛\nUne histoire du soir sur l'amitié et les différences.\n\n#shorts #histoirepourenfant #contedusoir #amitie",
+      "tags": [
+        "histoire pour enfant",
+        "conte du soir",
+        "chaussette",
+        "amitié",
+        "différence",
+        "histoire du soir"
+      ]
+    },
+    "en": {
+      "title": "Ziggy, the Sock Who Lost Her Pair 🧦",
+      "description": "One morning, Ziggy the stripy sock wakes up alone. Her twin is gone! Soon she finds a new friend who looks nothing like her. 🧦💛\nA gentle bedtime story about friendship and being different.\n\n#shorts #bedtimestory #kidsstory #friendship",
+      "tags": [
+        "bedtime story for kids",
+        "sock story",
+        "friendship",
+        "being different",
+        "kids story",
+        "story for toddlers"
+      ]
+    }
+  }
+}

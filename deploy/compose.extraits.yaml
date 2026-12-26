@@ -1,0 +1,89 @@
+# Extraits des fichiers Compose de la machine d'origine : seulement les services dont la chaîne Shorts a besoin.
+# À reprendre dans vos propres fichiers ; ce fichier n'est pas fait pour être lancé tel quel
+# (réseaux, proxy, n8n, Grist, ntfy et Ollama ne sont pas reproduits).
+
+services:
+
+  # --- Stack « forge » : la génération ------------------------------------------------------------------
+
+  comfyui:
+    build: ./comfyui                          # deploy/comfyui/Dockerfile
+    volumes:
+      - /srv/ai/models:/opt/ComfyUI/models
+      - /srv/ai/custom_nodes:/opt/ComfyUI/custom_nodes
+      - /srv/ai/input:/opt/ComfyUI/input
+      - /srv/ai/output:/opt/ComfyUI/output
+      - /srv/ai/user:/opt/ComfyUI/user
+    shm_size: 8gb
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    restart: unless-stopped
+
+  kokoro:           # voix, API compatible OpenAI, sur CPU
+    image: ghcr.io/remsky/kokoro-fastapi-cpu:latest
+    restart: unless-stopped
+
+  qwen-tts:         # voix des contes (Qwen3-TTS), sur GPU ; le processus se termine au repos pour rendre la VRAM
+    build: ../shorts/qwen-tts
+    image: local/qwen-tts:0.1.1
+    environment:
+      IDLE_SEC: "300"
+    volumes:
+      - /srv/ai/models/qwen-tts:/models:ro
+      - /srv/ai/voices:/voices
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    restart: unless-stopped
+
+  whisper:          # mots horodatés et sous-titres, sur CPU
+    image: onerahmet/openai-whisper-asr-webservice:v2.0.0   # version fixe : la v2 range les mots horodatés à la racine (segment_words dans shorts/bin/make_short.py)
+    environment:
+      ASR_MODEL: large-v3-turbo
+      ASR_ENGINE: faster_whisper
+      ASR_QUANTIZATION: int8
+    volumes:
+      - /srv/ai/whisper:/root/.cache
+    restart: unless-stopped
+
+  # --- Stack « tools » : à côté de n8n, Grist, ntfy et Ollama, sur le même réseau ------------------------
+
+  shorts-runner:    # API pour n8n : POST /assemble (montage) et POST /short (pipeline complet) ; scripts montés en lecture seule
+    build: ../shorts/runner
+    image: forge/shorts-runner:local
+    user: '1000:1000'                          # fichiers créés au nom de l'utilisateur de la machine (reprise et ménage à la main)
+    env_file: ../shorts/.env                   # NTFY_TOKEN, ANTHROPIC_API_KEY (POST /tales)
+    environment:
+      TZ: Europe/Paris
+      COMFY_URL: https://comfy.lan.example.com
+      KOKORO_URL: https://kokoro.lan.example.com
+      WHISPER_URL: https://whisper.lan.example.com
+      OLLAMA_URL: http://ollama:11434
+      NTFY_URL: http://ntfy:80/journal
+      EJP_URL: ""                              # service de jours de pointe électrique, absent de ce dépôt : vide = désactivé
+      NVIDIA_DRIVER_CAPABILITIES: compute,video,utility   # video = h264_nvenc dans ffmpeg
+      HOME: /tmp                               # cache fontconfig de l'uid 1000
+    volumes:
+      - ../shorts:/app:ro
+      - /srv/ai/shorts:/srv/ai/shorts
+      - /srv/data/shorts:/srv/data/shorts
+      - /srv/ai/input:/srv/ai/input
+      - /srv/ai/output:/srv/ai/output:ro
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu, video]
+    networks: [default]
+    restart: unless-stopped

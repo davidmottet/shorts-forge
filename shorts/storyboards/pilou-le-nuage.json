@@ -1,0 +1,121 @@
+{
+ "title": "Pilou, le nuage qui ne savait pas pleuvoir",
+ "slug": "pilou-le-nuage",
+ "style": "papier-decoupe",
+ "subject": "a small round fluffy white cloud with rosy cheeks",
+ "narration": {
+  "fr": "Dans le ciel vivait un tout petit nuage. Il s’appelait Pilou. Les autres nuages étaient grands et gris. Eux savaient faire la pluie. Pilou, lui, était blanc et léger. Il essayait. Il soufflait. Il forçait. Rien. Pas une goutte. Un jour, il survola un champ tout sec. Une petite fleur penchait la tête. Elle avait tellement soif. Pilou eut tant de peine pour elle qu’il se mit à pleurer. Et ses larmes tombèrent… en pluie ! La fleur se redressa. Pilou comprit enfin. Pour pleuvoir, il ne fallait pas forcer. Il fallait avoir du cœur.",
+  "en": "Up in the sky lived a tiny cloud called Pilou. The other clouds were big and grey. They could make rain. Pilou was white and light. He tried. He puffed. He pushed. Not one drop. One day, he drifted over a dry field. A little flower drooped. She was so very thirsty. Pilou felt so sad for her that he began to cry. His tears fell… as rain! The flower lifted her head. Pilou understood at last. Rain doesn't come from pushing. It comes from the heart."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Dans le ciel vivait un tout petit nuage. Il s’appelait Pilou.",
+    "en": "Up in the sky lived a tiny cloud called Pilou."
+   },
+   "visual": "wide shot, a vast bright blue sky over rolling green hills, one tiny white cloud floating alone in the middle of the frame",
+   "camera": "slow tilt down",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Les autres nuages étaient grands et gris. Eux savaient faire la pluie.",
+    "en": "The other clouds were big and grey. They could make rain."
+   },
+   "visual": "wide shot, huge heavy grey clouds pouring rain over the hills, the tiny white cloud small and pale beside them",
+   "camera": "slow pan right",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Pilou, lui, était blanc et léger. Il essayait. Il soufflait. Il forçait. Rien. Pas une goutte.",
+    "en": "Pilou was white and light. He tried. He puffed. He pushed. Not one drop."
+   },
+   "visual": "close-up of the little cloud straining hard, cheeks puffed, eyes squeezed shut, completely dry, nothing falling from it, clear blue sky behind it",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Un jour, il survola un champ tout sec.",
+    "en": "One day, he drifted over a dry field."
+   },
+   "visual": "wide shot, the little cloud drifting over a dry yellow field with cracked earth, hot pale sky",
+   "camera": "slow drift right",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Une petite fleur penchait la tête. Elle avait tellement soif.",
+    "en": "A little flower drooped. She was so very thirsty."
+   },
+   "visual": "close-up of a small wilting pink flower bending low over cracked dry ground, drooping petals",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Pilou eut tant de peine pour elle qu’il se mit à pleurer.",
+    "en": "Pilou felt so sad for her that he began to cry."
+   },
+   "visual": "medium shot, the little cloud hovering just above the wilting flower, looking down sadly, big tears forming in its eyes",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Et ses larmes tombèrent… en pluie ! La fleur se redressa.",
+    "en": "His tears fell… as rain! The flower lifted her head."
+   },
+   "visual": "medium shot, soft rain falling from the little cloud onto the drooping pink flower in the dry field",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "medium shot, the little cloud small and high in a soft blue daylight sky, far below it on the ground a separate pink flower standing tall and fresh on a green stem, wet petals, moist dark earth, green grass sprouting"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Pilou comprit enfin. Pour pleuvoir, il ne fallait pas forcer. Il fallait avoir du cœur.",
+    "en": "Pilou understood at last. Rain doesn't come from pushing. It comes from the heart."
+   },
+   "visual": "wide shot, the little cloud smiling above a green field full of upright flowers, warm sunlight, a small rainbow in the distance",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 4,
+  "fr": {
+   "title": "Pilou, le nuage qui ne savait pas pleuvoir ☁️",
+   "description": "Pilou est un tout petit nuage blanc qui n'arrive pas à faire la pluie. Jusqu'au jour où une petite fleur a besoin de lui… 🌸\nUne histoire douce sur l'empathie et la gentillesse.\n\n#shorts #histoirepourenfant #contepourenfant #nuage",
+   "tags": [
+    "histoire pour enfant",
+    "conte pour enfant",
+    "nuage",
+    "pluie",
+    "empathie",
+    "histoire du soir"
+   ]
+  },
+  "en": {
+   "title": "Pilou, the Little Cloud Who Couldn't Rain ☁️",
+   "description": "Pilou is a tiny white cloud who just can't make rain. Then one day, a thirsty little flower needs his help… 🌸\nA gentle bedtime story about kindness and caring for others.\n\n#shorts #bedtimestory #kidsstory #kindness",
+   "tags": [
+    "bedtime story for kids",
+    "cloud story",
+    "kindness",
+    "empathy",
+    "kids story",
+    "rain story"
+   ]
+  }
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "title": "Zéphyr, le petit vent qui soufflait trop fort",
+ "slug": "zephyr-le-petit-vent",
+ "style": "cartoon-pastel",
+ "subject": "a round white fluffy dandelion puff on a thin green stem",
+ "narration": {
+  "fr": "Zéphyr était un petit vent très joueur. Il adorait souffler partout. Un jour, il vit un pissenlit tout rond, tout blanc. « Je vais m'amuser ! » Et il souffla de toutes ses forces. Pfffou ! Toutes les petites graines s'envolèrent. Le pissenlit était tout triste. Zéphyr eut honte. Il s'approcha doucement. « Pardon. Je ne voulais pas te faire de peine. » Alors le pissenlit sourit. « Merci de me l'avoir dit. Et regarde ! » Ses graines s'étaient posées dans toute la prairie. Au printemps, cent pissenlits jaunes poussèrent. Faire une bêtise, ça arrive à tout le monde. Dire pardon, ça répare les cœurs.",
+  "en": "Zephyr was a playful little wind. He loved to blow everywhere. One day, he saw a round, white dandelion. \"This will be fun!\" He blew as hard as he could. Whoosh! All the little seeds flew away. The dandelion was so sad. Zephyr felt ashamed. He came closer, gently. \"I'm sorry. I didn't mean to hurt you.\" The dandelion smiled. \"Thank you for saying so. And look!\" Its seeds had landed across the meadow. In spring, a hundred yellow dandelions grew. Everyone makes mistakes. Saying sorry helps mend hearts."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Zéphyr était un petit vent très joueur. Il adorait souffler partout.",
+    "en": "Zephyr was a playful little wind. He loved to blow everywhere."
+   },
+   "visual": "wide shot, a green meadow with the grass bending in waves under a playful wind, leaves swirling in the air",
+   "camera": "slow pan right",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Un jour, il vit un pissenlit tout rond, tout blanc. « Je vais m'amuser ! »",
+    "en": "One day, he saw a round, white dandelion. \"This will be fun!\""
+   },
+   "visual": "close-up of the dandelion puff alone in the meadow, the grass around it starting to stir",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Et il souffla de toutes ses forces. Pfffou ! Toutes les petites graines s'envolèrent.",
+    "en": "He blew as hard as he could. Whoosh! All the little seeds flew away."
+   },
+   "visual": "medium shot, a strong gust blowing all the seeds off the dandelion, dozens of tiny seeds flying away in golden light",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Le pissenlit était tout triste. Zéphyr eut honte.",
+    "en": "The dandelion was so sad. Zephyr felt ashamed."
+   },
+   "visual": "close-up of the dandelion now almost bald with only a few seeds left, its stem drooping sadly",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Il s'approcha doucement. « Pardon. Je ne voulais pas te faire de peine. »",
+    "en": "He came closer, gently. \"I'm sorry. I didn't mean to hurt you.\""
+   },
+   "visual": "a soft gentle breeze stirs the grass around the drooping dandelion, its stem slowly lifting a little",
+   "camera": "static camera",
+   "continuity": "chain"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Alors le pissenlit sourit. « Merci de me l'avoir dit. Et regarde ! »",
+    "en": "The dandelion smiled. \"Thank you for saying so. And look!\""
+   },
+   "visual": "medium shot, the almost bald dandelion standing straight and smiling, looking toward the wide meadow",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Ses graines s'étaient posées dans toute la prairie. Au printemps, cent pissenlits jaunes poussèrent.",
+    "en": "Its seeds had landed across the meadow. In spring, a hundred yellow dandelions grew."
+   },
+   "visual": "wide shot, a green meadow with tiny white seeds resting in the grass",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same meadow in spring covered with a hundred bright yellow dandelion flowers"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Faire une bêtise, ça arrive à tout le monde. Dire pardon, ça répare les cœurs.",
+    "en": "Everyone makes mistakes. Saying sorry helps mend hearts."
+   },
+   "visual": "wide shot, the meadow full of yellow dandelions swaying in a gentle breeze under a sunny sky",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 3,
+  "fr": {
+   "title": "Zéphyr, le petit vent qui a appris à dire pardon 🌬️",
+   "description": "Zéphyr adore souffler… mais un jour, il souffle un peu trop fort ! Va-t-il oser dire pardon au petit pissenlit ? 🌼\nUne histoire pour apprendre aux enfants l'importance de s'excuser.\n\n#shorts #histoirepourenfant #pardon #contepourenfant",
+   "tags": [
+    "apprendre à dire pardon",
+    "s'excuser enfant",
+    "pissenlit",
+    "conte pour enfant",
+    "histoire courte enfant",
+    "émotions enfant"
+   ]
+  },
+  "en": {
+   "title": "Zephyr, the Little Wind Who Learned to Say Sorry 🌬️",
+   "description": "Zephyr the playful wind blows a dandelion away and makes it sad. But a little \"sorry\" can fix a lot… 🌬️🌼\n\n#shorts #bedtimestory #kidsstory #sayingsorry",
+   "tags": [
+    "bedtime story for kids",
+    "saying sorry",
+    "kindness",
+    "dandelion",
+    "kids story",
+    "story for toddlers"
+   ]
+  }
+ }
+}

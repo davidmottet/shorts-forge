@@ -1,0 +1,120 @@
+{
+ "title": "Frisson, le petit chat noir",
+ "slug": "frisson-le-chat-noir",
+ "style": "cartoon-pastel",
+ "subject": "a small fluffy black kitten with big yellow eyes and a tiny orange bow tie",
+ "narration": {
+  "fr": "Dans le village, il y avait un petit chat noir. Il s’appelait Frisson. Quand il passait, les gens changeaient de trottoir. « Un chat noir, ça porte malheur ! » Frisson ne comprenait pas. Il était tout doux et il adorait les câlins. Le soir d’Halloween, un petit garçon perdit son doudou dans le noir. Frisson, lui, voyait très bien la nuit. Il chercha partout. Et il revint avec le doudou dans la gueule ! Le petit garçon le serra très fort. « Merci, petit chat ! » Depuis ce jour, tout le village le sait : un chat noir, ça porte bonheur aux amis.",
+  "en": "In the village, there lived a little black cat named Frisson. When he walked by, people crossed the street. \"A black cat brings bad luck!\" Frisson didn't understand. He was so soft, and he loved cuddles. On Halloween, a little boy lost his teddy in the dark. Frisson could see well at night. He searched everywhere. He came back with the teddy in his mouth! The little boy hugged him tight. \"Thank you, little cat!\" Since that day, the whole village knows: a black cat brings good luck to friends."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Dans le village, il y avait un petit chat noir. Il s’appelait Frisson.",
+    "en": "In the village, there lived a little black cat named Frisson."
+   },
+   "visual": "wide shot, a cozy village street in autumn, the black kitten sitting on a low stone wall",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Quand il passait, les gens changeaient de trottoir. « Un chat noir, ça porte malheur ! »",
+    "en": "When he walked by, people crossed the street. \"A black cat brings bad luck!\""
+   },
+   "visual": "medium shot, people crossing the street away from the black kitten, worried faces",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Frisson ne comprenait pas. Il était tout doux et il adorait les câlins.",
+    "en": "Frisson didn't understand. He was so soft, and he loved cuddles."
+   },
+   "visual": "close-up, the black kitten looking sad with its ears down",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Le soir d’Halloween, un petit garçon perdit son doudou dans le noir.",
+    "en": "On Halloween, a little boy lost his teddy in the dark."
+   },
+   "visual": "medium shot, a little boy in a pumpkin costume crying in a dark park at night",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Frisson, lui, voyait très bien la nuit. Il chercha partout.",
+    "en": "Frisson could see well at night. He searched everywhere."
+   },
+   "visual": "medium shot, the black kitten with glowing yellow eyes walking through dark bushes",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Et il revint avec le doudou dans la gueule !",
+    "en": "He came back with the teddy in his mouth!"
+   },
+   "visual": "medium shot, the black kitten carrying a small teddy bear in its mouth toward the boy",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Le petit garçon le serra très fort. « Merci, petit chat ! »",
+    "en": "The little boy hugged him tight. \"Thank you, little cat!\""
+   },
+   "visual": "close-up, the boy hugging the black kitten and the teddy bear, happy",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Depuis ce jour, tout le village le sait : un chat noir, ça porte bonheur aux amis.",
+    "en": "Since that day, the whole village knows: a black cat brings good luck to friends."
+   },
+   "visual": "wide shot, smiling villagers petting the black kitten on a porch with glowing pumpkins",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 6,
+  "fr": {
+   "title": "Frisson, le petit chat noir qui porte bonheur 🐈‍⬛",
+   "description": "Tout le monde a peur de Frisson parce qu'il est noir… Mais le soir d'Halloween, c'est lui qui retrouve le doudou perdu ! 🧸\nUne histoire pour dépasser les préjugés.\n\n#shorts #halloween #chatnoir #histoirepourenfant",
+   "tags": [
+    "chat noir",
+    "halloween enfant",
+    "préjugés",
+    "doudou",
+    "conte pour enfant",
+    "histoire courte enfant"
+   ]
+  },
+  "en": {
+   "title": "Frisson, the Little Black Cat 🐈‍⬛",
+   "description": "Everyone thinks Frisson the black cat brings bad luck… until Halloween night, when he helps a little boy find his teddy. 🧸\nA warm Halloween bedtime story about kindness and not judging others.\n\n#shorts #halloween #bedtimestory #kidsstory",
+   "tags": [
+    "black cat story",
+    "halloween story for kids",
+    "bedtime story",
+    "kindness",
+    "kids story",
+    "lost teddy"
+   ]
+  }
+ }
+}

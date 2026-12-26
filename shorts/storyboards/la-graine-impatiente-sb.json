@@ -1,0 +1,122 @@
+{
+ "title": "La graine impatiente",
+ "slug": "la-graine-impatiente-sb",
+ "style": "papier-decoupe",
+ "subject": "a small brown seed growing into a bright yellow flower with round petals",
+ "narration": {
+  "fr": "Au fond du jardin, une petite graine dormait dans la terre. Elle était très impatiente. « Je veux être une fleur tout de suite ! » Elle poussait. Elle poussait. Mais rien ne se passait. La pluie arriva. « Patience », murmura la pluie. Puis le soleil se leva. « Patience », dit le soleil. Les jours passèrent. Un matin, une petite pousse verte sortit de la terre. Elle grandit. Encore. Et encore. Jusqu’au jour où une belle fleur jaune s’ouvrit au soleil. Les abeilles vinrent lui dire bonjour. La fleur sourit. Les plus belles choses prennent du temps.",
+  "en": "Deep in the garden slept a little seed. She was very impatient. \"I want to be a flower right now!\" She pushed. She pushed. But nothing happened. The rain came. \"Patience,\" whispered the rain. Then the sun came up. \"Patience,\" said the sun. Days went by. One morning, a tiny green sprout peeked out. She grew, and grew, and grew, until a yellow flower opened to the sun. The bees came to say hello. The flower smiled. The most beautiful things take time."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Au fond du jardin, une petite graine dormait dans la terre. Elle était très impatiente.",
+    "en": "Deep in the garden slept a little seed. She was very impatient."
+   },
+   "visual": "wide shot, a peaceful garden at the bottom of a green lawn, a cross-section of brown soil in the foreground showing one small seed buried inside",
+   "camera": "slow tilt down",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "« Je veux être une fleur tout de suite ! »",
+    "en": "\"I want to be a flower right now!\""
+   },
+   "visual": "close-up of the small seed in the dark brown soil, little roots wiggling, eager",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Elle poussait. Elle poussait. Mais rien ne se passait.",
+    "en": "She pushed. She pushed. But nothing happened."
+   },
+   "visual": "the seed trembling and straining in the soil, pushing upward, the soil above it unchanged",
+   "camera": "static camera",
+   "continuity": "chain"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "La pluie arriva. « Patience », murmura la pluie.",
+    "en": "The rain came. \"Patience,\" whispered the rain."
+   },
+   "visual": "medium shot, gentle raindrops falling on the garden soil under a soft grey sky, small puddles forming",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Puis le soleil se leva. « Patience », dit le soleil.",
+    "en": "Then the sun came up. \"Patience,\" said the sun."
+   },
+   "visual": "medium shot, the wet garden soil under a pale grey sky after the rain, puddles on the ground",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same garden soil drying in warm golden sunlight, a bright round sun risen in a clear blue sky"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Les jours passèrent. Un matin, une petite pousse verte sortit de la terre.",
+    "en": "Days went by. One morning, a tiny green sprout peeked out."
+   },
+   "visual": "close-up of a tiny green sprout with two little leaves breaking through the soil in soft morning light",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Elle grandit. Encore. Et encore. Jusqu’au jour où une belle fleur jaune s’ouvrit au soleil.",
+    "en": "She grew, and grew, and grew, until a yellow flower opened to the sun."
+   },
+   "visual": "medium shot, a small green sprout in the garden soil under the sun",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "a tall green stem with a big bright yellow flower fully open toward the sun"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Les abeilles vinrent lui dire bonjour. La fleur sourit. Les plus belles choses prennent du temps.",
+    "en": "The bees came to say hello. The flower smiled. The most beautiful things take time."
+   },
+   "visual": "wide shot, the yellow flower smiling in a sunny garden, two small bees flying around it, calm blue sky",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 8,
+  "fr": {
+   "title": "La graine impatiente 🌱",
+   "description": "Une petite graine voudrait devenir une fleur tout de suite. La pluie et le soleil lui apprennent la patience… 🌼\nUne histoire pour expliquer aux enfants que les belles choses prennent du temps.\n\n#shorts #patience #nature #histoirepourenfant",
+   "tags": [
+    "patience",
+    "graine",
+    "fleur",
+    "conte pour enfant",
+    "nature enfant",
+    "histoire du soir"
+   ]
+  },
+  "en": {
+   "title": "The Impatient Little Seed 🌱",
+   "description": "A little seed wants to be a flower right now! The rain and the sun teach her to be patient… 🌼\nA sweet story to show children that beautiful things take time.\n\n#shorts #bedtimestory #kidsstory #patience #nature",
+   "tags": [
+    "bedtime story for kids",
+    "patience",
+    "seed story",
+    "nature for kids",
+    "kids story",
+    "flower story"
+   ]
+  }
+ }
+}

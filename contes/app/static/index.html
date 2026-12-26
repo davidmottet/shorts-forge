@@ -1,0 +1,847 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contes</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#f3f2f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1014" media="(prefers-color-scheme: dark)">
+<style>
+  /* Une page, un projet par lot de contes. Mêmes couleurs que clips : violet = en cours / action, ambre = attend David, vert = gardé / fini, rouge = échec. */
+  :root { color-scheme: light dark;
+    --bg:#f3f2f7; --panel:#fff; --raise:#f8f7fb; --line:#e1dfea; --fg:#17151f; --muted:#5f5c74;
+    --accent:#5b46e0; --accent-fg:#fff; --ok:#0f7a4a; --ok-fg:#fff; --ko:#c8323f; --wait:#8f5408;
+    --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace; --shadow: 0 12px 40px rgb(20 16 50 / .16); }
+  @media (prefers-color-scheme: dark) { :root {
+    --bg:#0e1014; --panel:#151821; --raise:#1b1f2a; --line:#282d3a; --fg:#e9eaf0; --muted:#8c93a6;
+    --accent:#9d8fff; --accent-fg:#130e36; --ok:#3ecf8e; --ok-fg:#06281a; --ko:#f0616d; --wait:#f0b23e; --shadow: 0 12px 40px rgb(0 0 0 / .5); } }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html, body { height: 100%; }
+  body { margin:0; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--fg);
+    display: grid; grid-template-rows: auto minmax(0, 1fr); height: 100dvh; -webkit-text-size-adjust: 100%; }
+  h1, h2, h3, p { margin: 0; }
+  a { color: inherit; }
+  .muted { color: var(--muted); }
+  .mono, .tc { font-family: var(--mono); font-variant-numeric: tabular-nums; font-size: .86em; }
+  .cap { display:block; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:7px; min-height: 38px; padding: 8px 13px; border:1px solid var(--line); border-radius: 9px;
+    background: var(--panel); color: var(--fg); font: inherit; font-size: 14px; cursor: pointer; text-decoration: none; white-space: nowrap; }
+  .btn:hover { border-color: color-mix(in srgb, var(--fg) 35%, var(--line)); }
+  .btn.primary { background: var(--accent); color: var(--accent-fg); border-color: transparent; font-weight: 600; }
+  .btn.danger { color: var(--ko); }
+  .btn:disabled, .btn[aria-disabled="true"] { opacity: .45; pointer-events: none; }
+  .btn svg, .icon svg { width: 17px; height: 17px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+  .icon { position: relative; display:inline-grid; place-items:center; width: 40px; height: 38px; border: 0; border-radius: 9px; background: none; color: var(--fg); cursor: pointer; }
+  .icon:hover { background: var(--raise); }
+  input, select, textarea { width:100%; padding: 9px 11px; border:1px solid var(--line); border-radius: 9px; background: var(--bg); color: var(--fg); font: inherit; }
+  textarea { min-height: 64px; resize: vertical; }
+  label { display:block; font-size: 13px; color: var(--muted); margin: 12px 0 5px; }
+  .seg { display:flex; border:1px solid var(--line); border-radius: 9px; overflow:hidden; background: var(--bg); }
+  .seg button { flex:1; border:0; background:none; color: var(--muted); font: inherit; font-size: 13.5px; padding: 8px 10px; cursor:pointer; white-space: nowrap; }
+  .seg button.sel { background: var(--accent); color: var(--accent-fg); font-weight: 600; }
+  .hint { font-size: 13px; color: var(--muted); margin-top: 6px; }
+  .chip { display:inline-flex; align-items:center; gap:5px; padding: 2px 9px; border-radius: 999px; border:1px solid var(--line); font-size: 12.5px; white-space: nowrap; color: var(--muted); }
+  .chip.ok { color: var(--ok); border-color: color-mix(in srgb, var(--ok) 45%, var(--line)); }
+  .chip.ko { color: var(--ko); border-color: color-mix(in srgb, var(--ko) 45%, var(--line)); }
+  .chip.run { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+  .tag { padding: 2px 9px; border-radius: 999px; font-size: 12.5px; font-weight: 600; white-space: nowrap; background: var(--line); color: var(--muted); }
+  .tag.tri { background: color-mix(in srgb, var(--wait) 16%, var(--panel)); color: var(--wait); }
+  .tag.garde, .tag.fait, .tag.publie { background: color-mix(in srgb, var(--ok) 14%, var(--panel)); color: var(--ok); }
+  .tag.rendu { background: color-mix(in srgb, var(--accent) 14%, var(--panel)); color: var(--accent); }
+  .tag.echec { background: color-mix(in srgb, var(--ko) 14%, var(--panel)); color: var(--ko); }
+
+  .top { display:flex; align-items:center; gap: 10px; padding: 8px 14px; padding-top: max(8px, env(safe-area-inset-top)); background: var(--panel); border-bottom: 1px solid var(--line); }
+  .brand { display:flex; align-items:center; gap: 9px; font-weight: 700; font-size: 17px; letter-spacing: -.01em; text-decoration: none; }
+  .mark { width: 13px; height: 22px; border-radius: 4px; background: var(--accent); box-shadow: 5px 3px 0 -1px color-mix(in srgb, var(--accent) 35%, transparent); margin-right: 4px; }
+  .state { display:inline-flex; align-items:center; gap: 7px; border:1px solid var(--line); background:none; color: var(--muted); font: inherit; font-size: 13px; padding: 4px 11px; border-radius: 999px; cursor: pointer; min-width: 0; }
+  .state span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .grow { flex: 1; }
+  .heroes { font-size: 12.5px; color: var(--muted); border: 0; background: none; cursor: pointer; padding: 6px; }
+  .alert { font-size: 12.5px; color: var(--ko); }
+  .badge { position:absolute; top: 3px; right: 2px; min-width: 17px; height: 17px; padding: 0 4px; border-radius: 9px; background: var(--accent); color: var(--accent-fg); font-size: 11px; font-weight: 700; line-height: 17px; text-align:center; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; flex: none; background: var(--muted); display:inline-block; }
+  .dot.run { background: var(--accent); animation: pulse 1.4s ease-in-out infinite; }
+  .dot.wait { background: none; box-shadow: inset 0 0 0 2px var(--wait); }
+  .dot.todo { background: var(--wait); }
+  .dot.ok { background: var(--ok); }
+  .dot.ko { background: var(--ko); }
+  @keyframes pulse { 50% { opacity: .35; } }
+
+  .shell { display:grid; grid-template-columns: 340px minmax(0, 1fr); min-height: 0; }
+  .side { overflow-y: auto; background: var(--panel); border-right: 1px solid var(--line); padding-bottom: 32px; }
+  .main { overflow-y: auto; padding: 26px 30px 80px; scroll-behavior: smooth; }
+  .main > div { max-width: 1120px; margin-inline: auto; }
+
+  .composer { padding: 16px 14px 14px; border-bottom: 1px solid var(--line); }
+  .composer #theme { margin-top: 7px; padding: 11px 12px; font-size: 15px; }
+  .composer .row { display:flex; align-items:center; gap: 8px; margin-top: 8px; }
+  .composer .btn.primary { width: 100%; margin-top: 10px; padding: 10px; }
+  .stepper { display:flex; align-items:center; border:1px solid var(--line); border-radius: 9px; background: var(--bg); }
+  .stepper button { width: 38px; height: 38px; border: 0; background: none; color: var(--fg); font: inherit; font-size: 18px; cursor: pointer; }
+  .stepper b { min-width: 22px; text-align: center; }
+
+  .group { padding: 14px 14px 4px; }
+  .proj { display:grid; grid-template-columns: 38px minmax(0, 1fr) auto; gap: 11px; align-items:center; padding: 9px 14px; text-decoration:none; }
+  .proj:hover { background: var(--raise); }
+  .proj.sel { background: color-mix(in srgb, var(--accent) 12%, var(--panel)); }
+  .thumb { width: 38px; height: 56px; border-radius: 6px; background: var(--raise); border: 1px solid var(--line); display:grid; place-items:center; overflow:hidden; font: 600 11px var(--mono); color: var(--muted); }
+  .thumb.plan { background: none; border-style: dashed; }
+  .thumb img { width:100%; height:100%; object-fit: cover; display:block; }
+  .ptitle { display:block; font-weight: 600; font-size: 14px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .pmeta { display:flex; align-items:center; gap: 6px; font-size: 12.5px; color: var(--muted); margin: 3px 0 6px; white-space: nowrap; overflow: hidden; }
+  .pmeta span { overflow: hidden; text-overflow: ellipsis; }
+  .count { min-width: 22px; height: 22px; padding: 0 6px; border-radius: 11px; background: var(--wait); color: var(--panel); font-size: 12px; font-weight: 700; line-height: 22px; text-align:center; }
+
+  .rail { display:flex; gap: 3px; list-style: none; margin: 0; padding: 0; }
+  .rail li { flex:1; min-width: 0; }
+  .rail li::before { content:""; display:block; height: 3px; border-radius: 2px; background: var(--line); }
+  .rail li.done::before { background: color-mix(in srgb, var(--accent) 50%, var(--line)); }
+  .rail.all li::before { background: var(--ok); }
+  .rail li.run::before { background: repeating-linear-gradient(110deg, var(--accent) 0 8px, color-mix(in srgb, var(--accent) 45%, transparent) 8px 16px); background-size: 200% 100%; animation: slide 1.1s linear infinite; }
+  .rail li.wait::before, .rail li.todo::before { background: var(--wait); }
+  .rail li.ko::before { background: var(--ko); }
+  .rail li.off::before { background: var(--muted); }
+  @keyframes slide { to { background-position: -34px 0; } }
+  .rail.big { gap: 5px; margin-top: 20px; }
+  .rail.big li::before { height: 6px; border-radius: 3px; }
+  .rail.big li span { display:block; margin-top: 7px; font-size: 13px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .rail.big li small { display:block; font-size: 12.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .rail.big li.done span, .rail.big.all li span { color: var(--fg); }
+  .rail.big li.cur span { color: var(--fg); font-weight: 650; }
+
+  .back { display:none; margin: -8px 0 10px -8px; }
+  .phead h1 { font-size: 25px; line-height: 1.2; letter-spacing: -.015em; font-weight: 700; overflow-wrap: anywhere; margin-top: 4px; }
+  .src { display:block; margin-top: 6px; font-size: 13.5px; color: var(--muted); }
+  .chips { display:flex; flex-wrap: wrap; gap: 6px; margin-top: 11px; }
+  .now { display:flex; gap: 12px; align-items: flex-start; margin-top: 16px; padding: 12px 14px; border-radius: 11px; background: var(--panel); border: 1px solid var(--line); }
+  .now > .dot { margin-top: 6px; }
+  .now.run { background: color-mix(in srgb, var(--accent) 9%, var(--panel)); border-color: color-mix(in srgb, var(--accent) 30%, var(--line)); }
+  .now.todo, .now.wait { background: color-mix(in srgb, var(--wait) 10%, var(--panel)); border-color: color-mix(in srgb, var(--wait) 30%, var(--line)); }
+  .now.ok { background: color-mix(in srgb, var(--ok) 9%, var(--panel)); border-color: color-mix(in srgb, var(--ok) 30%, var(--line)); }
+  .now.ko { background: color-mix(in srgb, var(--ko) 8%, var(--panel)); border-color: color-mix(in srgb, var(--ko) 30%, var(--line)); }
+  .now b { font-weight: 650; }
+  .now pre { margin: 8px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; font: 12.5px/1.5 var(--mono); color: var(--ko); }
+  .now .tc { display:block; margin-top: 5px; color: var(--muted); }
+  .acts { display:flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; align-items: center; }
+  .menu { position: relative; }
+  .menu > summary { list-style: none; }
+  .pop { position:absolute; z-index: 20; top: calc(100% + 6px); left: 0; min-width: 290px; padding: 6px; background: var(--panel); border: 1px solid var(--line); border-radius: 11px; box-shadow: var(--shadow); display:grid; gap: 2px; }
+  .pop .btn { display:block; text-align:left; border-color: transparent; width: 100%; white-space: normal; }
+  .pop .btn small { display:block; font-size: 12.5px; color: var(--muted); }
+  .pop .btn:hover { background: var(--raise); }
+  .pop .cap { padding: 8px 12px 3px; }
+  summary::-webkit-details-marker { display: none; }
+
+  section, .block { margin-top: 30px; }
+  h2 { font-size: 16px; font-weight: 650; display:flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  h2 small { font-size: 13px; font-weight: 400; color: var(--muted); }
+
+  .tribar { display:flex; flex-wrap: wrap; gap: 8px; align-items:center; position: sticky; top: 0; z-index: 5; padding: 10px 0; background: var(--bg); }
+  .tribar .seg { flex: 0 1 auto; background: var(--panel); }
+  .tribar .seg button { padding: 7px 12px; }
+  .keys { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+  kbd { font: 11.5px var(--mono); padding: 1px 5px; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; background: var(--panel); }
+  .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(214px, 1fr)); gap: 16px; margin-top: 12px; }
+  .tale { background: var(--panel); border:1px solid var(--line); border-radius: 14px; overflow:hidden; display:flex; flex-direction: column; scroll-margin: 110px 0 24px; }
+  .tale.active { box-shadow: 0 0 0 2px var(--accent); border-color: transparent; }
+  .tale[data-s="garde"] { border-color: var(--ok); }
+  .tale[data-s="garde"].active { box-shadow: 0 0 0 2px var(--ok); }
+  .tale[data-s="jete"] { background: var(--raise); }
+  .tale[data-s="jete"] h3 { text-decoration: line-through; color: var(--muted); }
+  .tale[data-s="jete"] .ex { color: var(--muted); }
+  .grid[data-f="tri"] .tale:not([data-s="tri"]), .grid[data-f="garde"] .tale:not([data-s="garde"]), .grid[data-f="jete"] .tale:not([data-s="jete"]) { display: none; }
+  .vid { position: relative; background: #000; }
+  .vid video, .vid img { display:block; width:100%; aspect-ratio: 9/16; background:#000; object-fit: cover; }
+  .vid .num { position:absolute; top: 8px; left: 8px; padding: 2px 7px; border-radius: 6px; background: rgb(0 0 0 / .62); color: #fff; font: 600 12px var(--mono); pointer-events: none; }
+  .vid .lang { position:absolute; top: 6px; right: 6px; display:flex; border-radius: 7px; overflow: hidden; background: rgb(0 0 0 / .62); }
+  .vid .lang button { border: 0; background: none; color: #fff; font: 600 12px var(--mono); padding: 5px 8px; cursor: pointer; opacity: .6; }
+  .vid .lang button.sel { opacity: 1; background: rgb(255 255 255 / .22); }
+  .tbody { padding: 13px 13px 13px; display:flex; flex-direction: column; gap: 9px; flex: 1; }
+  .thead { display:flex; align-items:center; justify-content: space-between; gap: 8px; }
+  .tale h3 { font-size: 16px; font-weight: 650; line-height: 1.3; overflow-wrap: anywhere; }
+  .tale .tc { color: var(--muted); display:block; margin-top: 3px; }
+  .ex { font-size: 13.5px; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
+  .ytt { font-size: 12.5px; color: var(--muted); }
+  .tacts { display:flex; gap: 6px; margin-top: auto; }
+  .tacts .btn { flex: 1; padding: 8px 6px; }
+  .tacts .btn.open { flex: 0 0 auto; padding: 8px 11px; }
+  .btn.keep.on { background: var(--ok); color: var(--ok-fg); border-color: transparent; font-weight: 600; }
+  .btn.drop.on { background: var(--line); color: var(--muted); font-weight: 600; }
+  .bar { height: 5px; border-radius: 3px; background: var(--line); overflow: hidden; }
+  .bar i { display:block; height: 100%; width: 40%; background: var(--accent); animation: slide2 1.6s ease-in-out infinite alternate; }
+  @keyframes slide2 { from { margin-left: 0; } to { margin-left: 60%; } }
+
+  .rej { display:flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 12px; padding: 14px; background: var(--panel); border: 1px solid color-mix(in srgb, var(--ko) 35%, var(--line)); border-radius: 14px; }
+  .rej .x { display:grid; place-items:center; width: 32px; height: 32px; border-radius: 50%; background: color-mix(in srgb, var(--ko) 12%, var(--panel)); color: var(--ko); flex: none; }
+  .rej .x svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+  .rej > div { flex: 1 1 380px; min-width: 0; }
+  .rej h3 { font-size: 16px; font-weight: 650; }
+  .rej ul { margin: 5px 0 0; padding-left: 18px; font-size: 13.5px; color: var(--muted); }
+
+  .fold { margin-top: 30px; }
+  .fold > summary { cursor: pointer; font-size: 15px; list-style: none; }
+  .fold > summary::before { content: "▸ "; color: var(--muted); }
+  .fold[open] > summary::before { content: "▾ "; }
+  .log { list-style:none; margin: 10px 0 0; padding: 0; }
+  .log li { display:grid; grid-template-columns: 104px 96px minmax(0, 1fr); gap: 10px; align-items: baseline; padding: 7px 0; border-top: 1px solid var(--line); font-size: 13.5px; }
+  .log li.ko .msg { color: var(--ko); }
+  .log li[data-act] { cursor: pointer; }
+  .log .tc { color: var(--muted); white-space: nowrap; }
+  .log .k { color: var(--muted); }
+
+  .empty { max-width: 620px !important; padding-top: 6vh; }
+  .empty h1 { font-size: 30px; letter-spacing: -.02em; }
+  .empty > p { margin-top: 10px; color: var(--muted); font-size: 16px; }
+  .how { list-style:none; margin: 26px 0 0; padding: 0; counter-reset: s; }
+  .how li { counter-increment: s; display:grid; grid-template-columns: 30px 130px 1fr; gap: 6px; padding: 11px 0; border-top: 1px solid var(--line); }
+  .how li::before { content: counter(s); font: 600 13px var(--mono); color: var(--accent); }
+  .how li span { color: var(--muted); }
+
+  .scrim { position: fixed; inset: 0; z-index: 40; background: rgb(0 0 0 / .32); }
+  .drawer { position: fixed; z-index: 41; top: 0; right: 0; bottom: 0; width: min(420px, 100vw); background: var(--panel); border-left: 1px solid var(--line); box-shadow: var(--shadow); display:flex; flex-direction: column; }
+  .drawer.wide { width: min(760px, 100vw); }
+  .dhead { display:flex; align-items:flex-start; gap: 4px; padding: 10px 10px 10px 18px; padding-top: max(10px, env(safe-area-inset-top)); border-bottom: 1px solid var(--line); }
+  .dhead > div { flex: 1; min-width: 0; padding-top: 6px; }
+  .dhead h2 { flex: 1; align-self: center; }
+  .dhead h3 { font-size: 21px; line-height: 1.25; letter-spacing: -.01em; font-weight: 700; margin-top: 4px; overflow-wrap: anywhere; }
+  .dbody { overflow-y: auto; padding: 4px 18px 24px; flex: 1; }
+  .dbody .log li { grid-template-columns: 104px minmax(0, 1fr); }
+  .dbody .log .cap { margin-bottom: 1px; }
+  .dfoot { display:flex; gap: 8px; flex-wrap: wrap; padding: 10px 18px; padding-bottom: max(10px, env(safe-area-inset-bottom)); border-top: 1px solid var(--line); background: var(--raise); }
+  .text { font-size: 16px; line-height: 1.6; margin-top: 10px; }
+  .shots { list-style: none; margin: 8px 0 0; padding: 0; font-size: 14px; }
+  .shots li { display:grid; grid-template-columns: 22px minmax(0, 1fr) auto; gap: 10px; padding: 9px 0; border-top: 1px solid var(--line); }
+  .shots small { display:block; font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+  .yt { display:grid; grid-template-columns: 96px minmax(0, 1fr); gap: 6px 12px; margin: 8px 0 0; font-size: 14px; }
+  .yt dt { color: var(--muted); } .yt dd { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+  body.only-journal { display:block; height:auto; }
+  body.only-journal .top, body.only-journal .shell, body.only-journal .scrim, body.only-journal .x, body.only-journal #taleDrawer { display:none !important; }
+  body.only-journal #drawer { position: static; width: auto; min-height: 100dvh; border: 0; box-shadow: none; }
+  #toasts { position: fixed; z-index: 60; right: 16px; bottom: max(16px, env(safe-area-inset-bottom)); display:flex; flex-direction: column; gap: 8px; width: min(380px, calc(100vw - 32px)); }
+  .toast { display:flex; gap: 10px; padding: 11px 14px; border-radius: 11px; background: var(--panel); border: 1px solid var(--line); box-shadow: var(--shadow); font-size: 13.5px; cursor: pointer; animation: rise .18s ease-out; overflow-wrap: anywhere; }
+  .toast::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); flex: none; margin-top: 5px; }
+  .toast.ko::before { background: var(--ko); }
+  @keyframes rise { from { transform: translateY(8px); opacity: 0; } }
+
+  dialog { border: 1px solid var(--line); border-radius: 16px; background: var(--panel); color: var(--fg); padding: 0; box-shadow: var(--shadow); width: min(700px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); }
+  dialog::backdrop { background: rgb(0 0 0 / .4); }
+  dialog form { padding: 20px 22px; }
+  dialog h3 { font-size: 18px; }
+  dialog h4 { margin: 22px 0 0; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+  #ask { width: min(440px, calc(100vw - 24px)); }
+  #ask p { margin-top: 8px; color: var(--muted); }
+  #promptDlg { width: min(940px, calc(100vw - 24px)); }
+  #promptText { min-height: min(56vh, 560px); font: 13px/1.6 var(--mono); margin-top: 12px; }
+  .pcols { display:grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 18px; }
+  .cols { display:grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0 12px; }
+  .end { display:flex; justify-content: flex-end; gap: 8px; margin-top: 20px; flex-wrap: wrap; }
+  .toggle { display:flex; align-items:center; gap: 12px; margin-top: 16px; color: inherit; font-size: 15px; }
+  .toggle input { width: 20px; height: 20px; accent-color: var(--accent); flex: none; }
+  .line { display:flex; align-items:center; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--line); }
+  .line > span { flex: 1; }
+  .line small { display:block; font-size: 13px; color: var(--muted); }
+  .marks { list-style: none; margin: 8px 0 0; padding: 0; font-size: 13.5px; }
+  .marks li { display:flex; gap: 8px; align-items: baseline; padding: 6px 0; border-top: 1px solid var(--line); }
+  .marks code { font: 600 12.5px var(--mono); color: var(--accent); min-width: 86px; }
+  .marks .st { margin-left: auto; }
+  .baks li { display:flex; align-items:center; gap: 8px; padding: 5px 0; border-top: 1px solid var(--line); font-size: 13.5px; }
+  .baks li > span { flex: 1; }
+
+  @media (max-width: 860px) {
+    .shell { grid-template-columns: minmax(0, 1fr); }
+    .side { border-right: 0; }
+    body[data-view="detail"] .side, body[data-view="list"] .main { display: none; }
+    .main { padding: 16px 16px 80px; }
+    .back { display: inline-flex; }
+    .phead h1 { font-size: 21px; }
+    .rail.big li span, .rail.big li small { display: none; }
+    .heroes, .keys { display: none; }
+    .btn { min-height: 44px; } .icon { width: 44px; height: 44px; } .stepper button { width: 44px; height: 44px; }
+    .tribar { position: static; }
+    .tribar .seg { flex: 1 1 100%; } .tribar .seg button { padding: 10px 4px; }
+    .grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+    .grid .tale.hasvid { flex-direction: row; } .grid .tale.hasvid .vid { flex: 0 0 132px; }
+    .how li { grid-template-columns: 26px 1fr; } .how li span { grid-column: 2; }
+    .pop { position: fixed; left: 12px; right: 12px; top: auto; bottom: max(12px, env(safe-area-inset-bottom)); }
+    .pcols { grid-template-columns: minmax(0, 1fr); }
+    .log li { grid-template-columns: 96px minmax(0, 1fr); } .log .k { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; scroll-behavior: auto !important; } }
+</style>
+</head>
+<body data-view="list">
+
+<header class="top">
+  <a class="brand" href="#/"><span class="mark"></span>Contes</a>
+  <button class="state" id="state" data-act="settings" title="Les contes du soir (ouvre les réglages)"><i class="dot"></i><span>…</span></button>
+  <span class="alert" id="alert" hidden></span>
+  <span class="grow"></span>
+  <button class="heroes mono" id="heroesBtn" data-act="heroes" title="Héros déjà faits : aucun ne sera réécrit"></button>
+  <button class="icon" data-act="prompt" title="Prompt des contes" aria-label="Prompt des contes"><svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v12a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg></button>
+  <button class="icon" data-act="journal" title="Journal" aria-label="Journal"><svg viewBox="0 0 24 24"><path d="M6 9a6 6 0 1 1 12 0c0 6 2.5 7 2.5 7h-17S6 15 6 9"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><span class="badge" id="unread" hidden></span></button>
+  <button class="icon" data-act="settings" title="Réglages" aria-label="Réglages"><svg viewBox="0 0 24 24"><path d="M4 6h9M19 6h1M4 12h1M11 12h9M4 18h11M20 18h0"/><circle cx="16" cy="6" r="2.2"/><circle cx="8" cy="12" r="2.2"/><circle cx="18" cy="18" r="2.2"/></svg></button>
+</header>
+
+<div class="shell">
+  <aside class="side">
+    <form class="composer" id="composer" autocomplete="off">
+      <label class="cap" for="theme" style="margin:0">Nouveau projet</label>
+      <input id="theme" type="text" placeholder="Un thème : la neige, les jouets, la forêt…">
+      <div class="row">
+        <div class="stepper"><button type="button" data-act="count" data-d="-1" aria-label="Un conte de moins">−</button><b id="countN">5</b><button type="button" data-act="count" data-d="1" aria-label="Un conte de plus">+</button></div>
+        <span class="muted" style="font-size:13.5px" id="countW">contes</span><span class="grow"></span>
+        <div class="seg" id="segMode"><button type="button" data-act="mode" data-v="nuit" class="sel">Cette nuit</button><button type="button" data-act="mode" data-v="essai">Essai</button></div>
+      </div>
+      <p class="hint" id="modeHelp"></p>
+      <button class="btn primary" id="goBtn">Créer le projet</button>
+    </form>
+    <nav id="list" aria-label="Projets"><p class="group muted">Chargement…</p></nav>
+  </aside>
+
+  <main class="main" id="main">
+    <div class="empty" id="empty" hidden>
+      <h1>Un thème, un projet.</h1>
+      <p>Chaque lot de contes est un projet : celui du soir se crée seul, les autres depuis la colonne de gauche. Il avance sur cinq étapes.</p>
+      <ol class="how">
+        <li><b>Écriture</b><span>Le Mac à 19 h 30 (forfait), ou l’API Claude quand tu crées un projet ici.</span></li>
+        <li><b>Vérification</b><span>Héros neuf, longueurs, anglais calé sur le français. Les contes refusés restent à part, avec la raison.</span></li>
+        <li><b>Relecture</b><span>Tu gardes ou tu jettes. Sans réponse, tout ce qui n’est pas jeté part au rendu.</span></li>
+        <li><b>Rendu</b><span>La nuit, sur forge : images, clips, voix, montage en français et en anglais.</span></li>
+        <li><b>Publication</b><span>YouTube à 10 h en anglais, 10 h 30 en français.</span></li>
+      </ol>
+    </div>
+    <div id="detail" hidden>
+      <a class="btn back" href="#/"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>Projets</a>
+      <div class="phead" id="dHead"></div>
+      <section id="dTales" hidden>
+        <div id="triHead"></div>
+        <div class="tribar" id="triBar"></div>
+        <p class="keys" id="keys"><kbd>←</kbd> <kbd>→</kbd> choisir un conte · <kbd>Entrée</kbd> l’ouvrir · <kbd>G</kbd> garder · <kbd>J</kbd> jeter</p>
+        <div class="grid" id="grid"></div>
+      </section>
+      <div id="dRej"></div>
+      <div id="dLog"></div>
+    </div>
+  </main>
+</div>
+
+<div class="scrim" id="scrim" data-act="closeDrawers" hidden></div>
+<aside class="drawer" id="drawer" hidden>
+  <div class="dhead">
+    <h2>Journal</h2>
+    <button class="icon" data-act="popout" title="Ouvrir dans une fenêtre à part" aria-label="Ouvrir dans une fenêtre à part"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></button>
+    <button class="icon x" data-act="closeDrawers" title="Fermer" aria-label="Fermer"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div style="padding:12px 18px 0" id="jSegBox"><div class="seg" id="jSeg"><button type="button" data-act="jfilter" data-v="tous" class="sel">Tous les projets</button><button type="button" data-act="jfilter" data-v="projet">Ce projet</button><button type="button" data-act="jfilter" data-v="ko">Erreurs</button></div></div>
+  <div class="dbody"><ul class="log" id="journal"><li class="muted">Chargement…</li></ul></div>
+  <div class="dfoot" id="notifBox" hidden><button class="btn" data-act="notif" id="notifBtn" style="width:100%"></button></div>
+</aside>
+
+<aside class="drawer wide" id="taleDrawer" hidden>
+  <div class="dhead" id="tHead"></div>
+  <div class="dbody" id="tBody"></div>
+  <div class="dfoot" id="tFoot"></div>
+</aside>
+
+<dialog id="settings">
+  <form method="dialog">
+    <h3>Réglages</h3>
+    <h4>Le projet de chaque soir</h4>
+    <label class="toggle"><input type="checkbox" id="active"><span><b>Contes du soir actifs</b><br><span class="muted" style="font-size:13px">Décoché, aucun projet ne se crée le soir. Tu peux toujours en créer un à la main.</span></span></label>
+    <label>Qui écrit les contes</label>
+    <div class="seg" id="segSource"><button type="button" data-act="source" data-v="mac">Le Mac à 19 h 30 (forfait)</button><button type="button" data-act="source" data-v="api">L’API Claude à 20 h (crédits)</button></div>
+    <p class="hint" id="sourceHelp"></p>
+    <div class="cols">
+      <div><label for="cTheme">Thème</label><input id="cTheme" placeholder="Noël, la neige, les animaux de la forêt…"></div>
+      <div><label for="cCount">Contes par soir</label><input id="cCount" type="number" min="1" max="10"></div>
+    </div>
+    <h4>Quand l’API écrit</h4>
+    <div class="cols">
+      <div><label for="cModel">Modèle</label><select id="cModel"></select></div>
+      <div><label for="cEffort">Effort de réflexion</label><select id="cEffort"></select></div>
+    </div>
+    <p class="hint">Sert au lot de 20 h, aux projets créés ici et aux réécritures. Environ 0,15 $ par conte avec Opus.</p>
+    <h4>Prompt, héros, relecture</h4>
+    <div class="line"><span><b>Prompt des contes</b><small id="promptLine">…</small></span><button type="button" class="btn" data-act="prompt">Ouvrir l’éditeur</button></div>
+    <div class="line"><span><b id="heroesLine">Héros déjà faits</b><small>Table Grist, storyboards écrits à la main et contes produits : aucun ne sera réécrit.</small></span><button type="button" class="btn" data-act="heroes">Voir la liste</button></div>
+    <div class="line"><span><b>Relecture</b><small>À l’heure du rendu, un conte que tu n’as pas trié part quand même. Un conte jeté ne part jamais ; un essai ne part que si tu le gardes.</small></span></div>
+    <label for="cNotes">Notes, pour toi</label><input id="cNotes">
+    <p class="hint" id="sysLine"></p>
+    <div class="end"><a class="btn" href="/ancien">Ancienne page</a><a class="btn" id="gristLink" target="_blank" rel="noopener" hidden>Table Grist ↗</a><span class="grow"></span><button class="btn" value="close">Fermer</button><button type="button" class="btn primary" data-act="saveConfig">Enregistrer</button></div>
+  </form>
+</dialog>
+
+<dialog id="promptDlg">
+  <form method="dialog">
+    <h3>Prompt des contes</h3>
+    <p class="hint mono" id="promptInfo"></p>
+    <div class="pcols">
+      <textarea id="promptText" spellcheck="false" aria-label="Texte du prompt"></textarea>
+      <div>
+        <h4 style="margin-top:12px">Marqueurs obligatoires</h4>
+        <ul class="marks" id="marks"></ul>
+        <p class="hint">S’il en manque un, l’enregistrement est refusé.</p>
+        <h4>Sauvegardes</h4>
+        <ul class="marks baks" id="backups"></ul>
+      </div>
+    </div>
+    <div class="end"><span class="muted grow" style="font-size:13px" id="promptCount"></span><button class="btn" value="close">Fermer</button><button type="button" class="btn primary" data-act="savePrompt">Enregistrer</button></div>
+  </form>
+</dialog>
+
+<dialog id="heroesDlg"><form method="dialog"><h3 id="heroesT">Héros déjà faits</h3><p class="hint">Lignes Grist, storyboards écrits à la main et contes produits.</p><p id="heroesList" style="margin-top:12px;font-size:14px;line-height:1.7"></p><div class="end"><button class="btn" value="close">Fermer</button></div></form></dialog>
+<dialog id="ask"><form method="dialog"><h3 id="askT"></h3><p id="askP"></p><div class="end"><button class="btn" value="no">Retour</button><button class="btn primary" value="yes" id="askOk"></button></div></form></dialog>
+<div id="toasts"></div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const ONLY_JOURNAL = new URLSearchParams(location.search).get('vue') === 'journal';
+const STEPS = ['Écriture', 'Vérification', 'Relecture', 'Rendu', 'Publication'];
+const KIND = { mac: 'contes du soir', api: 'lot de l’API', main: 'créé à la main', essai: 'essai' };
+const WHO = { mac: 'le Mac', api: 'l’API Claude', main: 'l’API Claude', essai: 'l’API Claude' };
+const TAG = { tri: 'à relire', garde: 'gardé', jete: 'jeté', rendu: 'rendu en cours', fait: 'rendu', publie: 'en ligne', echec: 'échec' };
+const MARKS = [['{' + '{N}}', 'le nombre'], ['{' + '{THEME}}', 'le thème'], ['{' + '{EXCLUS}}', 'les héros faits']];
+const MODEL_LABEL = { '': 'par défaut (Opus 5.5)', 'claude-opus-5-5': 'Opus 5.5 (environ 0,15 $ par conte)', 'claude-sonnet-5-5': 'Sonnet 5.5 (moins cher)' };
+const ICON = {
+  open: '<svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>',
+  dl: '<svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>',
+  redo: '<svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>',
+  trash: '<svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>',
+  check: '<svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>',
+  x: '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+  prev: '<svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>', next: '<svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>',
+};
+
+let cfg = null, projects = [], etat = {}, loaded = false, journal = [], journalLoaded = false, current = null, filter = 'tous', active = -1,
+  mode = 'nuit', count = 5, timer = null, jfilter = 'tous', tale = null, taleLang = 'fr', heroes = null;
+const sigs = {}, cards = new Map(), known = new Set();
+const store = { get: (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* navigation privée */ } } };
+
+// ---- outils
+async function api(path, method = 'GET', body) {
+  const r = await fetch(path, { method, headers: body ? { 'Content-Type': 'application/json' } : {}, body: body ? JSON.stringify(body) : undefined });
+  const t = await r.text(); let j; try { j = JSON.parse(t); } catch (e) { j = { detail: t }; }
+  if (!r.ok) throw new Error(typeof j.detail === 'string' ? j.detail : JSON.stringify(j.detail || j));
+  return j;
+}
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const date = (s) => new Date(String(s).replace(' ', 'T'));
+const fh = (d) => `${d.getHours()} h ${String(d.getMinutes()).padStart(2, '0')}`.replace(/ 00$/, '');
+const dayHm = (s) => date(s).toLocaleString('fr-FR', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+const dayShort = (s) => date(s).toLocaleDateString('fr-FR', { weekday: 'short', day: 'numeric', month: 'short' });
+const dayLong = (s) => date(s).toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
+const plural = (n, one, many) => `${n} ${n > 1 ? many : one}`;
+const usd = (n) => `${Number(n).toLocaleString('fr-FR', { maximumFractionDigits: 2 })} $`;
+const cur = () => projects.find(p => p.id === current);
+const wide = () => matchMedia('(min-width: 861px)').matches;
+const pTitle = (p, long) => `${p.theme || 'Contes du soir'} · ${long ? dayLong(p.created) : dayShort(p.created)}`;
+const pp = (p) => `/projects/${encodeURIComponent(p.id)}`;
+function setRegion(id, html) { if (sigs[id] !== html) { sigs[id] = html; $(id).innerHTML = html; } }
+const renderWhen = () => etat.ejp_today ? 'cette nuit vers 1 h, après la pointe EJP' : 'cette nuit à 23 h';
+
+function toast(text, tone = '', project = null, cap = '') {
+  const t = document.createElement('div'); t.className = 'toast ' + tone;
+  t.innerHTML = `<span>${cap ? `<span class="cap">${esc(cap)}</span>` : ''}${esc(text)}</span>`;
+  t.onclick = () => { if (project && projects.some(p => p.id === project)) location.hash = '#/p/' + encodeURIComponent(project); t.remove(); };
+  $('toasts').append(t); while ($('toasts').children.length > 4) $('toasts').firstChild.remove();
+  setTimeout(() => t.remove(), tone === 'ko' ? 12000 : 6500);
+}
+function ask(title, text, ok, danger = false) {
+  return new Promise(resolve => {
+    const d = $('ask'); $('askT').textContent = title; $('askP').textContent = text; $('askOk').textContent = ok;
+    $('askOk').style.background = danger ? 'var(--ko)' : ''; $('askOk').style.color = danger ? '#fff' : '';
+    d.returnValue = ''; d.onclose = () => resolve(d.returnValue === 'yes'); d.showModal();
+  });
+}
+
+// ---- où en est un projet
+function railHtml(p, big) {
+  const idx = p.phase.step, tone = p.phase.tone, notes = big ? stepNotes(p) : [];
+  return `<ol class="rail${big ? ' big' : ''}${idx >= 5 ? ' all' : ''}">${STEPS.map((s, i) => `<li class="${i < idx ? 'done' : i === idx ? 'cur ' + tone : ''}">${big ? `<span>${s}</span><small>${esc(notes[i] || '')}</small>` : ''}</li>`).join('')}</ol>`;
+}
+function stepNotes(p) {
+  const c = p.counts, nv = p.tales.length, nr = p.rejected.length, kept = nv - c.jete, done = c.fait + c.publie, w = p.write === 'queued' || p.write === 'running';
+  return [
+    w ? 'en cours' : p.write === 'failed' && !nv ? 'en échec' : `${WHO[p.kind]}, ${fh(date(p.created))}`,
+    w && !nv ? '' : `${plural(nv, 'valide', 'valides')}${nr ? `, ${plural(nr, 'rejeté', 'rejetés')}` : ''}`,
+    !nv ? '' : c.tri ? `${c.tri} à relire` : `${plural(kept, 'gardé', 'gardés')}${c.jete ? `, ${plural(c.jete, 'jeté', 'jetés')}` : ''}`,
+    !nv || !kept ? '' : c.rendu ? `${done} sur ${kept}, en cours` : c.echec ? `${plural(c.echec, 'échec', 'échecs')}` : done >= kept ? `${plural(done, 'rendu', 'rendus')}` : done ? `${done} sur ${kept}` : etat.ejp_today ? 'cette nuit, vers 1 h' : 'cette nuit, 23 h',
+    !nv || !kept ? '' : c.publie ? `${c.publie} en ligne` : '10 h (en), 10 h 30 (fr)',
+  ];
+}
+
+// ---- barre du haut
+function plan() {                                     // le projet du soir à venir, d'après les réglages
+  if (!cfg || !cfg.active) return null;
+  const n = new Date(), mins = n.getHours() * 60 + n.getMinutes(), mac = cfg.source !== 'api', at = mac ? 19 * 60 + 30 : 20 * 60;
+  const when = mac ? (cfg.today_done ? 'demain' : 'ce soir') : (mins < at + 15 ? 'ce soir' : 'demain');
+  return { when, hour: mac ? '19 h 30' : '20 h', who: mac ? 'le Mac' : 'l’API Claude', late: mac && !cfg.today_done && mins > at + 20 };
+}
+function renderTop() {
+  const run = projects.filter(p => p.phase.tone === 'run').length, pl = plan();
+  const [tone, text] = !cfg ? ['', '…'] : !cfg.active ? ['todo', 'Contes du soir en pause'] : [pl.late ? 'wait' : 'ok', `Chaque soir · ${pl.who} à ${pl.hour} · ${cfg.theme} × ${cfg.count}`];
+  $('state').innerHTML = `<i class="dot ${tone}"></i><span>${esc(text)}</span>`;
+  const al = !loaded ? '' : !etat.runner ? 'Runner injoignable' : !etat.grist_write ? 'Grist en lecture seule' : '';
+  $('alert').hidden = !al; $('alert').textContent = al;
+  document.title = (run ? '● ' : '') + 'Contes';
+}
+
+// ---- liste des projets
+function renderList() {
+  if (!loaded) return;
+  const groups = [['En cours', 'encours'], ['À relire', 'relire'], ['En attente', 'attente'], ['Terminés', 'termine']];
+  const item = (p) => {
+    const ph = p.phase, t0 = p.tales.find(t => t.thumb), c = p.counts, kept = p.tales.length - c.jete;
+    const more = ph.key === 'ecriture' ? WHO[p.kind] : ph.key === 'relire' ? `écrit par ${WHO[p.kind]}` : ph.key === 'rendu' ? `${c.fait + c.publie} sur ${kept}` : ph.key === 'termine' ? plural(c.publie, 'conte', 'contes') : ph.key === 'file' ? plural(c.tri + c.garde, 'conte', 'contes') : p.kind === 'essai' ? 'essai' : '';
+    return `<a class="proj${p.id === current ? ' sel' : ''}" href="#/p/${encodeURIComponent(p.id)}">
+      <span class="thumb">${t0 ? `<img loading="lazy" alt="" src="${esc(t0.thumb)}">` : '×' + (p.tales.length || p.count)}</span>
+      <span style="min-width:0"><span class="ptitle">${esc(pTitle(p))}</span><span class="pmeta"><i class="dot ${ph.tone}"></i><span>${esc(ph.label)}${more ? ' · ' + esc(more) : ''}</span></span>${railHtml(p)}</span>
+      ${ph.key === 'relire' ? `<span class="count" title="${ph.count} à relire">${ph.count}</span>` : '<span></span>'}</a>`;
+  };
+  const pl = plan(), planned = pl ? `<div class="cap group">Programmé</div><a class="proj" href="#/" data-act="settings"><span class="thumb plan">×${cfg.count}</span>
+    <span style="min-width:0"><span class="ptitle">${esc(cfg.theme)} · ${pl.when} ${pl.hour}</span><span class="pmeta"><span>${pl.late ? 'Le Mac n’a pas encore écrit ce soir' : 'Contes du soir, écrits par ' + pl.who}</span></span></span><span></span></a>` : '';
+  const html = groups.map(([name, key], i) => {
+    const ps = projects.filter(p => p.group === key);
+    return (ps.length ? `<div class="cap group">${name} <span class="mono">${ps.length}</span></div>${ps.map(item).join('')}` : '') + (i === 2 ? planned : '');
+  }).join('');
+  setRegion('list', html || '<p class="group muted">Aucun projet encore.</p>');
+}
+
+// ---- le projet ouvert
+function headHtml(p) {
+  const ph = p.phase, c = p.counts, nv = p.tales.length, nr = p.rejected.length, kept = nv - c.jete, done = c.fait + c.publie;
+  const writing = p.write === 'queued' || p.write === 'running', hasVideo = p.tales.some(t => Object.keys(t.video).length);
+  const src = `Thème « ${esc(p.theme || cfg?.theme || '?')} », ${plural(p.count, 'conte demandé', 'contes demandés')}. Écrit par ${WHO[p.kind]}${p.kind === 'mac' ? ' (forfait)' : p.model ? ` (${esc(p.model)})` : ''} le ${esc(dayHm(p.created))}.`;
+  const chips = [nv ? `<span class="chip ok">${plural(nv, 'valide', 'valides')}</span>` : '', nr ? `<span class="chip ko">${plural(nr, 'rejeté', 'rejetés')}</span>` : '',
+    p.essai ? '<span class="chip">essai, sans rendu</span>' : '', p.rounds ? `<span class="chip">${plural(p.rounds, 'tour', 'tours')} d’écriture</span>` : '',
+    p.kind === 'mac' ? '<span class="chip">0 $ (forfait)</span>' : p.cost_usd ? `<span class="chip">${usd(p.cost_usd)}</span>` : '', p.note ? `<span class="chip">${esc(p.note)}</span>` : ''].filter(Boolean);
+  let now = '';
+  if (ph.key === 'ecriture') now = `<b>${nv ? 'Réécriture' : 'Écriture'} en cours</b> par l’API Claude. Quelques minutes : les contes sont écrits, vérifiés, corrigés au besoin.${p.progress ? `<span class="tc">${esc(p.progress)}</span>` : ''}`;
+  else if (ph.key === 'ko' && ph.step <= 1) now = `<b>${esc(ph.label)}</b>${p.write_error ? `<pre>${esc(p.write_error)}</pre>` : ''}`;
+  else if (ph.key === 'relire') now = p.essai ? `<b>Essai à relire.</b> Un conte d’essai ne part au rendu que si tu le gardes.` : `<b>À toi de relire.</b> Ce qui n’est pas jeté part au rendu ${renderWhen()}. Tu peux aussi ne rien faire.`;
+  else if (ph.key === 'file') now = `<b>En file pour le rendu.</b> ${plural(c.tri + c.garde, 'conte part', 'contes partent')} ${renderWhen()}${done ? `, ${done} déjà ${done > 1 ? 'rendus' : 'rendu'}` : ''}.`;
+  else if (ph.key === 'rendu') { const t = p.tales.find(x => x.state === 'rendu'); now = `<b>Rendu en cours : ${done + 1} sur ${kept}.</b> « ${esc(t.title)} ». Environ 1 h 20 par conte.${t.progress ? `<span class="tc">${esc(t.progress)}</span>` : ''}`; }
+  else if (ph.key === 'ko') now = `<b>Rendu en échec</b> pour ${plural(c.echec, 'conte', 'contes')}. Remis en file, ${c.echec > 1 ? 'ils repartent' : 'il repart'} au prochain rendu de nuit.`;
+  else if (ph.key === 'publication') now = `<b>Rendu terminé.</b> Publication automatique sur YouTube : l’anglais à 10 h, le français à 10 h 30.`;
+  else if (ph.key === 'termine') now = `<b>Terminé.</b> ${plural(c.publie, 'conte est', 'contes sont')} en ligne.`;
+  else now = `<b>Rien de gardé.</b> ${p.essai ? 'Cet essai n’est pas parti au rendu.' : 'Tous les contes de ce projet ont été jetés.'}`;
+  const a = [];
+  if (ph.key === 'relire' || (ph.key === 'file' && c.tri)) a.push(`<button class="btn${ph.key === 'relire' ? ' primary' : ''}" data-act="keepAll">${ICON.check}Tout garder</button>`);
+  if (c.echec) a.push(`<button class="btn primary" data-act="requeue">${ICON.redo}Remettre en file</button>`);
+  if (nv) a.push(`<details class="menu"><summary class="btn${hasVideo && !c.tri ? ' primary' : ''}">${ICON.dl}Télécharger ▾</summary><div class="pop">
+    ${hasVideo ? `<span class="cap">Les vidéos</span><a class="btn" href="${pp(p)}/zip?what=fr" download>En français<small>mp4 et sous-titres, dans un zip</small></a>
+    <a class="btn" href="${pp(p)}/zip?what=en" download>En anglais<small>mp4 et sous-titres, dans un zip</small></a>
+    <a class="btn" href="${pp(p)}/zip?what=tout" download>Tout le projet<small>vidéos, sous-titres, miniatures, textes</small></a>` : ''}
+    <span class="cap">Les textes</span><a class="btn" href="${pp(p)}/zip?what=textes" download>Les storyboards<small>un fichier JSON par conte</small></a></div></details>`);
+  if (!writing) a.push(`<details class="menu"><summary class="btn">${ICON.redo}Relancer ▾</summary><div class="pop">
+    ${nr ? `<span class="cap">Réécrire ${plural(nr, 'le conte rejeté', 'les contes rejetés')}</span>
+    <button class="btn" data-act="rewrite" data-what="rejetes" data-model="claude-opus-5-5">Par l’API, Opus 5.5<small>tout de suite, environ ${usd(0.15 * nr)}</small></button>
+    <button class="btn" data-act="rewrite" data-what="rejetes" data-model="claude-sonnet-5-5">Par l’API, Sonnet 5.5<small>tout de suite, moins cher</small></button>` : ''}
+    <span class="cap">Tout le projet</span>
+    <button class="btn" data-act="rewrite" data-what="tout" data-model="claude-opus-5-5">Tout réécrire, Opus 5.5<small>${plural(p.count, 'nouveau conte', 'nouveaux contes')} ; ceux pas encore rendus sont jetés</small></button>
+    <button class="btn" data-act="rewrite" data-what="tout" data-model="claude-sonnet-5-5">Tout réécrire, Sonnet 5.5<small>le même travail par un autre modèle</small></button>
+    ${c.echec ? `<button class="btn" data-act="requeue">Remettre en file les rendus en échec<small>ils repartent au prochain rendu de nuit</small></button>` : ''}</div></details>`);
+  a.push(`<button class="btn" data-act="journalProject">Journal du projet</button><span class="grow"></span><button class="btn danger" data-act="del">${ICON.trash}Supprimer</button>`);
+  return `<span class="cap">Projet · ${KIND[p.kind] || p.kind}</span><h1>${esc(pTitle(p, true))}</h1><span class="src">${src}</span>${chips.length ? `<div class="chips">${chips.join('')}</div>` : ''}
+    ${railHtml(p, true)}<div class="now ${ph.tone}"><i class="dot ${ph.tone}"></i><div>${now}</div></div><div class="acts">${a.join('')}</div>`;
+}
+const sortable = (t) => ['tri', 'garde', 'jete'].includes(t.state);
+function triHtml(p) {
+  const ts = p.tales, c = p.counts, any = ts.some(sortable);
+  setRegion('triHead', `<h2>Contes <small>${any ? `${c.tri} à relire · ${plural(c.garde, 'gardé', 'gardés')} · ${plural(c.jete, 'jeté', 'jetés')}` : `${plural(ts.length, 'conte', 'contes')}${c.fait + c.publie ? ', vidéos en français et en anglais' : ''}`}</small></h2>`);
+  $('keys').hidden = !any; if (!any) return '';
+  const tab = (f, label, n) => `<button data-act="filter" data-f="${f}" class="${filter === f ? 'sel' : ''}">${label} ${n}</button>`;
+  return `<div class="seg">${tab('tous', 'Tous', ts.length)}${tab('tri', 'À relire', c.tri)}${tab('garde', 'Gardés', c.garde)}${tab('jete', 'Jetés', c.jete)}</div>`;
+}
+function cardHtml(t, n) {
+  const langs = Object.keys(t.video), vl = t._lang && t.video[t._lang] ? t._lang : langs[0];
+  const vid = langs.length ? `<div class="vid"><video preload="none" controls playsinline ${t.thumb ? `poster="${esc(t.thumb)}"` : ''} src="${esc(t.video[vl])}"></video><span class="num">${n + 1}</span>
+    ${langs.length > 1 ? `<span class="lang">${langs.map(l => `<button type="button" data-act="vlang" data-n="${n}" data-l="${l}" class="${l === vl ? 'sel' : ''}">${l}</button>`).join('')}</span>` : ''}</div>` : '';
+  const line = t.state === 'publie' ? `<span class="ytt" style="color:var(--ok)">En ligne sur YouTube : ${t.pub.map(l => l === 'fr' ? 'français' : l === 'en' ? 'anglais' : l).join(' et ')}</span>`
+    : t.state === 'fait' ? `<span class="ytt">Rendu${t.minutes ? ` en ${Math.round(t.minutes)} min` : ''}${t.pub.length ? `, en ligne : ${t.pub.join(', ')}` : ', pas encore publié'}</span>`
+    : t.state === 'rendu' ? `<div class="bar"><i></i></div><span class="ytt">${esc(t.progress || 'Le rendu de ce conte est en cours.')}</span>`
+    : t.state === 'echec' ? `<span class="ytt" style="color:var(--ko)">${esc((t.error || 'Rendu en échec').split('\n')[0])}</span>`
+    : t.state === 'jete' ? '<span class="ytt">Ne partira pas au rendu.</span>' : t.yt_title ? `<span class="ytt">YouTube : ${esc(t.yt_title)}</span>` : '';
+  const acts = sortable(t) ? `<button class="btn keep${t.state === 'garde' ? ' on' : ''}" data-act="decide" data-n="${n}" data-d="garde">${t.state === 'garde' ? 'Gardé' : 'Garder'}</button>
+    <button class="btn drop${t.state === 'jete' ? ' on' : ''}" data-act="decide" data-n="${n}" data-d="jete">${t.state === 'jete' ? 'Jeté' : 'Jeter'}</button>`
+    : langs.map(l => `<a class="btn" href="${esc(t.video[l])}" download title="Télécharger la vidéo (${l})">${l}.mp4</a>`).join('');
+  return `${vid}<div class="tbody"><div class="thead"><span class="mono muted">${langs.length ? '' : n + 1}</span><span class="tag ${t.state}">${TAG[t.state] || t.state}</span></div>
+    <div><h3>${esc(t.title)}</h3>${t.words ? `<span class="tc">${t.shots} plans · ${t.words} mots · ≈ ${t.secs} s</span>` : ''}</div>
+    ${langs.length ? '' : `<p class="ex">${esc(t.excerpt)}${t.excerpt.length >= 260 ? '…' : ''}</p>`}${line}
+    <div class="tacts">${acts}<button class="btn open" data-act="openTale" data-n="${n}" title="Lire le conte" aria-label="Lire ${esc(t.title)}">${ICON.open}</button></div></div>`;
+}
+function renderGrid(p) {
+  const grid = $('grid'), seen = new Set(); grid.dataset.f = p.tales.some(sortable) ? filter : 'tous';
+  p.tales.forEach((t, n) => {
+    const key = p.id + '|' + (t.slug || t.title); seen.add(key);
+    let card = cards.get(key);
+    if (!card) { card = document.createElement('article'); card.className = 'tale'; cards.set(key, card); }
+    card.dataset.n = n; card.dataset.s = t.state; card.classList.toggle('active', n === active); card.classList.toggle('hasvid', Object.keys(t.video).length > 0);
+    const sig = JSON.stringify([n, t.state, t.title, t.video, t.thumb, t.pub, t.progress, t.error, t.minutes]);
+    if (card._sig !== sig) { card._sig = sig; card.innerHTML = cardHtml(t, n); }
+    if (grid.children[n] !== card) grid.insertBefore(card, grid.children[n] || null);
+  });
+  for (const [k, el] of cards) if (!seen.has(k)) { el.remove(); cards.delete(k); }
+}
+function rejHtml(p) {
+  if (!p.rejected.length) return '';
+  return `<section><h2>Rejeté par le vérificateur <small>${plural(p.rejected.length, 'conte, jamais envoyé', 'contes, jamais envoyés')} au rendu</small></h2>
+    ${p.rejected.map(r => `<div class="rej"><span class="x">${ICON.x}</span><div><h3>${esc(r.title)}</h3><ul>${(r.issues || []).slice(0, 6).map(i => `<li>${esc(i)}</li>`).join('')}</ul></div></div>`).join('')}
+    <p class="hint">Pour le remplacer : Relancer, puis « Réécrire ».</p></section>`;
+}
+function logHtml(p) {
+  const es = journal.filter(e => e.project === p.id); if (!es.length) return '';
+  return `<details class="fold"><summary><b>Activité du projet</b> <span class="muted">· ${plural(es.length, 'ligne', 'lignes')}, la dernière le ${esc(dayHm(es[0].when))}</span></summary>
+    <ul class="log">${es.map(e => `<li class="${e.ok === false ? 'ko' : ''}"><span class="tc">${esc(dayHm(e.when))}</span><span class="k">${esc(e.kind)}</span><span class="msg">${esc(e.message)}</span></li>`).join('')}</ul></details>`;
+}
+function renderDetail() {
+  const p = cur();
+  $('empty').hidden = !!p || !loaded; $('detail').hidden = !p;
+  if (!p) return;
+  setRegion('dHead', headHtml(p));
+  const has = p.tales.length > 0; $('dTales').hidden = !has;
+  if (has) { setRegion('triBar', triHtml(p)); renderGrid(p); } else { for (const el of cards.values()) el.remove(); cards.clear(); }
+  setRegion('dRej', rejHtml(p)); setRegion('dLog', logHtml(p));
+}
+function render() {
+  if (ONLY_JOURNAL) return;
+  if (loaded && current && !cur()) { current = null; history.replaceState(null, '', '#/'); }
+  if (loaded && !current && projects.length && wide()) { current = (projects.find(p => p.group !== 'termine') || projects[0]).id; history.replaceState(null, '', '#/p/' + encodeURIComponent(current)); }
+  document.body.dataset.view = current ? 'detail' : 'list';
+  renderTop(); renderList(); renderDetail(); if (tale) renderTale();
+}
+function route() {
+  const m = location.hash.match(/^#\/p\/(.+)$/), id = m ? decodeURIComponent(m[1]) : null;
+  if (id !== current) { current = id; filter = 'tous'; active = -1; for (const el of cards.values()) el.remove(); cards.clear(); $('main').scrollTop = 0; closeTale(); }
+  render();
+}
+
+// ---- tri
+async function decide(p, n, d, advance = false) {
+  const t = p.tales[n]; if (!t || !sortable(t)) return;
+  const next = t.state === d ? '' : d, before = t.state; t.state = next || 'tri'; recount(p); render();
+  try { await api(`/tales/${encodeURIComponent(t.slug)}/decision`, 'POST', { decision: next }); }
+  catch (e) { t.state = before; recount(p); render(); throw e; }
+  if (advance && next) { const k = p.tales.findIndex((x, i) => i > n && x.state === 'tri'); if (k >= 0) focusTale(k, true); }
+}
+function recount(p) { const c = { tri: 0, garde: 0, jete: 0, rendu: 0, fait: 0, publie: 0, echec: 0 }; p.tales.forEach(t => { c[t.state] = (c[t.state] || 0) + 1; }); p.counts = c; if (p.phase.key === 'relire') p.phase.count = c.tri; }
+function focusTale(n, scroll) {
+  active = n; cards.forEach(el => el.classList.toggle('active', +el.dataset.n === n));
+  const el = [...cards.values()].find(x => +x.dataset.n === n);
+  if (el && scroll) { if (getComputedStyle(el).display === 'none') { filter = 'tous'; render(); } el.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }
+  return el;
+}
+document.addEventListener('play', (e) => { if (e.target.tagName === 'VIDEO') document.querySelectorAll('video').forEach(v => { if (v !== e.target) v.pause(); }); }, true);
+document.addEventListener('keydown', (e) => {
+  const t = e.target instanceof Element ? e.target : document.body;
+  if (e.key === 'Escape' && (tale || !$('drawer').hidden) && !document.querySelector('dialog[open]')) { closeDrawers(); return; }
+  if (e.metaKey || e.ctrlKey || e.altKey || t.closest('input, textarea, select, dialog, summary, video')) return;
+  const p = cur(); if (!p || !p.tales.length || !$('drawer').hidden) return;
+  if (tale) { if (e.key === 'ArrowRight') stepTale(1); else if (e.key === 'ArrowLeft') stepTale(-1); else if (e.key === 'g' || e.key === 'j') decide(p, tale.n, e.key === 'g' ? 'garde' : 'jete').catch(err => toast('Erreur : ' + err.message, 'ko')); return; }
+  const f = p.tales.some(sortable) ? filter : 'tous', shown = p.tales.map((x, i) => i).filter(i => f === 'tous' || p.tales[i].state === f);
+  if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+    if (!shown.length) return; const at = shown.indexOf(active), step = e.key === 'ArrowRight' ? 1 : -1;
+    focusTale(shown[at < 0 ? 0 : Math.min(shown.length - 1, Math.max(0, at + step))], true); e.preventDefault();
+  } else if ((e.key === 'g' || e.key === 'j') && active >= 0) decide(p, active, e.key === 'g' ? 'garde' : 'jete', true).catch(err => toast('Erreur : ' + err.message, 'ko'));
+  else if (e.key === 'Enter' && active >= 0 && !t.closest('button, a')) { openTale(p, active); e.preventDefault(); }
+});
+
+// ---- un conte ouvert (tiroir large)
+async function openTale(p, n) {
+  const t = p.tales[n]; if (!t) return;
+  tale = { pid: p.id, n, slug: t.slug, full: null }; $('drawer').hidden = true; $('taleDrawer').hidden = false; $('scrim').hidden = false; renderTale();
+  try { const r = await api('/tales/' + encodeURIComponent(t.slug)); if (tale && tale.slug === t.slug) { tale.full = r.tale; renderTale(); } }
+  catch (e) { if (tale && tale.slug === t.slug) { tale.full = {}; tale.err = e.message; renderTale(); } }
+}
+function stepTale(d) { const p = cur(); if (!p || !tale) return; const n = tale.n + d; if (n >= 0 && n < p.tales.length) { focusTale(n, true); openTale(p, n); } }
+function closeTale() { tale = null; $('taleDrawer').hidden = true; if ($('drawer').hidden) $('scrim').hidden = true; }
+function renderTale() {
+  const p = projects.find(x => x.id === tale.pid), t = p && p.tales[tale.n]; if (!t || t.slug !== tale.slug) return closeTale();
+  const f = tale.full, lang = f && f.narration && f.narration[taleLang] ? taleLang : 'fr', N = (x) => typeof x === 'object' && x ? (x[lang] || x.fr || '') : (x || '');
+  setRegion('tHead', `<div><span class="cap">Conte ${tale.n + 1} sur ${p.tales.length} · ${esc(pTitle(p))}</span><h3>${esc(t.title)}</h3>
+    <div class="chips"><span class="tag ${t.state}">${TAG[t.state]}</span><span class="mono muted">${t.shots} plans · ${t.words} mots · ≈ ${t.secs} s · ${esc(t.slug)}</span></div></div>
+    <button class="icon" data-act="taleStep" data-d="-1" title="Conte précédent" aria-label="Conte précédent" ${tale.n ? '' : 'disabled'}>${ICON.prev}</button>
+    <button class="icon" data-act="taleStep" data-d="1" title="Conte suivant" aria-label="Conte suivant" ${tale.n < p.tales.length - 1 ? '' : 'disabled'}>${ICON.next}</button>
+    <button class="icon" data-act="closeDrawers" title="Fermer" aria-label="Fermer">${ICON.x}</button>`);
+  let body = '<p class="muted" style="margin-top:16px">Chargement…</p>';
+  if (f) {
+    const yt = (f.youtube && typeof f.youtube[lang] === 'object' ? f.youtube[lang] : f.youtube) || {}, both = f.narration && typeof f.narration === 'object' && f.narration.en;
+    body = tale.err || !f.title ? `<p class="muted" style="margin-top:16px">Texte introuvable${tale.err ? ' : ' + esc(tale.err) : ''}.</p>` : `
+      <section style="margin-top:16px"><div style="display:flex;align-items:center;gap:10px"><h2 class="grow">Le texte</h2>${both ? `<div class="seg"><button data-act="taleLang" data-v="fr" class="${lang === 'fr' ? 'sel' : ''}">Français</button><button data-act="taleLang" data-v="en" class="${lang === 'en' ? 'sel' : ''}">Anglais</button></div>` : ''}</div>
+      <p class="text" lang="${lang}">${esc(N(f.narration))}</p></section>
+      <section><h2>Les plans <small>ce que la voix dit, ce que l’image montre</small></h2><ol class="shots">${(f.shots || []).map(s => `<li><span class="mono muted">${esc(s.id)}</span>
+        <span>${esc(N(s.narration))}<small lang="en">${esc(s.visual || '')}${s.camera ? ' · ' + esc(s.camera) : ''}${s.end_visual ? ' → ' + esc(s.end_visual) : ''}</small></span><span class="mono muted">${esc(s.continuity || '')}</span></li>`).join('')}</ol></section>
+      <section><h2>Sur YouTube</h2><dl class="yt"><dt>Titre</dt><dd>${esc(yt.title || '')}</dd><dt>Description</dt><dd>${esc(yt.description || '')}</dd><dt>Mots-clés</dt><dd>${esc(Array.isArray(yt.tags) ? yt.tags.join(', ') : yt.tags || '')}</dd>
+        <dt>Miniature</dt><dd>${f.youtube && f.youtube.thumbnail_shot ? 'image du plan ' + esc(f.youtube.thumbnail_shot) : ''}</dd><dt>Héros</dt><dd lang="en">${esc(f.subject || '')}</dd><dt>Style</dt><dd>${esc(f.style || '')}</dd></dl></section>`;
+  }
+  setRegion('tBody', body);
+  setRegion('tFoot', (sortable(t) ? `<button class="btn keep${t.state === 'garde' ? ' on' : ''}" data-act="decide" data-n="${tale.n}" data-d="garde">${t.state === 'garde' ? 'Gardé' : 'Garder'}</button>
+    <button class="btn drop${t.state === 'jete' ? ' on' : ''}" data-act="decide" data-n="${tale.n}" data-d="jete">${t.state === 'jete' ? 'Jeté' : 'Jeter'}</button>` : Object.keys(t.video).map(l => `<a class="btn" href="${esc(t.video[l])}" download>${ICON.dl}${l}.mp4</a>`).join(''))
+    + `<span class="grow"></span><button class="btn" data-act="taleJson" ${f && f.title ? '' : 'disabled'}>Télécharger le JSON</button>`);
+}
+
+// ---- actions (délégation : tout élément data-act)
+const ACTIONS = {
+  settings: (el, p, e) => { if (e) e.preventDefault(); $('settings').showModal(); },
+  journal: () => openDrawer(), closeDrawers: () => closeDrawers(),
+  journalProject: () => { jfilter = 'projet'; openDrawer(); },
+  jfilter: (el) => { jfilter = el.dataset.v; renderJournal(); },
+  popout: () => { window.open('/?vue=journal', 'contes-journal', 'width=440,height=760'); closeDrawers(); },
+  notif: () => toggleNotif(), saveConfig: () => saveConfig(),
+  source: (el) => setSource(el.dataset.v),
+  mode: (el) => setMode(el.dataset.v),
+  count: (el) => { count = Math.min(10, Math.max(1, count + Number(el.dataset.d))); setMode(mode); },
+  filter: (el) => { filter = el.dataset.f; render(); },
+  go: (el) => { if (ONLY_JOURNAL) { window.open('/#/p/' + encodeURIComponent(el.dataset.project), 'contes-main'); return; } location.hash = '#/p/' + encodeURIComponent(el.dataset.project); closeDrawers(); },
+  decide: (el, p) => decide(p, +el.dataset.n, el.dataset.d),
+  vlang: (el, p) => { const t = p.tales[+el.dataset.n]; t._lang = el.dataset.l; const card = el.closest('.tale'); card._sig = ''; renderGrid(p); },
+  openTale: (el, p) => { focusTale(+el.dataset.n, false); openTale(p, +el.dataset.n); },
+  taleStep: (el) => stepTale(Number(el.dataset.d)),
+  taleLang: (el) => { taleLang = el.dataset.v; renderTale(); },
+  taleJson: () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(tale.full, null, 2)], { type: 'application/json' })); a.download = tale.slug + '.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); },
+  keepAll: async (el, p) => { const r = await api(pp(p) + '/keep-all', 'POST'); toast(`${plural(r.kept, 'conte gardé', 'contes gardés')}.`); refresh(); },
+  requeue: async (el, p) => { const r = await api(pp(p) + '/requeue', 'POST'); toast(`${plural(r.requeued, 'rendu remis', 'rendus remis')} en file.`); refresh(); },
+  rewrite: async (el, p) => {
+    const what = el.dataset.what, n = what === 'rejetes' ? p.rejected.length : p.count, model = el.dataset.model, pending = p.tales.filter(sortable).length;
+    const text = (what === 'tout' && pending ? `${plural(pending, 'conte pas encore rendu est jeté', 'contes pas encore rendus sont jetés')}. ` : '') + `L’API écrit ${plural(n, 'conte', 'contes')} sur « ${p.theme || cfg.theme} » avec ${model.includes('sonnet') ? 'Sonnet 5.5' : 'Opus 5.5'}${model.includes('opus') ? `, environ ${usd(0.15 * n)} de crédits` : ''}. ${p.essai ? 'Comme pour un essai, rien ne part au rendu sans toi.' : 'Les contes valides rejoignent la file du rendu.'}`;
+    if (!await ask(what === 'tout' ? 'Tout réécrire ?' : `Réécrire ${plural(n, 'le conte rejeté', 'les contes rejetés')} ?`, text, 'Réécrire')) return;
+    await api(pp(p) + '/rewrite', 'POST', { what, model }); toast('Réécriture lancée.'); refresh();
+  },
+  del: async (el, p) => {
+    const pending = p.tales.filter(t => t.in_grist && (t.state === 'tri' || t.state === 'garde')).length;
+    if (!await ask('Supprimer ce projet ?', `« ${pTitle(p)} » disparaît de la page.${pending ? ` ${plural(pending, 'conte pas encore rendu sort', 'contes pas encore rendus sortent')} de la file (Statut « jeté » dans Grist).` : ''} Aucune vidéo n’est effacée, rien n’est retiré de YouTube.`, 'Supprimer le projet', true)) return;
+    await api(pp(p), 'DELETE'); location.hash = '#/'; refresh();
+  },
+  prompt: () => openPrompt(), savePrompt: () => savePrompt(),
+  restore: async (el) => { if (!await ask('Restaurer cette version ?', 'Le prompt actuel est gardé dans les sauvegardes.', 'Restaurer')) return; await api('/prompt/restore', 'POST', { name: el.dataset.name }); await loadPrompt(); toast('Prompt restauré.'); },
+  heroes: async () => { const h = heroes || (heroes = await api('/heroes')); $('heroesT').textContent = `${h.count} héros déjà faits`; $('heroesList').textContent = h.titles.map(t => t.title).join(' · '); $('heroesDlg').showModal(); },
+};
+document.addEventListener('click', async (e) => {
+  const open = document.querySelector('details.menu[open]');
+  if (open && !open.contains(e.target)) open.open = false;
+  const el = e.target.closest('[data-act]'); if (!el) return;
+  const menu = el.closest('details.menu'); if (menu) menu.open = false;
+  try { await ACTIONS[el.dataset.act](el, cur(), e); } catch (err) { toast('Erreur : ' + err.message, 'ko'); }
+});
+
+// ---- nouveau projet
+function setMode(m) {
+  mode = m; $('segMode').querySelectorAll('button').forEach(b => b.classList.toggle('sel', b.dataset.v === m));
+  $('countN').textContent = count; $('countW').textContent = count > 1 ? 'contes' : 'conte';
+  $('modeHelp').textContent = (m === 'essai' ? 'Essai : rien ne part au rendu sans toi. ' : `Rendu ${etat.ejp_today ? 'cette nuit vers 1 h' : 'cette nuit à 23 h'}, publié demain. `) + `Écrit par l’API Claude, environ ${usd(0.15 * count)}.`;
+}
+$('composer').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const theme = $('theme').value.trim() || (cfg && cfg.theme) || '';
+  if (!theme) return toast('Donne un thème.', 'ko');
+  if (mode === 'nuit' && !await ask(`Créer ${plural(count, 'conte', 'contes')} sur « ${theme} » ?`, `L’API Claude les écrit maintenant (environ ${usd(0.15 * count)}). Les contes valides vont dans Grist et partent au rendu ${renderWhen()}, sauf ceux que tu jettes d’ici là.`, 'Créer le projet')) return;
+  $('goBtn').disabled = true;
+  try { const r = await api('/projects', 'POST', { theme, count, mode }); $('theme').value = ''; toast(r.message); await refresh(); if (r.project) location.hash = '#/p/' + encodeURIComponent(r.project); else setTimeout(refresh, 8000); }
+  catch (err) { toast('Erreur : ' + err.message, 'ko'); }
+  $('goBtn').disabled = false;
+});
+
+// ---- réglages, prompt
+function setSource(v) {
+  cfg.source = v; $('segSource').querySelectorAll('button').forEach(b => b.classList.toggle('sel', b.dataset.v === v));
+  $('sourceHelp').textContent = v === 'api' ? 'n8n lance l’API à 20 h avec le modèle et l’effort ci-dessous : crédits, environ 0,15 $ par conte.' : 'La tâche planifiée de l’app Claude écrit les contes et les envoie ici. Mac éteint à 19 h 30 : pas de projet ce soir, sauf si tu en crées un à la main.';
+}
+async function loadConfig() {
+  cfg = await api('/config');
+  $('active').checked = cfg.active; $('cTheme').value = cfg.theme; $('cCount').value = cfg.count; $('cNotes').value = cfg.notes || '';
+  $('cModel').innerHTML = cfg.models.map(m => `<option value="${esc(m)}" ${m === cfg.model ? 'selected' : ''}>${esc(MODEL_LABEL[m] || m)}</option>`).join('');
+  $('cEffort').innerHTML = cfg.efforts.map(m => `<option value="${esc(m)}" ${m === cfg.effort ? 'selected' : ''}>${esc(m || 'par défaut (high)')}</option>`).join('');
+  setSource(cfg.source || 'mac'); $('theme').placeholder = `Un thème (par défaut : ${cfg.theme})`;
+  if (cfg.grist) { $('gristLink').href = cfg.grist; $('gristLink').hidden = false; }
+  count = cfg.count; setMode(mode);
+}
+async function saveConfig() {
+  await api('/config', 'PUT', { theme: $('cTheme').value, count: Number($('cCount').value), active: $('active').checked, source: cfg.source, model: $('cModel').value, effort: $('cEffort').value, notes: $('cNotes').value });
+  await loadConfig(); $('settings').close(); toast('Réglages enregistrés.'); render();
+}
+function renderMarks() {
+  const v = $('promptText').value;
+  $('marks').innerHTML = MARKS.map(([m, what]) => `<li><code>${esc(m)}</code><span class="muted">${what}</span><span class="st" style="color:var(--${v.includes(m) ? 'ok' : 'ko'})">${v.includes(m) ? 'présent' : 'absent'}</span></li>`).join('');
+  $('promptCount').textContent = `${v.length.toLocaleString('fr-FR')} caractères · une sauvegarde est gardée à chaque enregistrement`;
+}
+async function loadPrompt() {
+  const p = await api('/prompt');
+  $('promptText').value = p.text; $('promptInfo').textContent = `${p.path} · modifié le ${dayHm(p.modified)}`; $('promptLine').textContent = `Modifié le ${dayHm(p.modified)}, ${plural(p.backups.length, 'sauvegarde', 'sauvegardes')}.`;
+  $('backups').innerHTML = p.backups.slice(0, 6).map(b => `<li><span>${esc(dayHm(b.when))}<br><span class="muted" style="font-size:12.5px">${b.size.toLocaleString('fr-FR')} caractères</span></span><button type="button" class="btn" data-act="restore" data-name="${esc(b.name)}">Restaurer</button></li>`).join('')
+    + `<li><span>Version d’origine</span><button type="button" class="btn" data-act="restore" data-name="original">Restaurer</button></li>`;
+  renderMarks();
+}
+async function openPrompt() { await loadPrompt(); if ($('settings').open) $('settings').close(); $('promptDlg').showModal(); $('promptText').scrollTop = 0; $('promptText').setSelectionRange(0, 0); }
+async function savePrompt() { await api('/prompt', 'PUT', { text: $('promptText').value }); await loadPrompt(); toast('Prompt enregistré : il sert au prochain projet.'); }
+$('promptText').addEventListener('input', renderMarks);
+
+// ---- journal : tiroir, fenêtre à part, notifications
+function renderJournal() {
+  const seen = store.get('contes.seen') || '', unread = journal.filter(e => e.when > seen).length, open = !$('drawer').hidden;
+  $('unread').hidden = !unread || open; $('unread').textContent = unread > 99 ? '99+' : unread;
+  if (!open && !ONLY_JOURNAL) return;
+  if (jfilter === 'projet' && !current) jfilter = 'tous';
+  $('jSeg').querySelectorAll('button').forEach(b => { b.classList.toggle('sel', b.dataset.v === jfilter); if (b.dataset.v === 'projet') b.hidden = !current || ONLY_JOURNAL; });
+  const es = journal.filter(e => jfilter === 'projet' ? e.project === current : jfilter === 'ko' ? e.ok === false : true), names = {}; projects.forEach(p => { names[p.id] = pTitle(p); });
+  setRegion('journal', es.length ? es.map(e => {
+    const link = e.project && (ONLY_JOURNAL || names[e.project]);
+    return `<li class="${e.ok === false ? 'ko' : ''}" ${link ? `data-act="go" data-project="${esc(e.project)}" title="Ouvrir le projet"` : ''}><span class="tc">${esc(dayHm(e.when))}</span><span class="msg"><span class="cap">${esc(names[e.project] || e.kind)}</span>${esc(e.message)}</span></li>`;
+  }).join('') : '<li class="muted">Rien encore.</li>');
+}
+function openDrawer() { closeTale(); $('drawer').hidden = false; $('scrim').hidden = false; if (journal[0]) store.set('contes.seen', journal[0].when); renderNotifBtn(); renderJournal(); }
+function closeDrawers() { if (ONLY_JOURNAL) return; $('drawer').hidden = true; closeTale(); $('scrim').hidden = true; renderJournal(); }
+function renderNotifBtn() {
+  if (!('Notification' in window)) return; $('notifBox').hidden = false;
+  const on = store.get('contes.notif') === '1' && Notification.permission === 'granted';
+  $('notifBtn').textContent = Notification.permission === 'denied' ? 'Notifications bloquées par le navigateur' : on ? 'Notifications du navigateur : activées' : 'Activer les notifications du navigateur';
+  $('notifBtn').disabled = Notification.permission === 'denied';
+}
+async function toggleNotif() {
+  if (store.get('contes.notif') === '1' && Notification.permission === 'granted') store.set('contes.notif', '0');
+  else if (await Notification.requestPermission() === 'granted') { store.set('contes.notif', '1'); new Notification('Contes', { body: 'Les événements des projets s’afficheront ici, même page en arrière-plan.' }); }
+  renderNotifBtn();
+}
+function notify(e) {
+  if (!('Notification' in window) || store.get('contes.notif') !== '1' || Notification.permission !== 'granted' || !document.hidden) return;
+  const n = new Notification('Contes · ' + e.kind, { body: e.message, tag: e.when + e.message });
+  n.onclick = () => { window.focus(); if (e.project) location.hash = '#/p/' + encodeURIComponent(e.project); n.close(); };
+}
+async function loadJournal() {
+  let js; try { js = await api('/journal?limit=300'); } catch (e) { return; }
+  const fresh = js.filter(e => { const k = `${e.when}|${e.kind}|${e.message}`; if (known.has(k)) return false; known.add(k); return true; });
+  journal = js;
+  if (journalLoaded && !ONLY_JOURNAL) fresh.reverse().forEach(e => { if (e.kind !== 'tri') toast(e.message, e.ok === false ? 'ko' : '', e.project, e.kind); notify(e); });
+  if (!journalLoaded && !store.get('contes.seen') && js[0]) store.set('contes.seen', js[0].when);
+  if ((!$('drawer').hidden || ONLY_JOURNAL) && js[0]) store.set('contes.seen', js[0].when);
+  journalLoaded = true; renderJournal();
+}
+
+// ---- boucle
+async function loadProjects() {
+  try { const r = await api('/projects'); projects = r.projects; etat = r.etat; loaded = true; }
+  catch (e) { if (!loaded) setRegion('list', `<p class="group muted">Erreur : ${esc(e.message)}</p>`); }
+}
+async function loadHeroesCount() { try { heroes = await api('/heroes'); $('heroesBtn').textContent = `${heroes.count} héros déjà faits`; $('heroesLine').textContent = `${heroes.count} héros déjà faits`; } catch (e) { /* sans gravité */ } }
+async function refresh() {
+  clearTimeout(timer);
+  if (ONLY_JOURNAL) { await Promise.all([loadProjects(), loadJournal()]); renderJournal(); timer = setTimeout(refresh, 8000); return; }
+  await Promise.all([loadProjects(), loadJournal()]); render(); if (cfg) setMode(mode);
+  const busy = projects.some(p => p.phase.tone === 'run');
+  timer = setTimeout(refresh, busy ? 5000 : 20000);
+}
+window.addEventListener('hashchange', route);
+matchMedia('(min-width: 861px)').addEventListener('change', render);
+(async () => {
+  if (ONLY_JOURNAL) { document.body.classList.add('only-journal'); document.title = 'Journal · Contes'; $('drawer').hidden = false; renderNotifBtn(); return refresh(); }
+  window.name = 'contes-main';
+  try { await loadConfig(); } catch (e) { toast('Erreur : ' + e.message, 'ko'); }
+  const m = location.hash.match(/^#\/p\/(.+)$/); current = m ? decodeURIComponent(m[1]) : null;
+  await refresh(); loadHeroesCount(); loadPrompt().catch(() => {}); setInterval(() => { if (cfg) api('/config').then(c => { cfg.today_done = c.today_done; }).catch(() => {}); }, 300000);
+})();
+</script>
+</body>
+</html>

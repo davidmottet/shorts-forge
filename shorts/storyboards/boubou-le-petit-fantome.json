@@ -1,0 +1,120 @@
+{
+ "title": "Boubou, le petit fantôme qui voulait faire peur",
+ "slug": "boubou-le-petit-fantome",
+ "style": "cartoon-pastel",
+ "subject": "a small round white friendly ghost with big black eyes and rosy cheeks",
+ "narration": {
+  "fr": "Dans un vieux grenier vivait un tout petit fantôme. Il s’appelait Boubou. Boubou rêvait de faire peur, comme les grands fantômes. Le soir d’Halloween, il descendit au salon et cria très fort : « Bouh ! » Mais les enfants éclatèrent de rire ! Boubou était tout triste. Il se cacha derrière le rideau. Alors une petite fille s’approcha. « Tu es trop drôle, Boubou ! Tu viens jouer ? » Toute la soirée, Boubou fit des grimaces et des pirouettes. Faire peur, ce n’était pas son talent. Son talent, c’était de faire rire.",
+  "en": "In an old attic lived a tiny ghost named Boubou. Boubou dreamed of scaring people, like big ghosts. On Halloween night, he floated down to the living room and shouted, \"Boo!\" But the children burst out laughing! Boubou felt so sad. He hid behind the curtain. Then a little girl came closer. \"You're so funny, Boubou! Want to play?\" All evening long, Boubou made funny faces and twirls. Scaring wasn't his gift. His gift was making people laugh."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Dans un vieux grenier vivait un tout petit fantôme. Il s’appelait Boubou.",
+    "en": "In an old attic lived a tiny ghost named Boubou."
+   },
+   "visual": "wide shot, a cozy old attic with wooden beams, moonlight through a round window, the little ghost floating near old trunks",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Boubou rêvait de faire peur, comme les grands fantômes.",
+    "en": "Boubou dreamed of scaring people, like big ghosts."
+   },
+   "visual": "medium shot, the little ghost looking at an open picture book of big ghosts, warm candlelight",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Le soir d’Halloween, il descendit au salon et cria très fort : « Bouh ! »",
+    "en": "On Halloween night, he floated down to the living room and shouted, \"Boo!\""
+   },
+   "visual": "medium shot, the little ghost floating into a warm living room with its arms raised, children in costumes on a sofa",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Mais les enfants éclatèrent de rire !",
+    "en": "But the children burst out laughing!"
+   },
+   "visual": "medium shot, children in costumes laughing happily on a sofa, pumpkins and paper garlands around",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Boubou était tout triste. Il se cacha derrière le rideau.",
+    "en": "Boubou felt so sad. He hid behind the curtain."
+   },
+   "visual": "close-up, the little ghost peeking sadly from behind a red curtain",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Alors une petite fille s’approcha. « Tu es trop drôle, Boubou ! Tu viens jouer ? »",
+    "en": "Then a little girl came closer. \"You're so funny, Boubou! Want to play?\""
+   },
+   "visual": "medium shot, a little girl in a pumpkin costume holding out her hand toward the curtain, soft lamp light",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Toute la soirée, Boubou fit des grimaces et des pirouettes.",
+    "en": "All evening long, Boubou made funny faces and twirls."
+   },
+   "visual": "wide shot, the little ghost spinning in the air above laughing children, candy and garlands",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Faire peur, ce n’était pas son talent. Son talent, c’était de faire rire.",
+    "en": "Scaring wasn't his gift. His gift was making people laugh."
+   },
+   "visual": "close-up, the little ghost smiling proudly, surrounded by happy children, warm light",
+   "camera": "static camera",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 7,
+  "fr": {
+   "title": "Boubou, le petit fantôme qui voulait faire peur 👻",
+   "description": "Boubou rêve de faire peur comme les grands fantômes… mais quand il crie « Bouh ! », tout le monde rit ! 👻\nUne histoire d'Halloween toute douce : chacun a son propre talent.\n\n#shorts #halloween #histoirepourenfant #fantome",
+   "tags": [
+    "halloween enfant",
+    "petit fantôme",
+    "histoire halloween",
+    "conte pour enfant",
+    "confiance en soi",
+    "histoire courte enfant"
+   ]
+  },
+  "en": {
+   "title": "Boubou, the Little Ghost Who Wanted to Be Scary 👻",
+   "description": "Boubou the tiny ghost wants to be scary like the big ghosts… but everyone laughs! Maybe his gift is something even better. 🎃\nA sweet Halloween bedtime story about finding your own talent.\n\n#shorts #halloween #bedtimestory #kidsstory",
+   "tags": [
+    "halloween story for kids",
+    "little ghost",
+    "bedtime story",
+    "not so scary",
+    "kids story",
+    "halloween for toddlers"
+   ]
+  }
+ }
+}

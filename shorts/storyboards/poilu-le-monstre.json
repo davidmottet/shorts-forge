@@ -1,0 +1,120 @@
+{
+ "title": "Poilu, le monstre qui avait peur des enfants",
+ "slug": "poilu-le-monstre",
+ "style": "papier-decoupe",
+ "subject": "a small fluffy round blue monster with big eyes, tiny horns and a shy smile",
+ "narration": {
+  "fr": "Sous le lit de Jules vivait un petit monstre tout poilu. Il s’appelait Poilu. Poilu avait très peur des enfants ! Le soir d’Halloween, Jules rentra dans sa chambre avec un drôle de masque. Poilu poussa un petit cri : « Hiii ! » Jules enleva vite son masque. « N’aie pas peur, c’est moi, Jules ! » Poilu sortit doucement de sous le lit. Jules lui tendit un bonbon. Ils passèrent la soirée à rire et à lire des histoires sous la couverture. Depuis, Poilu n’a plus peur. Et Jules non plus : son monstre est son meilleur ami.",
+  "en": "Under Jules's bed lived a fuzzy little monster. His name was Poilu. Poilu was very scared of children! On Halloween night, Jules came into his room wearing a funny mask. Poilu let out a tiny squeak: \"Eeek!\" Jules quickly took off his mask. \"Don't be scared, it's me, Jules!\" Poilu crept out from under the bed. Jules gave him a candy. They spent the evening laughing and reading stories under the blanket. Now Poilu isn't scared anymore. Neither is Jules: his monster is his best friend."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Sous le lit de Jules vivait un petit monstre tout poilu. Il s’appelait Poilu.",
+    "en": "Under Jules's bed lived a fuzzy little monster. His name was Poilu."
+   },
+   "visual": "wide shot, a child's bedroom at night with a star night-light, the small monster peeking from under the bed",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Poilu avait très peur des enfants !",
+    "en": "Poilu was very scared of children!"
+   },
+   "visual": "close-up, the small monster hiding under the bed, trembling",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Le soir d’Halloween, Jules rentra dans sa chambre avec un drôle de masque.",
+    "en": "On Halloween night, Jules came into his room wearing a funny mask."
+   },
+   "visual": "medium shot, a little boy in pajamas wearing a funny green mask, entering the bedroom",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Poilu poussa un petit cri : « Hiii ! »",
+    "en": "Poilu let out a tiny squeak: \"Eeek!\""
+   },
+   "visual": "close-up, the small monster jumping in surprise",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Jules enleva vite son masque. « N’aie pas peur, c’est moi, Jules ! »",
+    "en": "Jules quickly took off his mask. \"Don't be scared, it's me, Jules!\""
+   },
+   "visual": "medium shot, the boy kneeling with his mask in his hand, smiling kindly, looking under the bed",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Poilu sortit doucement de sous le lit. Jules lui tendit un bonbon.",
+    "en": "Poilu crept out from under the bed. Jules gave him a candy."
+   },
+   "visual": "medium shot, the small monster coming out from under the bed, the boy offering a candy",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Ils passèrent la soirée à rire et à lire des histoires sous la couverture.",
+    "en": "They spent the evening laughing and reading stories under the blanket."
+   },
+   "visual": "medium shot, the boy and the small monster under a blanket tent with a flashlight, reading a book",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Depuis, Poilu n’a plus peur. Et Jules non plus : son monstre est son meilleur ami.",
+    "en": "Now Poilu isn't scared anymore. Neither is Jules: his monster is his best friend."
+   },
+   "visual": "close-up, the boy and the small monster asleep side by side in bed, soft night-light",
+   "camera": "static camera",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 7,
+  "fr": {
+   "title": "Poilu, le monstre qui avait peur des enfants 👾 Histoire du soir",
+   "description": "Sous le lit de Jules vit un petit monstre… qui a très peur des enfants ! Le soir d'Halloween, ils vont enfin se rencontrer. 💙\nUne histoire du soir pour rassurer les enfants qui ont peur des monstres.\n\n#shorts #halloween #histoiredusoir #peurdesmonstres",
+   "tags": [
+    "peur des monstres",
+    "monstre sous le lit",
+    "histoire du soir",
+    "halloween enfant",
+    "rassurer enfant",
+    "histoire pour s'endormir"
+   ]
+  },
+  "en": {
+   "title": "Poilu, the Monster Who Was Scared of Kids 👾 Bedtime Story",
+   "description": "Under Jules's bed lives Poilu, a fuzzy little monster who is very scared of children! On Halloween night, a funny mask changes everything… 💙\nA cozy bedtime story about fears and friendship.\n\n#shorts #bedtimestory #kidsstory #halloween #friendship",
+   "tags": [
+    "monster under the bed",
+    "halloween story for kids",
+    "fear of the dark",
+    "friendship story",
+    "bedtime story",
+    "kids story"
+   ]
+  }
+ }
+}

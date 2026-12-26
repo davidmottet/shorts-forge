@@ -1,0 +1,130 @@
+{
+  "title": "Zouzou, le petit zombie qui voulait des câlins",
+  "slug": "zouzou-le-petit-zombie",
+  "style": "papier-decoupe",
+  "subject": "a small friendly green zombie boy with messy hair, patched pyjamas and sleepy eyes",
+  "narration": {
+    "fr": "Dans un petit cimetière tout fleuri vivait Zouzou, un petit zombie très gentil. Zouzou marchait tout doucement, les bras tendus. Il voulait juste des câlins. Mais le soir d'Halloween, dès qu'il approchait, tout le monde s'enfuyait ! Zouzou s'assit sur un banc. Une larme verte coula sur sa joue. Une petite fille déguisée en abeille s'arrêta devant lui. « Pourquoi tu pleures ? » « Je voulais juste un câlin, mais tout le monde a peur de moi. » La petite abeille ouvrit grand les bras. « Moi, je n'ai pas peur ! » Et elle le serra très fort. Zouzou sourit jusqu'aux oreilles. Depuis, à Halloween, Zouzou fait la tournée des câlins. Plus personne ne crie.",
+    "en": "In a flowery little graveyard lived Zuzu, a kind little zombie. Zuzu shuffled along slowly, arms out. He only wanted hugs. But on Halloween, everyone ran whenever he came near! Zuzu sat on a bench. A green tear rolled down. A girl dressed as a bee stopped. \"Why are you crying?\" \"I only wanted a hug, but everyone is scared of me.\" The little bee opened her arms wide. \"I'm not scared!\" She hugged him tight. Zuzu grinned ear to ear. Now, every Halloween, Zuzu goes hug-or-treating, and no one ever screams."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Dans un petit cimetière tout fleuri vivait Zouzou, un petit zombie très gentil.",
+        "en": "In a flowery little graveyard lived Zuzu, a kind little zombie."
+      },
+      "visual": "wide shot, a small old graveyard full of flowers and carved pumpkins at dusk, mossy stones and an iron gate, the zombie waving at the rising moon",
+      "camera": "slow pan right",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Zouzou marchait tout doucement, les bras tendus. Il voulait juste des câlins.",
+        "en": "Zuzu shuffled along slowly, arms out. He only wanted hugs."
+      },
+      "visual": "medium shot, the zombie shuffling slowly along a leafy path with its arms stretched out and a hopeful smile, purple twilight",
+      "camera": "slow drift left",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "Mais le soir d'Halloween, dès qu'il approchait, tout le monde s'enfuyait !",
+        "en": "But on Halloween, everyone ran whenever he came near!"
+      },
+      "visual": "wide shot, a village street on Halloween night, children in costumes running away in all directions as the zombie arrives with its arms out, lanterns swinging",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Zouzou s'assit sur un banc. Une larme verte coula sur sa joue.",
+        "en": "Zuzu sat on a bench. A green tear rolled down."
+      },
+      "visual": "close-up, the zombie sitting alone on a wooden bench under a lamppost, a big green tear rolling down its cheek, fallen leaves all around",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Une petite fille déguisée en abeille s'arrêta devant lui. « Pourquoi tu pleures ? »",
+        "en": "A girl dressed as a bee stopped. \"Why are you crying?\""
+      },
+      "visual": "medium shot, a little girl in a yellow and black bee costume stopping in front of the bench and looking at the zombie with kind, curious eyes",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "« Je voulais juste un câlin, mais tout le monde a peur de moi. »",
+        "en": "\"I only wanted a hug, but everyone is scared of me.\""
+      },
+      "visual": "the zombie turning toward the bee girl and lowering its arms sadly, the girl stepping a little closer, lamppost light glowing on them both",
+      "camera": "static camera",
+      "continuity": "chain"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "La petite abeille ouvrit grand les bras. « Moi, je n'ai pas peur ! »",
+        "en": "The little bee opened her arms wide. \"I'm not scared!\""
+      },
+      "visual": "close-up, the bee girl opening her arms wide with a big brave smile, her little antennae bobbing, warm lamppost light",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Et elle le serra très fort. Zouzou sourit jusqu'aux oreilles.",
+        "en": "She hugged him tight. Zuzu grinned ear to ear."
+      },
+      "visual": "the bee girl hugging the zombie tightly, the zombie grinning from ear to ear with its eyes happily closed",
+      "camera": "slow push in",
+      "continuity": "chain"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "Depuis, à Halloween, Zouzou fait la tournée des câlins. Plus personne ne crie.",
+        "en": "Now, every Halloween, Zuzu goes hug-or-treating, and no one ever screams."
+      },
+      "visual": "wide shot, the village street on Halloween night, the zombie walking happily hand in hand with a group of laughing children in costumes, pumpkins glowing",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 9,
+    "fr": {
+      "title": "Zouzou, le petit zombie qui voulait des câlins 🧟",
+      "description": "Zouzou est un petit zombie très gentil : il veut juste des câlins. Mais le soir d'Halloween, tout le monde s'enfuit… sauf une petite abeille courageuse. 🧟💛\nUne histoire d'Halloween toute douce sur la peur et la gentillesse.\n\n#shorts #halloween #histoirepourenfant #contedusoir",
+      "tags": [
+        "halloween",
+        "histoire pour enfant",
+        "zombie",
+        "câlin",
+        "gentillesse",
+        "conte du soir"
+      ]
+    },
+    "en": {
+      "title": "Zuzu, the Little Zombie Who Wanted Hugs 🧟",
+      "description": "Zuzu is a very kind little zombie who only wants hugs. But on Halloween night, everyone runs away, except one brave little bee. 🧟💛\nA gentle, not-scary Halloween bedtime story about kindness.\n\n#shorts #halloween #bedtimestory #kidsstory",
+      "tags": [
+        "halloween story for kids",
+        "zombie",
+        "hugs",
+        "kindness",
+        "not scary halloween",
+        "bedtime story"
+      ]
+    }
+  }
+}

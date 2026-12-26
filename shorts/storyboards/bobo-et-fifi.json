@@ -1,0 +1,120 @@
+{
+ "title": "Bobo et Fifi, les amis contraires",
+ "slug": "bobo-et-fifi",
+ "style": "papier-decoupe",
+ "subject": "a big friendly grey elephant and a tiny light-brown mouse",
+ "narration": {
+  "fr": "Voici Bobo l'éléphant. Et voici Fifi la souris. Ce sont les meilleurs amis du monde. Pourtant, ils sont tout le contraire ! Bobo est grand. Fifi est… petite. Bobo est lourd. Fifi est… légère. Bobo marche lentement. Fifi court… vite ! Quand Bobo marche, ça fait boum, boum. Quand Fifi marche, ça fait tip, tip. Bobo a de grandes oreilles. Fifi a de… petites oreilles. Ils sont différents en tout. Mais ils aiment tous les deux jouer, rire et faire des câlins. Les contraires peuvent être les meilleurs amis ! Et toi, tu as trouvé tous les contraires ?",
+  "en": "This is Bobo the elephant. And this is Fifi the mouse. They are best friends. But they are complete opposites! Bobo is big. Fifi is… small. Bobo is heavy. Fifi is… light. Bobo walks slowly. Fifi runs… fast! Bobo's steps go boom, boom. Fifi's steps go tip, tip. Bobo has big ears. Fifi has… tiny ears. They are different in every way. But they both love to play, laugh and cuddle. Opposites can be the best of friends! Did you find all the opposites?"
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Voici Bobo l'éléphant. Et voici Fifi la souris. Ce sont les meilleurs amis du monde.",
+    "en": "This is Bobo the elephant. And this is Fifi the mouse. They are best friends."
+   },
+   "visual": "wide shot, the elephant and the mouse side by side in a sunny meadow, one huge and one tiny, both smiling",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Pourtant, ils sont tout le contraire ! Bobo est grand. Fifi est… petite.",
+    "en": "But they are complete opposites! Bobo is big. Fifi is… small."
+   },
+   "visual": "low medium shot, the elephant towering over the tiny mouse standing at its feet",
+   "camera": "slow tilt up",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Bobo est lourd. Fifi est… légère.",
+    "en": "Bobo is heavy. Fifi is… light."
+   },
+   "visual": "medium shot, a wooden seesaw in the meadow, the elephant sitting on the low end, the mouse high up on the other end",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Bobo marche lentement. Fifi court… vite !",
+    "en": "Bobo walks slowly. Fifi runs… fast!"
+   },
+   "visual": "wide shot, the elephant walking slowly along a path while the mouse runs fast far ahead",
+   "camera": "slow pan right",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Quand Bobo marche, ça fait boum, boum. Quand Fifi marche, ça fait tip, tip.",
+    "en": "Bobo's steps go boom, boom. Fifi's steps go tip, tip."
+   },
+   "visual": "close-up of a big round elephant foot next to tiny mouse feet on a dusty path",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Bobo a de grandes oreilles. Fifi a de… petites oreilles.",
+    "en": "Bobo has big ears. Fifi has… tiny ears."
+   },
+   "visual": "close-up of the elephant face with its huge ears next to the mouse face with its tiny ears",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Ils sont différents en tout. Mais ils aiment tous les deux jouer, rire et faire des câlins.",
+    "en": "They are different in every way. But they both love to play, laugh and cuddle."
+   },
+   "visual": "medium shot, the mouse sitting on the elephant's trunk, both laughing and hugging",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Les contraires peuvent être les meilleurs amis ! Et toi, tu as trouvé tous les contraires ?",
+    "en": "Opposites can be the best of friends! Did you find all the opposites?"
+   },
+   "visual": "wide shot, the elephant and the mouse sitting side by side on a hill at sunset, calm",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 1,
+  "fr": {
+   "title": "Grand ou petit ? 🐘🐭 Apprendre les contraires",
+   "description": "Bobo l'éléphant est grand, Fifi la souris est petite. Bobo est lent, Fifi est rapide… Ils sont tout le contraire, mais ce sont les meilleurs amis ! 💛\nUne histoire pour apprendre les contraires en maternelle.\n\n#shorts #lescontraires #maternelle #histoirepourenfant",
+   "tags": [
+    "les contraires",
+    "apprendre les contraires",
+    "maternelle",
+    "éléphant et souris",
+    "éveil tout-petit",
+    "histoire pour enfant"
+   ]
+  },
+  "en": {
+   "title": "Bobo and Fifi, the Opposite Friends 🐘🐭",
+   "description": "Bobo the elephant is big and slow, Fifi the mouse is small and fast… and they are best friends! 💛\nA playful story to learn opposites with little ones.\n\n#shorts #kidsstory #learningforkids #opposites",
+   "tags": [
+    "opposites for kids",
+    "elephant and mouse",
+    "learning story",
+    "friendship story",
+    "kids story",
+    "story for toddlers"
+   ]
+  }
+ }
+}

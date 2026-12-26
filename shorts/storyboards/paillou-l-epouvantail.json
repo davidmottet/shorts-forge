@@ -1,0 +1,131 @@
+{
+  "title": "Paillou, l'épouvantail qui se sentait seul",
+  "slug": "paillou-l-epouvantail",
+  "style": "papier-decoupe",
+  "subject": "a friendly old scarecrow made of straw with a floppy brown hat and patched clothes",
+  "narration": {
+    "fr": "Au milieu d'un champ de citrouilles vivait Paillou, un vieil épouvantail en chapeau. Son travail : faire peur aux corbeaux. Mais Paillou se sentait bien seul. Chaque oiseau qui approchait s'envolait aussitôt en criant. Le soir d'Halloween, des enfants déguisés traversèrent le champ avec leurs lanternes. « Oh, un épouvantail ! Quel beau déguisement ! » dit une petite fille. Elle lui accrocha un ruban et posa une citrouille-lanterne à ses pieds. La lumière orange brillait si joliment qu'un petit corbeau vint se poser tout près. Il ne s'envola pas. Il se blottit contre Paillou pour se réchauffer. Depuis ce soir-là, Paillou n'est plus jamais seul dans son grand champ.",
+    "en": "Among the pumpkins lived Patch, an old scarecrow in a hat. His job was to scare crows. But Patch felt lonely. Birds came near, then flew off squawking. On Halloween night, costumed children crossed the field with lanterns. \"A scarecrow! What a great costume!\" a girl said. She tied on a ribbon and set a pumpkin lantern down. The orange glow was so pretty that a little crow landed nearby. He stayed, and snuggled up to Patch to keep warm. Since that night, Patch is never alone in his field."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Au milieu d'un champ de citrouilles vivait Paillou, un vieil épouvantail en chapeau.",
+        "en": "Among the pumpkins lived Patch, an old scarecrow in a hat."
+      },
+      "visual": "wide shot, a pumpkin field at dusk with rows of orange pumpkins, the scarecrow standing alone on a wooden pole in the middle, purple sky",
+      "camera": "slow pan right",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Son travail : faire peur aux corbeaux. Mais Paillou se sentait bien seul.",
+        "en": "His job was to scare crows. But Patch felt lonely."
+      },
+      "visual": "medium shot, the scarecrow on its pole with arms spread and head slightly bowed, a few black crows circling far away in the dusky sky",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "Chaque oiseau qui approchait s'envolait aussitôt en criant.",
+        "en": "Birds came near, then flew off squawking."
+      },
+      "visual": "wide shot, black crows flapping away from the scarecrow over the pumpkin field, a few feathers drifting down, the scarecrow alone in the fading light",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Le soir d'Halloween, des enfants déguisés traversèrent le champ avec leurs lanternes.",
+        "en": "On Halloween night, costumed children crossed the field with lanterns."
+      },
+      "visual": "wide shot, the pumpkin field at night under a full moon, a line of small children in Halloween costumes walking along the path, carrying glowing lanterns",
+      "camera": "slow pan left",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "« Oh, un épouvantail ! Quel beau déguisement ! » dit une petite fille.",
+        "en": "\"A scarecrow! What a great costume!\" a girl said."
+      },
+      "visual": "medium shot, a little girl in a black cat costume stopping in front of the scarecrow and pointing up at it with delight, warm lantern light",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Elle lui accrocha un ruban et posa une citrouille-lanterne à ses pieds.",
+        "en": "She tied on a ribbon and set a pumpkin lantern down."
+      },
+      "visual": "the little girl tying a red ribbon around the scarecrow's arm, then placing a carved glowing pumpkin lantern at the foot of its pole",
+      "camera": "static camera",
+      "continuity": "chain"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "La lumière orange brillait si joliment qu'un petit corbeau vint se poser tout près.",
+        "en": "The orange glow was so pretty that a little crow landed nearby."
+      },
+      "visual": "medium shot, a small black crow gliding down through the night toward the scarecrow, drawn by the warm orange glow of the pumpkin lantern",
+      "camera": "slow tilt down",
+      "continuity": "cut"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Il ne s'envola pas. Il se blottit contre Paillou pour se réchauffer.",
+        "en": "He stayed, and snuggled up to Patch to keep warm."
+      },
+      "visual": "close-up, the small black crow snuggled against the scarecrow's straw shoulder, feathers fluffed, warm orange lantern light on both",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "Depuis ce soir-là, Paillou n'est plus jamais seul dans son grand champ.",
+        "en": "Since that night, Patch is never alone in his field."
+      },
+      "visual": "wide shot, the pumpkin field under the full moon, the scarecrow with the little crow on its shoulder, the pumpkin lantern glowing softly at its feet",
+      "camera": "static camera",
+      "continuity": "flf",
+      "end_visual": "same wide shot at dawn under a pale pink sky, several crows now perched calmly along the scarecrow's arms, the lantern gone out"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 4,
+    "fr": {
+      "title": "Paillou, l'épouvantail qui se sentait seul 🎃",
+      "description": "Paillou l'épouvantail fait fuir tous les oiseaux, et il se sent bien seul au milieu des citrouilles. Le soir d'Halloween, une lanterne va tout changer. 🎃🐦‍⬛\nUne histoire d'Halloween douce, sans peur, pour les petits.\n\n#shorts #halloween #histoirepourenfant #contedusoir",
+      "tags": [
+        "halloween",
+        "histoire pour enfant",
+        "épouvantail",
+        "conte du soir",
+        "amitié",
+        "halloween enfant"
+      ]
+    },
+    "en": {
+      "title": "Patch, the Lonely Scarecrow 🎃",
+      "description": "Patch the scarecrow scares every bird away, and he feels so lonely among the pumpkins. On Halloween night, a glowing lantern changes everything. 🎃🐦‍⬛\nA gentle, not-scary Halloween bedtime story for little ones.\n\n#shorts #halloween #bedtimestory #kidsstory",
+      "tags": [
+        "halloween story for kids",
+        "scarecrow",
+        "bedtime story",
+        "not scary halloween",
+        "friendship",
+        "kids story"
+      ]
+    }
+  }
+}

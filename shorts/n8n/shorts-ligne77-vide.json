@@ -1,0 +1,60 @@
+{
+ "id": "ShortsLigne77Vide",
+ "name": "Shorts : remettre la ligne 77 à vide (ponctuel)",
+ "active": false,
+ "settings": {
+  "executionOrder": "v1"
+ },
+ "nodes": [
+  {
+   "id": "a1",
+   "name": "Lancer à la main",
+   "type": "n8n-nodes-base.manualTrigger",
+   "typeVersion": 1,
+   "position": [
+    0,
+    0
+   ],
+   "parameters": {}
+  },
+  {
+   "id": "a2",
+   "name": "Ligne 77 à vide",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    240,
+    0
+   ],
+   "parameters": {
+    "method": "PATCH",
+    "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/Shorts/records",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "{\"records\": [{\"id\": 77, \"fields\": {\"Statut\": \"\", \"Erreur\": \"\"}}]}",
+    "options": {}
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "CRED_GRIST",
+     "name": "Grist"
+    }
+   }
+  }
+ ],
+ "connections": {
+  "Lancer à la main": {
+   "main": [
+    [
+     {
+      "node": "Ligne 77 à vide",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ }
+}

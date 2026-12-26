@@ -1,0 +1,447 @@
+{
+ "id": "ShortDepuisScript",
+ "name": "Short depuis un script",
+ "nodes": [
+  {
+   "parameters": {
+    "formTitle": "Short depuis un script",
+    "formDescription": "Titre et texte (90 à 120 mots, phrases courtes). Style = un fichier de /srv/stack/shorts/styles ; sujet récurrent = personnage ou décor ajouté à chaque plan (optionnel). Le Short arrive dans /srv/data/shorts en 30 à 40 minutes, puis notification ntfy. Avec un storyboard JSON (voir le README), seule la planche-contact est produite (3 min) : la notification ntfy porte un bouton « Rendre » pour lancer les clips et le montage.",
+    "formFields": {
+     "values": [
+      {
+       "fieldLabel": "Titre",
+       "placeholder": "Pourquoi la mer est salée",
+       "requiredField": true
+      },
+      {
+       "fieldLabel": "Script",
+       "fieldType": "textarea",
+       "placeholder": "Le texte lu par la voix, une idée par phrase. Inutile avec un storyboard.",
+       "requiredField": false
+      },
+      {
+       "fieldLabel": "Style",
+       "fieldType": "dropdown",
+       "fieldOptions": {
+        "values": [
+         {
+          "option": "realiste"
+         },
+         {
+          "option": "cartoon-pastel"
+         },
+         {
+          "option": "papier-decoupe"
+         }
+        ]
+       }
+      },
+      {
+       "fieldLabel": "Sujet récurrent",
+       "placeholder": "ex. a small curious robot with round blue eyes (en anglais, optionnel)"
+      },
+      {
+       "fieldLabel": "Pas Wan",
+       "fieldType": "number",
+       "placeholder": "12 (rapide) ou 20 (qualité)"
+      },
+      {
+       "fieldLabel": "Storyboard (JSON, optionnel)",
+       "fieldType": "textarea",
+       "placeholder": "Coller le JSON complet du storyboard (titre, narration, plans). Le titre, le script, le style et le sujet viennent alors du JSON ; Style et Sujet du formulaire priment s'ils sont remplis."
+      }
+     ]
+    },
+    "options": {
+     "formSubmittedText": "Lancé. Short classique : 30 à 40 minutes. Storyboard : planche-contact en 3 minutes, puis bouton « Rendre » dans la notification.",
+     "path": "short"
+    }
+   },
+   "name": "Formulaire",
+   "type": "n8n-nodes-base.formTrigger",
+   "typeVersion": 2.2,
+   "position": [
+    0,
+    0
+   ],
+   "id": "6e37f783-e975-4467-8a51-a9ff9e67a8d0",
+   "webhookId": "00000000-0000-4000-8000-000000000001"
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "http://shorts-runner:8000/short",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ (() => { const f = $json; const sb = String(f['Storyboard (JSON, optionnel)'] || '').trim(); if (sb) { const b = { storyboard: sb, pass: 'keyframes', notify: false }; if (f.Style) b.style = f.Style; if (f['Sujet récurrent']) b.subject = f['Sujet récurrent']; if (f['Pas Wan']) b.steps = Number(f['Pas Wan']); return JSON.stringify(b); } if (!String(f.Script || '').trim()) throw new Error('Script vide : donner un script ou un storyboard'); return JSON.stringify({ title: f.Titre, script: f.Script, style: f.Style || 'default', subject: f['Sujet récurrent'] || '', notify: false, ...(f['Pas Wan'] ? { steps: Number(f['Pas Wan']) } : {}) }); })() }}",
+    "options": {}
+   },
+   "name": "Lancer le Short",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    260,
+    0
+   ],
+   "id": "04b0960c-0c9d-45d7-9ea7-ac66d5329f82"
+  },
+  {
+   "parameters": {
+    "amount": 2,
+    "unit": "minutes"
+   },
+   "name": "Attendre 2 min",
+   "type": "n8n-nodes-base.wait",
+   "typeVersion": 1.1,
+   "position": [
+    520,
+    0
+   ],
+   "id": "9775450d-9a6f-4e1f-97f7-243b4561437e"
+  },
+  {
+   "parameters": {
+    "url": "=http://shorts-runner:8000/jobs/{{ $('Lancer le Short').first().json.job }}",
+    "options": {}
+   },
+   "name": "État du travail",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    780,
+    0
+   ],
+   "id": "92af26f6-dc26-473f-9599-51bb5514492e"
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "strict",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "c1",
+       "leftValue": "={{ $json.status }}",
+       "rightValue": "done",
+       "operator": {
+        "type": "string",
+        "operation": "equals"
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   },
+   "name": "Fini ?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    1040,
+    0
+   ],
+   "id": "f4a5bf8e-0c65-48de-9cc1-0de7e61a4bca"
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "strict",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "c2",
+       "leftValue": "={{ $json.status }}",
+       "rightValue": "failed",
+       "operator": {
+        "type": "string",
+        "operation": "equals"
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   },
+   "name": "Échec ?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    1300,
+    200
+   ],
+   "id": "76442455-9c0a-4c1f-8a7e-2889c0de1d26"
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "http://ntfy:80/journal",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendHeaders": true,
+    "headerParameters": {
+     "parameters": [
+      {
+       "name": "Title",
+       "value": "Short pret"
+      },
+      {
+       "name": "Tags",
+       "value": "clapper"
+      }
+     ]
+    },
+    "sendBody": true,
+    "contentType": "raw",
+    "rawContentType": "text/plain; charset=utf-8",
+    "body": "=Short prêt : {{ $('Formulaire').first().json.Titre }} (style {{ $json.report.style }})\n{{ $json.output }} ({{ $json.report.plans }} plans, {{ Math.round($json.report.seconds / 60) }} min, {{ $json.report.size_mb }} Mo)",
+    "options": {}
+   },
+   "name": "Notifier ntfy",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1300,
+    -120
+   ],
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "CRED_NTFY",
+     "name": "Header Auth account"
+    }
+   },
+   "id": "36756020-9070-4933-b01a-36722e4743c8"
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "http://ntfy:80/journal",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendHeaders": true,
+    "headerParameters": {
+     "parameters": [
+      {
+       "name": "Title",
+       "value": "Short en echec"
+      },
+      {
+       "name": "Tags",
+       "value": "x"
+      },
+      {
+       "name": "Priority",
+       "value": "high"
+      }
+     ]
+    },
+    "sendBody": true,
+    "contentType": "raw",
+    "rawContentType": "text/plain; charset=utf-8",
+    "body": "=Short en échec : {{ $('Formulaire').first().json.Titre }}\n{{ $json.error }}\n{{ ($json.log_tail || []).join('\\n') }}",
+    "options": {}
+   },
+   "name": "Notifier échec",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1560,
+    200
+   ],
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "CRED_NTFY",
+     "name": "Header Auth account"
+    }
+   },
+   "id": "ae3d21cb-4262-44a8-b896-e8e3416cf153"
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "strict",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "c",
+       "leftValue": "={{ $('Lancer le Short').first().json.pass === 'keyframes' }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   },
+   "name": "Planche ?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    1250,
+    150
+   ]
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "http://ntfy:80/journal",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendHeaders": true,
+    "headerParameters": {
+     "parameters": [
+      {
+       "name": "Title",
+       "value": "Planche-contact prete"
+      },
+      {
+       "name": "Tags",
+       "value": "frame_with_picture"
+      },
+      {
+       "name": "Actions",
+       "value": "=http, Rendre, https://n8n.lan.example.com/webhook/short-render?slug={{ $json.slug }}, method=GET"
+      }
+     ]
+    },
+    "sendBody": true,
+    "contentType": "raw",
+    "rawContentType": "text/plain; charset=utf-8",
+    "body": "=Planche-contact prête : {{ $json.report.title }}\n{{ $json.output }}\nÀ regarder par Samba. « Rendre » lance les clips (20 pas + x2) et le montage, compte 1 h 30 ; pour changer un plan : make_short.py --regen.",
+    "options": {}
+   },
+   "name": "Notifier planche",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1500,
+    50
+   ],
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "CRED_NTFY",
+     "name": "Header Auth account"
+    }
+   }
+  }
+ ],
+ "connections": {
+  "Formulaire": {
+   "main": [
+    [
+     {
+      "node": "Lancer le Short",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Lancer le Short": {
+   "main": [
+    [
+     {
+      "node": "Attendre 2 min",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Attendre 2 min": {
+   "main": [
+    [
+     {
+      "node": "État du travail",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "État du travail": {
+   "main": [
+    [
+     {
+      "node": "Fini ?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Fini ?": {
+   "main": [
+    [
+     {
+      "node": "Planche ?",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Échec ?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Échec ?": {
+   "main": [
+    [
+     {
+      "node": "Notifier échec",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Attendre 2 min",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Planche ?": {
+   "main": [
+    [
+     {
+      "node": "Notifier planche",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Notifier ntfy",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1",
+  "errorWorkflow": "ErreurN8nNtfy"
+ }
+}

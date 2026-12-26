@@ -1,0 +1,122 @@
+{
+ "title": "Piquant, le hérisson qui préparait l'hiver",
+ "slug": "piquant-le-herisson",
+ "style": "cartoon-pastel",
+ "subject": "a small round hedgehog with soft brown spikes and a little black nose",
+ "narration": {
+  "fr": "Piquant était un petit hérisson. Un matin d'automne, il remarqua que les jours raccourcissaient. Et l'air devenait froid. Il savait ce que ça voulait dire. L'hiver arrivait. Alors, Piquant se mit au travail. Il mangea beaucoup de vers et d'insectes, pour faire des réserves. Puis il ramassa des feuilles sèches. Une, puis dix, puis cent ! Il construisit un nid bien chaud, sous un tas de bois. Il se roula en boule. Et il s'endormit. Tout l'hiver, il dormit au chaud. Jusqu'au jour où le soleil revint. Bonjour, le printemps ! Piquant ouvrit un œil. C'était l'heure du petit-déjeuner.",
+  "en": "Prickles was a little hedgehog. One autumn morning, he noticed the days getting shorter. And the air grew cold. He knew what it meant. Winter was coming. So Prickles got to work. He ate lots of worms and bugs, to store up for winter. Then he gathered dry leaves. One, then ten, then a hundred! He built a warm nest, under a pile of wood. He curled up and fell asleep. All winter, he slept snug and warm. Until the sun returned. Hello, spring! Prickles opened one eye. Time for breakfast."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Piquant était un petit hérisson. Un matin d'automne, il remarqua que les jours raccourcissaient.",
+    "en": "Prickles was a little hedgehog. One autumn morning, he noticed the days getting shorter."
+   },
+   "visual": "wide shot, an autumn garden in the morning, orange leaves on the ground, the hedgehog walking among them, low sun",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Et l'air devenait froid. Il savait ce que ça voulait dire. L'hiver arrivait.",
+    "en": "And the air grew cold. He knew what it meant. Winter was coming."
+   },
+   "visual": "medium shot, the hedgehog sniffing the cold air, frost on the grass, bare branches above",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Alors, Piquant se mit au travail. Il mangea beaucoup de vers et d'insectes, pour faire des réserves.",
+    "en": "So Prickles got to work. He ate lots of worms and bugs, to store up for winter."
+   },
+   "visual": "close-up of the hedgehog searching for food in damp leaves and moss, busy and happy",
+   "camera": "slow drift right",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Puis il ramassa des feuilles sèches. Une, puis dix, puis cent !",
+    "en": "Then he gathered dry leaves. One, then ten, then a hundred!"
+   },
+   "visual": "medium shot, the hedgehog next to a few dry leaves on the ground under a wooden log pile",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same spot with a huge heap of dry brown and orange leaves under the log pile, the hedgehog proud beside it"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Il construisit un nid bien chaud, sous un tas de bois.",
+    "en": "He built a warm nest, under a pile of wood."
+   },
+   "visual": "medium shot, a cozy round nest of dry leaves tucked under a pile of logs, soft warm light",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Il se roula en boule. Et il s'endormit.",
+    "en": "He curled up and fell asleep."
+   },
+   "visual": "close-up of the hedgehog curled up in a ball asleep inside its nest of leaves",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Tout l'hiver, il dormit au chaud. Jusqu'au jour où le soleil revint.",
+    "en": "All winter, he slept snug and warm. Until the sun returned."
+   },
+   "visual": "wide shot, the log pile in the garden covered in thick snow, grey winter sky",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same log pile in spring, the snow melted, green grass and small flowers, warm sunshine"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Bonjour, le printemps ! Piquant ouvrit un œil. C'était l'heure du petit-déjeuner.",
+    "en": "Hello, spring! Prickles opened one eye. Time for breakfast."
+   },
+   "visual": "close-up of the hedgehog in its leaf nest opening one eye, spring sunlight on its face",
+   "camera": "slow push in",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 6,
+  "fr": {
+   "title": "Piquant, le hérisson qui préparait l'hiver 🦔",
+   "description": "L'hiver arrive ! Piquant le hérisson doit vite se préparer pour son très, très long dodo. 🍂\nUne histoire douce pour découvrir l'hibernation des animaux.\n\n#shorts #herisson #hibernation #histoirepourenfant",
+   "tags": [
+    "hibernation enfant",
+    "hérisson",
+    "animaux en hiver",
+    "histoire pour enfant",
+    "nature enfant",
+    "maternelle"
+   ]
+  },
+  "en": {
+   "title": "Prickles the Hedgehog Gets Ready for Winter 🦔",
+   "description": "When the days grow short and cold, Prickles the little hedgehog knows winter is coming. Watch how he gets ready for his long, cozy sleep! 🦔🍂\n\n#shorts #bedtimestory #kidsstory #hedgehog #autumn",
+   "tags": [
+    "bedtime story for kids",
+    "hedgehog story",
+    "hibernation",
+    "autumn story",
+    "animals for kids",
+    "kids story"
+   ]
+  }
+ }
+}

@@ -1,0 +1,30 @@
+name: papier-decoupe
+description: Papier découpé en couches, couleurs franches, texture de papier, parallaxe douce (façon diorama / stop-motion)
+image_suffix: "paper cutout illustration, layered paper craft, flat bold colors, visible paper texture, soft drop shadows between layers, diorama depth, clean silhouettes, no text, no letters, no watermark"
+video_suffix: "paper cutout stop-motion style, layered paper, gentle parallax between layers, soft studio lighting, smooth motion"
+negative: "text, watermark, blurry, photorealistic, photo, deformed, extra limbs, flicker, noise, glitch"
+ollama_guidance: >
+  Décris seulement le sujet et l'action du plan, avec peu d'éléments et un sujet principal bien lisible
+  (formes simples, silhouettes nettes). Ne décris ni le style, ni la matière, ni l'éclairage, ni les couleurs :
+  ils sont ajoutés automatiquement.
+image:
+  steps: 4
+  width: 768
+  height: 1344
+video:
+  frames: 121         # plafond par clip : 5 s à 24 i/s
+  steps: 12
+  camera: "slow parallax drift"
+subtitles:
+  font: "Nunito-Bold"
+  size: 96
+  color: "#FFF8E7"
+  outline: "#3B2A1A"
+  box_opacity: 0.5
+voice:                # voix choisies le 21 oct. 2026 (mission voix) : Qwen3-TTS, voix figées dans /srv/ai/voices
+  fr:
+    engine: qwen
+    voice: claire-fr
+  en:
+    engine: qwen
+    voice: conteuse-en

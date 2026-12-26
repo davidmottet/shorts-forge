@@ -1,0 +1,719 @@
+{
+  "id": "ShortsPublierFr",
+  "name": "Shorts : publier en français sur YouTube",
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "errorWorkflow": "ErreurN8nNtfy"
+  },
+  "nodes": [
+    {
+      "name": "Lancer à la main",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "name": "Chaque jour à 10 h",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        200
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "triggerAtHour": 10,
+              "triggerAtMinute": 30
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Lire Grist",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        220,
+        100
+      ],
+      "parameters": {
+        "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/Shorts/records",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {}
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "CRED_GRIST",
+          "name": "Grist"
+        }
+      }
+    },
+    {
+      "name": "À publier",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        100
+      ],
+      "parameters": {
+        "jsCode": "// Shorts à publier en français : vidéo .fr.mp4 dans Fichier, titre YouTube en français, « fr » absent de Publié\nconst MAX = 0;            // 0 = pas de plafond (depuis le 23 oct. 2026) ; le quota se lit dans JournalYouTube\nconst recs = ($input.first().json.records || []).slice().sort((a, b) => (a.fields.manualSort || 0) - (b.fields.manualSort || 0));\nconst out = [];\nlet reste = 0;\nfor (const r of recs) {\n  const f = r.fields || {};\n  const pub = Array.isArray(f.Publie) ? f.Publie.slice(1) : [];\n  const video = String(f.Fichier || '').split('\\n').map(s => s.trim()).find(s => s.endsWith('.fr.mp4'));\n  if (!video || !f.YT_Titre || pub.includes('fr')) continue;\n  if (MAX && out.length >= MAX) { reste++; continue; }\n  let publishAt = '';\n  if (f.Publier_le && f.Publier_le * 1000 > Date.now()) publishAt = new Date(f.Publier_le * 1000).toISOString().slice(0, 10) + 'T16:00:00Z';\n  // Date de publication effective, écrite dans Publier_le (date Grist = minuit UTC en secondes) : le jour programmé, sinon aujourd'hui (24 oct. 2026)\n  const jour = publishAt ? publishAt.slice(0, 10) : new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Paris' });\n  const date_pub = Math.floor(Date.parse(jour + 'T00:00:00Z') / 1000);\n  out.push({ json: {\n    id: r.id, titre: f.Titre, video, srt: video.replace(/\\.mp4$/, '.srt'),\n    title: f.YT_Titre.slice(0, 100), description: f.YT_Description || '',\n    tags: String(f.YT_Tags || '').split(',').map(t => t.trim()).filter(Boolean).join(','),\n    privacy: publishAt ? 'private' : 'public', publishAt, date_pub,\n    publie: ['L', ...pub, 'fr'], reste, rang: out.length + 1,\n  } });\n}\nfor (const o of out) { o.json.reste = reste; o.json.total = out.length; }\nreturn out;"
+      }
+    },
+    {
+      "name": "Boucle",
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        660,
+        100
+      ],
+      "parameters": {
+        "batchSize": 1,
+        "options": {}
+      }
+    },
+    {
+      "name": "Télécharger la vidéo",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        880,
+        200
+      ],
+      "parameters": {
+        "url": "http://shorts-runner:8000/file",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "path",
+              "value": "={{ $json.video }}"
+            }
+          ]
+        },
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "file",
+              "outputPropertyName": "data"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Envoyer sur YouTube",
+      "type": "n8n-nodes-base.youTube",
+      "typeVersion": 1,
+      "position": [
+        1100,
+        200
+      ],
+      "parameters": {
+        "resource": "video",
+        "operation": "upload",
+        "title": "={{ $('Boucle').item.json.title }}",
+        "regionCode": "FR",
+        "categoryId": "1",
+        "binaryProperty": "data",
+        "options": {
+          "description": "={{ $('Boucle').item.json.description }}",
+          "tags": "={{ $('Boucle').item.json.tags }}",
+          "defaultLanguage": "fr",
+          "privacyStatus": "={{ $('Boucle').item.json.privacy }}",
+          "selfDeclaredMadeForKids": true,
+          "notifySubscribers": true
+        }
+      },
+      "credentials": {
+        "youTubeOAuth2Api": {
+          "id": "CRED_YOUTUBE_FR",
+          "name": "YouTube FR"
+        }
+      },
+      "onError": "continueErrorOutput"
+    },
+    {
+      "name": "Ligne envoi",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1320,
+        200
+      ],
+      "parameters": {
+        "jsCode": "function ligne(appel, short, ok, err, video) {\n  const now = new Date();\n  let jour = '';\n  try { jour = now.toLocaleDateString('en-CA', { timeZone: 'America/Los_Angeles' }); } catch (e) {}\n  const brut = err ? (typeof err === 'string' ? err : JSON.stringify(err)) : '';\n  const raison = (brut.match(/quotaExceeded|uploadLimitExceeded|dailyLimitExceeded|rateLimitExceeded|userRateLimitExceeded|forbidden|invalid_grant|unauthorized/i) || [''])[0];\n  const code = String((err && (err.httpCode || err.status)) || (brut.match(/\\b(4\\d\\d|5\\d\\d)\\b/) || [''])[0]);\n  const message = err ? [err.message, err.description].filter(Boolean).join(' | ') || brut : '';\n  return { Quand: now.toISOString(), Jour_Pacifique: jour, Chaine: 'fr', Appel: appel, Short: short, Resultat: ok ? 'ok' : 'échec',\n           Code: code, Raison: raison, Message: message.slice(0, 1000), Brut: brut.slice(0, 4000), Video: video || '',\n           Execution: String($execution.id) };\n}\nconst s = $('Boucle').item.json;\nreturn { json: { records: [{ fields: ligne('videos.insert', s.titre, true, null, $json.uploadId) }] } };",
+        "mode": "runOnceForEachItem"
+      }
+    },
+    {
+      "name": "Journal envoi",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1540,
+        200
+      ],
+      "parameters": {
+        "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/JournalYouTube/records",
+        "method": "POST",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ records: $json.records }) }}",
+        "options": {}
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "CRED_GRIST",
+          "name": "Grist"
+        }
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "name": "Ajouter en à Publié",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1760,
+        200
+      ],
+      "parameters": {
+        "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/Shorts/records",
+        "method": "PATCH",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ records: [{ id: $('Boucle').item.json.id, fields: { Publie: $('Boucle').item.json.publie, Publier_le: $('Boucle').item.json.date_pub } }] }) }}",
+        "options": {}
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "CRED_GRIST",
+          "name": "Grist"
+        }
+      }
+    },
+    {
+      "name": "Télécharger le srt",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1980,
+        200
+      ],
+      "parameters": {
+        "url": "http://shorts-runner:8000/file",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "path",
+              "value": "={{ $('Boucle').item.json.srt }}"
+            }
+          ]
+        },
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "text",
+              "outputPropertyName": "srt"
+            }
+          }
+        }
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "name": "Préparer les sous-titres",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2200,
+        200
+      ],
+      "parameters": {
+        "jsCode": "// captions.insert en multipart/related : métadonnées JSON puis le .srt de la langue\nconst b = 'forgesrt';\nconst meta = { snippet: { videoId: $('Envoyer sur YouTube').item.json.uploadId, language: 'fr', name: 'Français' } };\nconst body = `--${b}\\r\\nContent-Type: application/json; charset=UTF-8\\r\\n\\r\\n${JSON.stringify(meta)}\\r\\n` +\n  `--${b}\\r\\nContent-Type: application/x-subrip; charset=UTF-8\\r\\n\\r\\n${$json.srt}\\r\\n--${b}--\\r\\n`;\nreturn { json: { body } };",
+        "mode": "runOnceForEachItem"
+      }
+    },
+    {
+      "name": "Envoyer les sous-titres",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2420,
+        200
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://www.googleapis.com/upload/youtube/v3/captions?part=snippet&uploadType=multipart",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "youTubeOAuth2Api",
+        "sendBody": true,
+        "contentType": "raw",
+        "rawContentType": "multipart/related; boundary=forgesrt",
+        "body": "={{ $json.body }}",
+        "options": {}
+      },
+      "credentials": {
+        "youTubeOAuth2Api": {
+          "id": "CRED_YOUTUBE_FR",
+          "name": "YouTube FR"
+        }
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "name": "Résultat",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2640,
+        200
+      ],
+      "parameters": {
+        "jsCode": "function ligne(appel, short, ok, err, video) {\n  const now = new Date();\n  let jour = '';\n  try { jour = now.toLocaleDateString('en-CA', { timeZone: 'America/Los_Angeles' }); } catch (e) {}\n  const brut = err ? (typeof err === 'string' ? err : JSON.stringify(err)) : '';\n  const raison = (brut.match(/quotaExceeded|uploadLimitExceeded|dailyLimitExceeded|rateLimitExceeded|userRateLimitExceeded|forbidden|invalid_grant|unauthorized/i) || [''])[0];\n  const code = String((err && (err.httpCode || err.status)) || (brut.match(/\\b(4\\d\\d|5\\d\\d)\\b/) || [''])[0]);\n  const message = err ? [err.message, err.description].filter(Boolean).join(' | ') || brut : '';\n  return { Quand: now.toISOString(), Jour_Pacifique: jour, Chaine: 'fr', Appel: appel, Short: short, Resultat: ok ? 'ok' : 'échec',\n           Code: code, Raison: raison, Message: message.slice(0, 1000), Brut: brut.slice(0, 4000), Video: video || '',\n           Execution: String($execution.id) };\n}\nconst s = $('Boucle').item.json;\nconst vid = $('Envoyer sur YouTube').item.json.uploadId;\nconst l = ligne('captions.insert', s.titre, !$json.error, $json.error, vid);\nreturn { json: { titre: s.titre, url: 'https://youtube.com/shorts/' + vid, programme: s.publishAt, sous_titres: !$json.error,\n                 raison_st: l.Raison, records: [{ fields: l }] } };",
+        "mode": "runOnceForEachItem"
+      }
+    },
+    {
+      "name": "Journal sous-titres",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2860,
+        200
+      ],
+      "parameters": {
+        "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/JournalYouTube/records",
+        "method": "POST",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ records: $json.records }) }}",
+        "options": {}
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "CRED_GRIST",
+          "name": "Grist"
+        }
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "name": "Retour",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3080,
+        200
+      ],
+      "parameters": {
+        "jsCode": "const r = $('Résultat').item.json;\nreturn { json: { titre: r.titre, url: r.url, programme: r.programme, sous_titres: r.sous_titres, raison_st: r.raison_st } };",
+        "mode": "runOnceForEachItem"
+      }
+    },
+    {
+      "name": "Ligne échec",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1320,
+        420
+      ],
+      "parameters": {
+        "jsCode": "function ligne(appel, short, ok, err, video) {\n  const now = new Date();\n  let jour = '';\n  try { jour = now.toLocaleDateString('en-CA', { timeZone: 'America/Los_Angeles' }); } catch (e) {}\n  const brut = err ? (typeof err === 'string' ? err : JSON.stringify(err)) : '';\n  const raison = (brut.match(/quotaExceeded|uploadLimitExceeded|dailyLimitExceeded|rateLimitExceeded|userRateLimitExceeded|forbidden|invalid_grant|unauthorized/i) || [''])[0];\n  const code = String((err && (err.httpCode || err.status)) || (brut.match(/\\b(4\\d\\d|5\\d\\d)\\b/) || [''])[0]);\n  const message = err ? [err.message, err.description].filter(Boolean).join(' | ') || brut : '';\n  return { Quand: now.toISOString(), Jour_Pacifique: jour, Chaine: 'fr', Appel: appel, Short: short, Resultat: ok ? 'ok' : 'échec',\n           Code: code, Raison: raison, Message: message.slice(0, 1000), Brut: brut.slice(0, 4000), Video: video || '',\n           Execution: String($execution.id) };\n}\n// L'envoi de la vidéo a échoué : on journalise, on arrête le lot (pas de retour vers Boucle) et on prévient\nconst s = $('Boucle').item.json;\nconst err = $json.error || $json;\nconst l = ligne('videos.insert', s.titre, false, err, '');\nconst quota = /quota|limit/i.test(l.Raison + ' ' + l.Message);\nconst msg = (quota ? 'Quota YouTube atteint' : 'Envoi YouTube en échec') + ' au Short ' + s.rang + '/' + s.total + ' : ' + s.titre + '\\n' +\n  (s.rang - 1) + ' Short(s) envoyé(s) avant dans ce passage, ' + (s.total - s.rang + 1 + (s.reste || 0)) + ' non envoyé(s) (repris au prochain passage).\\n' +\n  'Raison : ' + (l.Raison || '?') + (l.Code ? ' (HTTP ' + l.Code + ')' : '') + '\\n' +\n  'Message : ' + (l.Message || '?').slice(0, 400) + '\\n' +\n  'Heure : ' + l.Quand + ' (jour de quota ' + l.Jour_Pacifique + ', heure du Pacifique)\\n' +\n  'Exécution n8n ' + l.Execution + ' ; détail dans Grist, table JournalYouTube.';\nreturn { json: { records: [{ fields: l }], msg, titre: quota ? 'YouTube fr : quota atteint' : 'YouTube fr : envoi en échec' } };",
+        "mode": "runOnceForEachItem"
+      }
+    },
+    {
+      "name": "Journal échec",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1540,
+        420
+      ],
+      "parameters": {
+        "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/JournalYouTube/records",
+        "method": "POST",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ records: $json.records }) }}",
+        "options": {}
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "CRED_GRIST",
+          "name": "Grist"
+        }
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "name": "Message d'alerte",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1760,
+        420
+      ],
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "return { json: $('Ligne échec').item.json };"
+      }
+    },
+    {
+      "name": "Alerte ntfy",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1980,
+        420
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://ntfy:80/journal",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Title",
+              "value": "={{ $json.titre }}"
+            },
+            {
+              "name": "Tags",
+              "value": "warning"
+            },
+            {
+              "name": "Priority",
+              "value": "high"
+            }
+          ]
+        },
+        "sendBody": true,
+        "contentType": "raw",
+        "rawContentType": "text/plain",
+        "body": "={{ $json.msg }}",
+        "options": {}
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "CRED_NTFY",
+          "name": "Header Auth account"
+        }
+      }
+    },
+    {
+      "name": "Bilan",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        880,
+        -50
+      ],
+      "parameters": {
+        "jsCode": "const r = $input.all().map(i => i.json).filter(j => j.url);\nif (!r.length) return [];\nconst reste = $('À publier').first().json.reste;\nconst lignes = r.map(j => '• ' + j.titre + (j.programme ? ' (le ' + j.programme.slice(0, 10) + ')' : '') + (j.sous_titres ? '' : ' — sous-titres en échec' + (j.raison_st ? ' (' + j.raison_st + ')' : '')) + '\\n  ' + j.url);\nreturn [{ json: { msg: r.length + ' Short(s) envoyé(s) en français' + (reste ? ', ' + reste + ' restant(s) pour les prochains jours' : ', plus rien en attente') + '\\n' + lignes.join('\\n') } }];"
+      }
+    },
+    {
+      "name": "ntfy",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1100,
+        -50
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://ntfy:80/journal",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Title",
+              "value": "Shorts : YouTube français"
+            },
+            {
+              "name": "Tags",
+              "value": "arrow_up"
+            },
+            {
+              "name": "Priority",
+              "value": "default"
+            }
+          ]
+        },
+        "sendBody": true,
+        "contentType": "raw",
+        "rawContentType": "text/plain",
+        "body": "={{ $json.msg }}",
+        "options": {}
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "CRED_NTFY",
+          "name": "Header Auth account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Lancer à la main": {
+      "main": [
+        [
+          {
+            "node": "Lire Grist",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Chaque jour à 10 h": {
+      "main": [
+        [
+          {
+            "node": "Lire Grist",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lire Grist": {
+      "main": [
+        [
+          {
+            "node": "À publier",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "À publier": {
+      "main": [
+        [
+          {
+            "node": "Boucle",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Boucle": {
+      "main": [
+        [
+          {
+            "node": "Bilan",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Télécharger la vidéo",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Télécharger la vidéo": {
+      "main": [
+        [
+          {
+            "node": "Envoyer sur YouTube",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Envoyer sur YouTube": {
+      "main": [
+        [
+          {
+            "node": "Ligne envoi",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Ligne échec",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ligne envoi": {
+      "main": [
+        [
+          {
+            "node": "Journal envoi",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Journal envoi": {
+      "main": [
+        [
+          {
+            "node": "Ajouter en à Publié",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ajouter en à Publié": {
+      "main": [
+        [
+          {
+            "node": "Télécharger le srt",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Télécharger le srt": {
+      "main": [
+        [
+          {
+            "node": "Préparer les sous-titres",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Préparer les sous-titres": {
+      "main": [
+        [
+          {
+            "node": "Envoyer les sous-titres",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Envoyer les sous-titres": {
+      "main": [
+        [
+          {
+            "node": "Résultat",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Résultat": {
+      "main": [
+        [
+          {
+            "node": "Journal sous-titres",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Journal sous-titres": {
+      "main": [
+        [
+          {
+            "node": "Retour",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Retour": {
+      "main": [
+        [
+          {
+            "node": "Boucle",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ligne échec": {
+      "main": [
+        [
+          {
+            "node": "Journal échec",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Journal échec": {
+      "main": [
+        [
+          {
+            "node": "Message d'alerte",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Message d'alerte": {
+      "main": [
+        [
+          {
+            "node": "Alerte ntfy",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Bilan": {
+      "main": [
+        [
+          {
+            "node": "ntfy",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

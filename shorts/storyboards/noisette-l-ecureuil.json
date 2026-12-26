@@ -1,0 +1,121 @@
+{
+ "title": "Noisette, l'écureuil qui oubliait tout",
+ "slug": "noisette-l-ecureuil",
+ "style": "papier-decoupe",
+ "subject": "a small red squirrel with a big fluffy tail",
+ "narration": {
+  "fr": "Noisette était un petit écureuil roux. En automne, il ramassait des noisettes et des glands. Il les cachait partout. Sous une feuille. Au pied d'un arbre. Dans un petit trou. « Comme ça, j'aurai à manger tout l'hiver ! » Mais quand l'hiver arriva, oh là là… Noisette avait oublié la moitié de ses cachettes ! Il chercha, chercha. Il en retrouva beaucoup. Mais pas toutes. Il était un peu déçu. Puis le printemps arriva. Et partout où il avait oublié un gland, un petit chêne se mit à pousser. Noisette avait planté une forêt sans le savoir ! Parfois, nos oublis font de très belles surprises.",
+  "en": "Noisette was a little red squirrel. In autumn, he gathered hazelnuts and acorns. He hid them everywhere. Under a leaf. By a tree. In a little hole. \"Now I'll have food all winter long!\" But when winter came, oh dear… Noisette had forgotten half of his hiding places! He searched and searched. He found many. But not all. He felt a bit sad. Then spring came. And everywhere he had forgotten an acorn, a little oak tree began to grow. Noisette had planted a forest without knowing it! Sometimes, what we forget brings lovely surprises."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Noisette était un petit écureuil roux. En automne, il ramassait des noisettes et des glands.",
+    "en": "Noisette was a little red squirrel. In autumn, he gathered hazelnuts and acorns."
+   },
+   "visual": "medium shot, the squirrel holding an acorn in its paws, orange autumn leaves all around it",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Il les cachait partout. Sous une feuille. Au pied d'un arbre. Dans un petit trou.",
+    "en": "He hid them everywhere. Under a leaf. By a tree. In a little hole."
+   },
+   "visual": "close-up of the squirrel digging a small hole at the foot of a tree and putting an acorn inside",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "« Comme ça, j'aurai à manger tout l'hiver ! »",
+    "en": "\"Now I'll have food all winter long!\""
+   },
+   "visual": "the squirrel pats the soil over the hole with its paws and looks up, proud and happy",
+   "camera": "static camera",
+   "continuity": "chain"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Mais quand l'hiver arriva, oh là là… Noisette avait oublié la moitié de ses cachettes !",
+    "en": "But when winter came, oh dear… Noisette had forgotten half of his hiding places!"
+   },
+   "visual": "wide shot, a snowy winter forest, the squirrel sitting in the snow scratching its head, confused",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Il chercha, chercha. Il en retrouva beaucoup. Mais pas toutes. Il était un peu déçu.",
+    "en": "He searched and searched. He found many. But not all. He felt a bit sad."
+   },
+   "visual": "medium shot, the squirrel digging in the snow, a few acorns next to it, looking a little disappointed",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Puis le printemps arriva. Et partout où il avait oublié un gland, un petit chêne se mit à pousser.",
+    "en": "Then spring came. And everywhere he had forgotten an acorn, a little oak tree began to grow."
+   },
+   "visual": "wide shot, a forest clearing in early spring, bare brown ground with patches of melting snow",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same forest clearing full of green grass and dozens of tiny young oak trees growing everywhere"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Noisette avait planté une forêt sans le savoir !",
+    "en": "Noisette had planted a forest without knowing it!"
+   },
+   "visual": "wide shot, the squirrel on a branch looking down at a clearing full of young oak trees, amazed",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Parfois, nos oublis font de très belles surprises.",
+    "en": "Sometimes, what we forget brings lovely surprises."
+   },
+   "visual": "close-up of the squirrel smiling next to a small young oak tree, warm spring light",
+   "camera": "static camera",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 1,
+  "fr": {
+   "title": "Noisette, l'écureuil qui a planté une forêt 🐿️",
+   "description": "Noisette cache ses glands partout pour l'hiver… mais il en oublie la moitié ! Et ses oublis vont faire une très belle surprise. 🌳\nUne histoire d'automne avec un vrai secret de la nature : les écureuils plantent des arbres sans le savoir.\n\n#shorts #automne #ecureuil #histoirepourenfant",
+   "tags": [
+    "écureuil",
+    "histoire automne enfant",
+    "nature enfant",
+    "conte pour enfant",
+    "forêt",
+    "histoire courte enfant"
+   ]
+  },
+  "en": {
+   "title": "Noisette, the Squirrel Who Forgot Everything 🐿️",
+   "description": "Noisette hides his acorns everywhere… and forgets half of them! But in spring, something wonderful grows. 🌳\nA sweet nature story about seasons and happy surprises.\n\n#shorts #bedtimestory #kidsstory #squirrel #nature",
+   "tags": [
+    "squirrel story",
+    "bedtime story for kids",
+    "autumn story",
+    "nature for kids",
+    "kids story",
+    "seasons"
+   ]
+  }
+ }
+}

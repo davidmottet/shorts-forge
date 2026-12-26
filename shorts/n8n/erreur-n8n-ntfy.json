@@ -1,0 +1,46 @@
+{
+  "id": "ErreurN8nNtfy",
+  "name": "Erreur n8n → ntfy",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "e1b2c3d4-0001-4000-8000-000000000001",
+      "name": "Erreur d'un workflow",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [0, 0]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://ntfy:80/journal",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "Title", "value": "=n8n : erreur dans {{ $json.workflow.name.replace(/[^\\x20-\\x7e]/g, '') }}" },
+            { "name": "Tags", "value": "rotating_light" },
+            { "name": "Priority", "value": "high" },
+            { "name": "Click", "value": "={{ $json.execution.url || 'https://n8n.lan.example.com/' }}" }
+          ]
+        },
+        "sendBody": true,
+        "contentType": "raw",
+        "rawContentType": "text/plain; charset=utf-8",
+        "body": "=Workflow « {{ $json.workflow.name }} », exécution {{ $json.execution.id }}\nNœud : {{ $json.execution.lastNodeExecuted }}\n{{ $json.execution.error.message }}",
+        "options": {}
+      },
+      "id": "e1b2c3d4-0002-4000-8000-000000000002",
+      "name": "Notifier ntfy",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [260, 0],
+      "credentials": { "httpHeaderAuth": { "id": "CRED_NTFY", "name": "Header Auth account" } }
+    }
+  ],
+  "connections": {
+    "Erreur d'un workflow": { "main": [[{ "node": "Notifier ntfy", "type": "main", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" }
+}

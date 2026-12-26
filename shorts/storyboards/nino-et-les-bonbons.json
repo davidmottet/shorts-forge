@@ -1,0 +1,120 @@
+{
+ "title": "Nino et les bonbons d’Halloween",
+ "slug": "nino-et-les-bonbons",
+ "style": "papier-decoupe",
+ "subject": "a little boy in an orange pumpkin costume carrying a small candy basket",
+ "narration": {
+  "fr": "Ce soir, Nino est déguisé en citrouille. Il va chercher des bonbons ! Toc, toc, toc ! « Des bonbons ou un sort ! » Maison après maison, son panier se remplit. Sur un banc, il voit une petite fille toute seule. Son panier à elle est vide. « Elle est arrivée trop tard », pense Nino. Il regarde son panier, et il réfléchit. Puis il s’approche. « Tiens, on partage ? Un pour toi, un pour moi ! » La petite fille sourit. Ensemble, ils continuent la tournée des maisons. Le panier de Nino est un peu moins lourd. Mais son cœur, lui, est tout léger.",
+  "en": "Tonight, Nino is dressed as a pumpkin. He's going trick-or-treating! Knock, knock, knock! \"Trick or treat!\" House after house, his basket fills up. On a bench, he sees a little girl all alone. Her basket is empty. \"She got here too late,\" thinks Nino. He looks at his basket, and he thinks. Then he walks over. \"Here, shall we share? One for you, one for me!\" The little girl smiles. Together, they visit more houses. Nino's basket is a little lighter. But his heart feels light as a feather."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Ce soir, Nino est déguisé en citrouille. Il va chercher des bonbons !",
+    "en": "Tonight, Nino is dressed as a pumpkin. He's going trick-or-treating!"
+   },
+   "visual": "wide shot, a village street at dusk with houses decorated with pumpkins, the boy walking",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Toc, toc, toc ! « Des bonbons ou un sort ! »",
+    "en": "Knock, knock, knock! \"Trick or treat!\""
+   },
+   "visual": "medium shot, the boy at a front door, a smiling lady giving him candy",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Maison après maison, son panier se remplit.",
+    "en": "House after house, his basket fills up."
+   },
+   "visual": "close-up, the candy basket filling up with colorful wrapped candies",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Sur un banc, il voit une petite fille toute seule. Son panier à elle est vide.",
+    "en": "On a bench, he sees a little girl all alone. Her basket is empty."
+   },
+   "visual": "medium shot, a little girl in a ghost costume sitting alone on a bench with an empty basket",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "« Elle est arrivée trop tard », pense Nino. Il regarde son panier, et il réfléchit.",
+    "en": "\"She got here too late,\" thinks Nino. He looks at his basket, and he thinks."
+   },
+   "visual": "close-up, the boy looking at his full basket, thinking",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Puis il s’approche. « Tiens, on partage ? Un pour toi, un pour moi ! »",
+    "en": "Then he walks over. \"Here, shall we share? One for you, one for me!\""
+   },
+   "visual": "medium shot, the boy giving candy to the girl on the bench, both smiling",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "La petite fille sourit. Ensemble, ils continuent la tournée des maisons.",
+    "en": "The little girl smiles. Together, they visit more houses."
+   },
+   "visual": "wide shot, the two children walking hand in hand down the street with lanterns",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Le panier de Nino est un peu moins lourd. Mais son cœur, lui, est tout léger.",
+    "en": "Nino's basket is a little lighter. But his heart feels light as a feather."
+   },
+   "visual": "close-up, the two children laughing and eating candy beside a glowing pumpkin",
+   "camera": "static camera",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 6,
+  "fr": {
+   "title": "Nino et les bonbons d'Halloween 🍬 Apprendre à partager",
+   "description": "Le panier de Nino est plein de bonbons… mais celui de la petite fille sur le banc est vide. Que va-t-il faire ? 🎃\nUne histoire d'Halloween sur le partage et la gentillesse.\n\n#shorts #halloween #partage #histoirepourenfant",
+   "tags": [
+    "partage",
+    "bonbons halloween",
+    "halloween enfant",
+    "gentillesse",
+    "conte pour enfant",
+    "histoire courte enfant"
+   ]
+  },
+  "en": {
+   "title": "Nino and the Halloween Candy 🍬 Learning to Share",
+   "description": "Nino goes trick-or-treating dressed as a pumpkin. When he meets a little girl with an empty basket, he has a big decision to make… 🎃\nA warm Halloween story about kindness and sharing.\n\n#shorts #bedtimestory #kidsstory #halloween #sharing",
+   "tags": [
+    "halloween story for kids",
+    "trick or treat",
+    "learning to share",
+    "kindness story",
+    "bedtime story",
+    "kids story"
+   ]
+  }
+ }
+}

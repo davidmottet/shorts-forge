@@ -1,0 +1,17 @@
+# Extrait du Caddyfile du proxy interne : un nom https://<service>.lan.example.com par service.
+# Le certificat wildcard *.lan.example.com est obtenu par défi DNS (bloc tls du site, non reproduit ici).
+
+(svc) {
+    @{args[0]} host {args[0]}.lan.example.com
+    handle @{args[0]} {
+        reverse_proxy {args[1]}
+    }
+}
+
+*.lan.example.com {
+    import svc comfy   comfyui:8188
+    import svc kokoro  kokoro:8880
+    import svc qwen    qwen-tts:8000
+    import svc whisper whisper:9000
+    import svc contes  contes:8000
+}

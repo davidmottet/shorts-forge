@@ -1,0 +1,130 @@
+{
+  "title": "Bip, le robot qui n'avait pas de déguisement",
+  "slug": "bip-le-robot",
+  "style": "papier-decoupe",
+  "subject": "a small round silver robot with a blue screen face, little antennae and tiny wheels",
+  "narration": {
+    "fr": "Dans la chambre de Léo vivait Bip, un petit robot à roulettes. Ce soir-là, c'était Halloween. Tout le monde avait un déguisement. Sauf Bip. Il essaya une cape de pirate. Elle se coinça dans ses roues ! Il essaya un chapeau de magicien. Il tomba sur son écran ! Bip baissa ses antennes. « Bip… bip… Je n'ai pas de déguisement. » Léo le prit dans ses bras. « Mais Bip, tu brilles, tu clignotes, tu fais bip ! » « Tu n'as pas besoin de déguisement. Tu es déjà merveilleux ! » À la fête, tous les enfants voulaient voir le petit robot qui clignotait. Et ce soir-là, Bip fut le plus heureux des robots, juste en étant lui-même.",
+    "en": "In Leo's bedroom lived Beep, a little robot on wheels. It was Halloween night. Everyone had a costume, except Beep. He tried a pirate cape. It caught in his wheels! Then a wizard hat. It fell over his screen! Beep drooped his antennae. \"Beep… I have no costume.\" Leo picked him up. \"But Beep, you glow, you blink, you beep!\" \"You don't need a costume. You're already wonderful!\" At the party, every child crowded round the blinking little robot. That night, Beep was the happiest robot of all, just being himself."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Dans la chambre de Léo vivait Bip, un petit robot à roulettes.",
+        "en": "In Leo's bedroom lived Beep, a little robot on wheels."
+      },
+      "visual": "wide shot, a cosy child's bedroom in the evening, toys on the shelves, a carved pumpkin on the windowsill, the robot rolling across a colorful rug",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Ce soir-là, c'était Halloween. Tout le monde avait un déguisement. Sauf Bip.",
+        "en": "It was Halloween night. Everyone had a costume, except Beep."
+      },
+      "visual": "wide shot, a living room full of children in Halloween costumes, a pirate, a witch and a dragon laughing together, the robot alone in a corner",
+      "camera": "slow pan right",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "Il essaya une cape de pirate. Elle se coinça dans ses roues !",
+        "en": "He tried a pirate cape. It caught in his wheels!"
+      },
+      "visual": "medium shot, the robot wrapped in a long black pirate cape tangled in its tiny wheels, tipping sideways, bedroom lamp light",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Il essaya un chapeau de magicien. Il tomba sur son écran !",
+        "en": "Then a wizard hat. It fell over his screen!"
+      },
+      "visual": "close-up, a tall purple wizard hat with stars slipping down over the robot's blue screen face, only its antennae poking out",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Bip baissa ses antennes. « Bip… bip… Je n'ai pas de déguisement. »",
+        "en": "Beep drooped his antennae. \"Beep… I have no costume.\""
+      },
+      "visual": "close-up, the robot with its antennae drooping and a sad face on its blue screen, sitting alone on the bedroom rug",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Léo le prit dans ses bras. « Mais Bip, tu brilles, tu clignotes, tu fais bip ! »",
+        "en": "Leo picked him up. \"But Beep, you glow, you blink, you beep!\""
+      },
+      "visual": "medium shot, a little boy in a pumpkin costume kneeling and lifting the robot into his arms, the robot's lights glowing, warm lamp light",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "« Tu n'as pas besoin de déguisement. Tu es déjà merveilleux ! »",
+        "en": "\"You don't need a costume. You're already wonderful!\""
+      },
+      "visual": "the boy holding the robot up at eye level and smiling at it, the robot's screen lighting up with a big happy face, little lights blinking",
+      "camera": "slow push in",
+      "continuity": "chain"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "À la fête, tous les enfants voulaient voir le petit robot qui clignotait.",
+        "en": "At the party, every child crowded round the blinking little robot."
+      },
+      "visual": "wide shot, a Halloween party in a living room decorated with paper bats and pumpkins, children in costumes gathered in a circle around the blinking robot",
+      "camera": "slow pan left",
+      "continuity": "cut"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "Et ce soir-là, Bip fut le plus heureux des robots, juste en étant lui-même.",
+        "en": "That night, Beep was the happiest robot of all, just being himself."
+      },
+      "visual": "wide shot, the quiet bedroom at night, the robot resting on the shelf beside the sleeping boy's bed, its screen glowing softly with a smile, moonlight",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 8,
+    "fr": {
+      "title": "Bip, le robot qui n'avait pas de déguisement 🤖",
+      "description": "Le soir d'Halloween, tout le monde a un déguisement, sauf Bip le petit robot. La cape se coince, le chapeau tombe… et si Bip était déjà parfait comme il est ? 🤖🎃\nUne histoire d'Halloween douce sur le plaisir d'être soi-même.\n\n#shorts #halloween #histoirepourenfant #contedusoir",
+      "tags": [
+        "halloween",
+        "histoire pour enfant",
+        "robot",
+        "déguisement",
+        "être soi-même",
+        "conte du soir"
+      ]
+    },
+    "en": {
+      "title": "Beep, the Robot Without a Costume 🤖",
+      "description": "On Halloween night, everyone has a costume except Beep the little robot. The cape gets stuck, the hat falls off… but maybe Beep is perfect just as he is. 🤖🎃\nA gentle Halloween bedtime story about being yourself.\n\n#shorts #halloween #bedtimestory #kidsstory",
+      "tags": [
+        "halloween story for kids",
+        "robot",
+        "halloween costume",
+        "be yourself",
+        "bedtime story",
+        "kids story"
+      ]
+    }
+  }
+}

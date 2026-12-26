@@ -1,0 +1,29 @@
+# Style "realiste" : exactement ce que le pipeline faisait avant les styles. Les valeurs sont celles de
+# DEFAULTS dans bin/styles.py, écrites ici pour servir de modèle. Ne pas changer sans changer DEFAULTS.
+name: realiste
+description: Photoréaliste, lumière naturelle, caméra lente (comportement d'origine du pipeline)
+image_suffix: "cinematic, photorealistic, natural light, shallow depth of field, vertical 9:16 composition, no text, no letters, no watermark"
+video_suffix: ""
+ollama_guidance: >
+  Photorealistic. Include the setting, the lighting and the framing in the description.
+image:
+  steps: 4
+  width: 768
+  height: 1344
+video:
+  frames: 145         # plafond par clip : 6 s à 24 i/s (la longueur suit la durée de la phrase)
+  steps: 12
+  fps: 24
+  width: 704
+  height: 1280
+  camera: ""
+subtitles:
+  font: "DejaVu Sans"
+  size: 113           # pixels sur la hauteur 1920 (= FontSize 17 libass)
+  color: "#FFFFFF"
+  outline: "#000000"
+  box_opacity: 0.6
+voice:                # voix anglaise choisie le 21 oct. 2026 (mission voix) ; le français reste Kokoro ff_siwis
+  en:
+    engine: qwen
+    voice: conteuse-en

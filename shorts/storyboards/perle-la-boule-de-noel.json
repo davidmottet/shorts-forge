@@ -1,0 +1,132 @@
+{
+  "title": "Perle, la boule de Noël qui avait le vertige",
+  "slug": "perle-la-boule-de-noel",
+  "style": "papier-decoupe",
+  "subject": "a shiny red Christmas bauble with a gold cap, small eyes and a timid smile",
+  "narration": {
+    "fr": "Dans un carton sous le lit dormait une boule de Noël rouge. Perle. Chaque année, on l'accrochait tout en haut du sapin. Et Perle avait le vertige. Cette fois, elle trembla tant qu'elle glissa de sa branche. Hop ! Elle roula sur le tapis, jusque sous le fauteuil, près du chat. Là, tout en bas, c'était doux et chaud. Et elle voyait tout. Les guirlandes qui clignotaient. Les cadeaux qu'on déposait. Les pieds qui dansaient. Au matin, le petit garçon la retrouva. « Je te mets où ? » Elle choisit la branche la plus basse, celle qu'on touche du doigt. Depuis, Perle brille tout en bas, où les petits lui disent bonsoir.",
+    "en": "In a box under the bed slept a red ornament. Pearl. Every year she hung at the very top. And Pearl got dizzy. This time she wobbled, and slipped right off. Plop! She rolled under the armchair, right next to the cat. Down there it was soft and warm. She saw everything. The blinking lights. The presents set down. The dancing feet. Next morning, the boy found her. \"Where to, Pearl?\" She chose the lowest branch, the one you can reach. Now Pearl shines down low, where little ones say goodnight."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Dans un carton sous le lit dormait une boule de Noël rouge. Perle.",
+        "en": "In a box under the bed slept a red ornament. Pearl."
+      },
+      "visual": "wide shot, a child's bedroom, an open cardboard box pulled out from under the bed, tinsel and baubles inside, the red bauble resting on top, soft morning light",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Chaque année, on l'accrochait tout en haut du sapin. Et Perle avait le vertige.",
+        "en": "Every year she hung at the very top. And Pearl got dizzy."
+      },
+      "visual": "medium shot, the red bauble hanging at the very top of a tall Christmas tree, the living room floor far below looking tiny and distant, lights twinkling",
+      "camera": "slow tilt down",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "Cette fois, elle trembla tant qu'elle glissa de sa branche. Hop !",
+        "en": "This time she wobbled, and slipped right off. Plop!"
+      },
+      "visual": "close-up, the red bauble shaking on its branch, swinging wider and wider, then slipping off its hook and dropping, needles and lights around",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Elle roula sur le tapis, jusque sous le fauteuil, près du chat.",
+        "en": "She rolled under the armchair, right next to the cat."
+      },
+      "visual": "medium shot, the red bauble rolling across a patterned rug, past wrapped presents, sliding under an armchair where a cat sleeps curled up",
+      "camera": "slow pan right",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Là, tout en bas, c'était doux et chaud. Et elle voyait tout.",
+        "en": "Down there it was soft and warm. She saw everything."
+      },
+      "visual": "medium shot, under the armchair, the bauble resting against the sleeping cat's warm fur, soft shadows, the glowing living room visible beyond",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Les guirlandes qui clignotaient. Les cadeaux qu'on déposait. Les pieds qui dansaient.",
+        "en": "The blinking lights. The presents set down. The dancing feet."
+      },
+      "visual": "wide shot, low angle from under the armchair, blinking fairy lights, hands placing presents under the tree, feet in woolly socks dancing on the rug, cozy evening light",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "Au matin, le petit garçon la retrouva. « Je te mets où ? »",
+        "en": "Next morning, the boy found her. \"Where to, Pearl?\""
+      },
+      "visual": "medium shot, morning light, a little boy kneeling on the rug, reaching under the armchair and lifting out the red bauble, the cat stretching beside him",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Elle choisit la branche la plus basse, celle qu'on touche du doigt.",
+        "en": "She chose the lowest branch, the one you can reach."
+      },
+      "visual": "close-up, the boy's hands hanging the red bauble on the lowest branch of the tree, close to the floor, wrapped presents all around, warm light",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "Depuis, Perle brille tout en bas, où les petits lui disent bonsoir.",
+        "en": "Now Pearl shines down low, where little ones say goodnight."
+      },
+      "visual": "wide shot, the living room at bedtime, the tree glowing softly, the red bauble on the lowest branch, a small child in pajamas waving goodnight to it",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 9,
+    "fr": {
+      "title": "Perle, la boule de Noël qui avait le vertige 🎄",
+      "description": "Perle est une boule de Noël rouge qu'on accroche toujours tout en haut du sapin. Mais Perle a le vertige ! Une chute sous le fauteuil va tout changer. 🎄❤️\nUne histoire du soir de Noël sur le fait de trouver sa place.\n\n#shorts #histoirepourenfant #noel #sapin #histoiredusoir",
+      "tags": [
+        "histoire pour enfant",
+        "conte de noël",
+        "boule de noël",
+        "sapin de noël",
+        "histoire du soir",
+        "vertige",
+        "histoire de noël"
+      ]
+    },
+    "en": {
+      "title": "Pearl, the Christmas Ornament Who Got Dizzy 🎄",
+      "description": "Pearl is a red Christmas ornament who always hangs at the very top of the tree. But Pearl gets dizzy! A tumble under the armchair changes everything. 🎄❤️\nA gentle Christmas bedtime story about finding your place.\n\n#shorts #bedtimestory #christmas #christmastree #kidsstory",
+      "tags": [
+        "bedtime story for kids",
+        "christmas story",
+        "christmas ornament",
+        "christmas tree",
+        "kids story",
+        "finding your place",
+        "story for toddlers"
+      ]
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "title": "Lapinou, le doudou qui chassait les ombres",
+  "slug": "lapinou-le-doudou",
+  "style": "papier-decoupe",
+  "subject": "a soft floppy-eared plush bunny toy in faded blue with a stitched smile",
+  "narration": {
+    "fr": "Le soir d'Halloween, Théo s'endormit, son doudou Lapinou serré contre lui. Mais Lapinou, lui, ne dormait pas. Sur le mur, des ombres bougeaient. Une main griffue ! Une sorcière pointue ! Lapinou trembla de toutes ses oreilles. Mais il devait protéger Théo. Alors, tout doucement, il glissa jusqu'à la fenêtre. La main griffue ? Juste une branche qui dansait dans le vent. La sorcière pointue ? Le manteau de Théo, avec son chapeau de pirate. Lapinou sourit. Il leva ses deux longues oreilles devant la lune ronde. Sur le mur apparut une ombre nouvelle : un grand lapin rigolo ! Puis il retourna se blottir contre Théo. Plus aucune ombre ne faisait peur.",
+    "en": "On Halloween night, Theo fell asleep hugging Bunbun, his bunny. But Bunbun stayed awake. On the wall, shadows were moving. A clawy hand! A pointy witch! Bunbun trembled to his ears. He had to protect Theo. So he crept to the window. The clawed hand? Just a branch dancing in the wind. The pointy witch? Just Theo's coat and his pirate hat. Bunbun smiled, and raised his long ears to the moon. On the wall, a big silly bunny shadow appeared! Then he snuggled back against Theo. No shadow was scary anymore."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Le soir d'Halloween, Théo s'endormit, son doudou Lapinou serré contre lui.",
+        "en": "On Halloween night, Theo fell asleep hugging Bunbun, his bunny."
+      },
+      "visual": "wide shot, a child's bedroom at night, a little boy asleep in bed hugging the plush bunny, a Halloween bucket on the floor, moonlight through the window",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Mais Lapinou, lui, ne dormait pas. Sur le mur, des ombres bougeaient.",
+        "en": "But Bunbun stayed awake. On the wall, shadows were moving."
+      },
+      "visual": "medium shot, the plush bunny awake in the sleeping boy's arms, its eyes open, looking at strange shadows moving on the bedroom wall",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "Une main griffue ! Une sorcière pointue ! Lapinou trembla de toutes ses oreilles.",
+        "en": "A clawy hand! A pointy witch! Bunbun trembled to his ears."
+      },
+      "visual": "wide shot of the bedroom wall in moonlight, a long shadow shaped like a clawed hand and a tall pointy hat shadow swaying across it",
+      "camera": "slow pan right",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Mais il devait protéger Théo. Alors, tout doucement, il glissa jusqu'à la fenêtre.",
+        "en": "He had to protect Theo. So he crept to the window."
+      },
+      "visual": "medium shot, the plush bunny sliding off the bed and tiptoeing across the moonlit floor toward the window",
+      "camera": "slow drift left",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "La main griffue ? Juste une branche qui dansait dans le vent.",
+        "en": "The clawed hand? Just a branch dancing in the wind."
+      },
+      "visual": "wide shot through the window, a bare tree branch with twiggy fingers swaying in the wind outside, the bunny small on the windowsill watching it",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "La sorcière pointue ? Le manteau de Théo, avec son chapeau de pirate.",
+        "en": "The pointy witch? Just Theo's coat and his pirate hat."
+      },
+      "visual": "medium shot, a coat hook by the door holding a little coat with a pointy hat on top, the bunny looking at it and smiling",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "Lapinou sourit. Il leva ses deux longues oreilles devant la lune ronde.",
+        "en": "Bunbun smiled, and raised his long ears to the moon."
+      },
+      "visual": "close-up, the plush bunny standing on the windowsill raising its long floppy ears high in front of the big round moon",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Sur le mur apparut une ombre nouvelle : un grand lapin rigolo !",
+        "en": "On the wall, a big silly bunny shadow appeared!"
+      },
+      "visual": "wide shot of the bedroom wall, a big funny bunny shadow with tall ears appearing in the moonlight where the scary shapes were",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "Puis il retourna se blottir contre Théo. Plus aucune ombre ne faisait peur.",
+        "en": "Then he snuggled back against Theo. No shadow was scary anymore."
+      },
+      "visual": "wide shot, the quiet bedroom at night, the plush bunny snuggled back against the sleeping boy, soft moonlight and calm gentle shadows on the wall",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 8,
+    "fr": {
+      "title": "Lapinou, le doudou qui chassait les ombres 🐰",
+      "description": "Le soir d'Halloween, Théo dort, mais son doudou Lapinou voit des ombres bouger sur le mur. Une main griffue ? Une sorcière ? Lapinou va voir de plus près… 🐰🌙\nUne histoire d'Halloween pour apprivoiser les ombres de la nuit.\n\n#shorts #halloween #histoirepourenfant #contedusoir",
+      "tags": [
+        "halloween",
+        "histoire pour enfant",
+        "doudou",
+        "peur du noir",
+        "ombres",
+        "histoire pour dormir"
+      ]
+    },
+    "en": {
+      "title": "Bunbun, the Toy Bunny Who Chased the Shadows 🐰",
+      "description": "On Halloween night, Theo is asleep, but his toy bunny Bunbun sees shadows moving on the wall. A clawed hand? A witch? Bunbun goes to take a closer look… 🐰🌙\nA soothing Halloween bedtime story about the shadows of the night.\n\n#shorts #halloween #bedtimestory #kidsstory",
+      "tags": [
+        "halloween story for kids",
+        "toy bunny",
+        "afraid of the dark",
+        "shadows",
+        "bedtime story",
+        "sleepy story"
+      ]
+    }
+  }
+}

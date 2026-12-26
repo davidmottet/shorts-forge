@@ -1,0 +1,121 @@
+{
+ "title": "Lune, la petite sorcière qui ratait ses potions",
+ "slug": "lune-la-petite-sorciere",
+ "style": "papier-decoupe",
+ "subject": "a little witch girl with a big purple pointed hat, red braids and a small broom",
+ "narration": {
+  "fr": "Lune était une toute petite sorcière. Elle voulait faire sa première potion. Elle mit une plume, une feuille et une goutte de pluie dans son chaudron. « Abracadabra ! » Mais au lieu d’un crapaud, des bulles roses sortirent du chaudron ! Lune recommença. Cette fois, ce furent des fleurs ! « Je suis une sorcière ratée », soupira-t-elle. Mais dehors, les enfants du village regardaient par la fenêtre. « Encore ! Encore ! » Alors Lune fit voler des bulles et des fleurs dans tout le village. Ce n’était pas de la magie ratée. C’était sa magie à elle.",
+  "en": "Lune was a tiny witch, ready for her very first potion. She put a feather, a leaf and a raindrop into her cauldron. \"Abracadabra!\" But instead of a toad, pink bubbles floated out of the cauldron! Lune tried again. This time, out came flowers! \"I'm a hopeless witch,\" she sighed. But outside, the village children were watching through the window. \"Again! Again!\" So Lune sent bubbles and flowers floating all over the village. It wasn't failed magic. It was her very own magic."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Lune était une toute petite sorcière. Elle voulait faire sa première potion.",
+    "en": "Lune was a tiny witch, ready for her very first potion."
+   },
+   "visual": "wide shot, a little cottage kitchen with a bubbling cauldron, jars and dried herbs, evening light",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Elle mit une plume, une feuille et une goutte de pluie dans son chaudron.",
+    "en": "She put a feather, a leaf and a raindrop into her cauldron."
+   },
+   "visual": "close-up, small hands dropping a feather and an autumn leaf into a green bubbling cauldron",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "« Abracadabra ! » Mais au lieu d’un crapaud, des bulles roses sortirent du chaudron !",
+    "en": "\"Abracadabra!\" But instead of a toad, pink bubbles floated out of the cauldron!"
+   },
+   "visual": "medium shot, a black cauldron with calm green liquid in a cottage kitchen",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same cauldron overflowing with many shiny pink bubbles floating up into the kitchen"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Lune recommença. Cette fois, ce furent des fleurs !",
+    "en": "Lune tried again. This time, out came flowers!"
+   },
+   "visual": "medium shot, colorful flowers sprouting out of the cauldron, the little witch surprised",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "« Je suis une sorcière ratée », soupira-t-elle.",
+    "en": "\"I'm a hopeless witch,\" she sighed."
+   },
+   "visual": "close-up, the little witch sitting on a stool, chin in her hands, sad",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Mais dehors, les enfants du village regardaient par la fenêtre. « Encore ! Encore ! »",
+    "en": "But outside, the village children were watching through the window. \"Again! Again!\""
+   },
+   "visual": "wide shot, village children in costumes looking through the cottage window, amazed, pink bubbles floating out",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Alors Lune fit voler des bulles et des fleurs dans tout le village.",
+    "en": "So Lune sent bubbles and flowers floating all over the village."
+   },
+   "visual": "wide shot, a night village street full of floating pink bubbles and flowers, children jumping happily, the little witch on her broom",
+   "camera": "slow tilt up",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Ce n’était pas de la magie ratée. C’était sa magie à elle.",
+    "en": "It wasn't failed magic. It was her very own magic."
+   },
+   "visual": "close-up, the little witch smiling, holding a shiny pink bubble, moonlight",
+   "camera": "static camera",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 7,
+  "fr": {
+   "title": "Lune, la petite sorcière qui ratait ses potions 🧙‍♀️",
+   "description": "Lune veut réussir sa première potion… mais son chaudron fait des bulles et des fleurs ! 🫧🌸\nUne histoire d'Halloween pour apprendre que se tromper, ça peut être magique.\n\n#shorts #halloween #sorciere #histoirepourenfant",
+   "tags": [
+    "halloween enfant",
+    "petite sorcière",
+    "potion magique",
+    "conte pour enfant",
+    "droit à l'erreur",
+    "histoire courte enfant"
+   ]
+  },
+  "en": {
+   "title": "Lune, the Little Witch Whose Potions Went Wrong 🧙‍♀️",
+   "description": "Lune wants to brew her first potion, but out come bubbles and flowers instead! Is it really failed magic? ✨\nA gentle Halloween bedtime story about being yourself.\n\n#shorts #halloween #bedtimestory #kidsstory",
+   "tags": [
+    "halloween story for kids",
+    "little witch",
+    "bedtime story",
+    "magic potion",
+    "kids story",
+    "be yourself"
+   ]
+  }
+ }
+}

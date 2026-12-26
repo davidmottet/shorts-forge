@@ -1,0 +1,395 @@
+{
+ "id": "ShortRendreStoryboard",
+ "name": "Short : rendre un storyboard",
+ "settings": {
+  "executionOrder": "v1",
+  "errorWorkflow": "ErreurN8nNtfy"
+ },
+ "nodes": [
+  {
+   "parameters": {
+    "httpMethod": "GET",
+    "path": "short-render",
+    "responseMode": "onReceived",
+    "responseData": "firstEntryJson",
+    "options": {}
+   },
+   "name": "Bouton Rendre",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    0,
+    0
+   ],
+   "webhookId": "00000000-0000-4000-8000-000000000002"
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "http://shorts-runner:8000/short",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ slug: $json.query.slug, pass: 'render', notify: false }) }}",
+    "options": {
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    }
+   },
+   "name": "Lancer le rendu",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    250,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "c",
+       "leftValue": "={{ !!$json.job }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   },
+   "name": "Lancé ?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    500,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "amount": 2,
+    "unit": "minutes"
+   },
+   "name": "Attendre 2 min",
+   "type": "n8n-nodes-base.wait",
+   "typeVersion": 1.1,
+   "position": [
+    750,
+    -100
+   ],
+   "webhookId": "00000000-0000-4000-8000-000000000003"
+  },
+  {
+   "parameters": {
+    "url": "=http://shorts-runner:8000/jobs/{{ $('Lancer le rendu').first().json.job }}",
+    "options": {}
+   },
+   "name": "État du travail",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1000,
+    -100
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "strict",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "c",
+       "leftValue": "={{ $json.status }}",
+       "rightValue": "done",
+       "operator": {
+        "type": "string",
+        "operation": "equals"
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   },
+   "name": "Fini ?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    1250,
+    -100
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "strict",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "c",
+       "leftValue": "={{ $json.status }}",
+       "rightValue": "failed",
+       "operator": {
+        "type": "string",
+        "operation": "equals"
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   },
+   "name": "Échec ?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    1500,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "http://ntfy:80/journal",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendHeaders": true,
+    "headerParameters": {
+     "parameters": [
+      {
+       "name": "Title",
+       "value": "Short pret"
+      },
+      {
+       "name": "Tags",
+       "value": "clapper"
+      }
+     ]
+    },
+    "sendBody": true,
+    "contentType": "raw",
+    "rawContentType": "text/plain; charset=utf-8",
+    "body": "=Short prêt : {{ $json.report.title }} (storyboard, {{ $json.report.shots }} plans)\n{{ $json.output }} ({{ Math.round(($json.report.passes.render.seconds + $json.report.passes.assemble.seconds) / 60) }} min de rendu, {{ $json.report.size_mb }} Mo)\nMiniatures et meta.txt dans le même dossier.",
+    "options": {}
+   },
+   "name": "Notifier ntfy",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1500,
+    -250
+   ],
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "CRED_NTFY",
+     "name": "Header Auth account"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "http://ntfy:80/journal",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendHeaders": true,
+    "headerParameters": {
+     "parameters": [
+      {
+       "name": "Title",
+       "value": "Short en echec"
+      },
+      {
+       "name": "Tags",
+       "value": "x"
+      },
+      {
+       "name": "Priority",
+       "value": "high"
+      }
+     ]
+    },
+    "sendBody": true,
+    "contentType": "raw",
+    "rawContentType": "text/plain; charset=utf-8",
+    "body": "=Rendu en échec : {{ $('Lancer le rendu').first().json.slug }}\n{{ $json.error }}\n{{ ($json.log_tail || []).join('\\n') }}",
+    "options": {}
+   },
+   "name": "Notifier échec",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1750,
+    -100
+   ],
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "CRED_NTFY",
+     "name": "Header Auth account"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "http://ntfy:80/journal",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendHeaders": true,
+    "headerParameters": {
+     "parameters": [
+      {
+       "name": "Title",
+       "value": "Rendu refuse"
+      },
+      {
+       "name": "Tags",
+       "value": "x"
+      }
+     ]
+    },
+    "sendBody": true,
+    "contentType": "raw",
+    "rawContentType": "text/plain; charset=utf-8",
+    "body": "=Rendu refusé pour « {{ $('Bouton Rendre').first().json.query.slug }} » : {{ $json.detail || JSON.stringify($json) }}",
+    "options": {}
+   },
+   "name": "Notifier refus",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    750,
+    150
+   ],
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "CRED_NTFY",
+     "name": "Header Auth account"
+    }
+   }
+  }
+ ],
+ "connections": {
+  "Bouton Rendre": {
+   "main": [
+    [
+     {
+      "node": "Lancer le rendu",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Lancer le rendu": {
+   "main": [
+    [
+     {
+      "node": "Lancé ?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Lancé ?": {
+   "main": [
+    [
+     {
+      "node": "Attendre 2 min",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Notifier refus",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Attendre 2 min": {
+   "main": [
+    [
+     {
+      "node": "État du travail",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "État du travail": {
+   "main": [
+    [
+     {
+      "node": "Fini ?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Fini ?": {
+   "main": [
+    [
+     {
+      "node": "Notifier ntfy",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Échec ?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Échec ?": {
+   "main": [
+    [
+     {
+      "node": "Notifier échec",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Attendre 2 min",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ }
+}

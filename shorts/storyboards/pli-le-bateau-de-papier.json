@@ -1,0 +1,131 @@
+{
+  "title": "Pli, le petit bateau de papier",
+  "slug": "pli-le-bateau-de-papier",
+  "style": "papier-decoupe",
+  "subject": "a small folded paper boat made of white paper with a tiny blue flag",
+  "narration": {
+    "fr": "Un jour de pluie, Jules plia une feuille et fabriqua un petit bateau. Il l'appela Pli. Il le posa dans le ruisseau, au bout du jardin. Et Pli partit ! Il passa sous un pont de bois, entre deux grenouilles étonnées. Puis l'eau devint plus forte. Pli tanguait, tanguait… « Au secours ! » Une petite branche flottait près de lui. Pli s'y appuya, tout doucement. Le courant ralentit. Pli arriva dans une mare calme, pleine de nénuphars. Là, il rencontra d'autres bateaux de papier, de toutes les couleurs. Jules, qui avait suivi le ruisseau, le prit doucement dans ses mains. Ce soir-là, Pli sécha sur la fenêtre, la tête pleine de belles aventures.",
+    "en": "One rainy day, Jamie folded a little paper boat. He named him Flip. He set him on the little garden stream. Off went Flip! He sailed under a bridge, past two startled frogs. The water grew rough. Flip rocked and rocked. \"Help!\" A twig floated by. Flip leaned on it, so gently. The current slowed. Flip drifted into a calm lily pond. There he met other paper boats of every color. Jamie, who had followed the stream, gently picked him up. That night, Flip dried by the window, dreaming of big adventures."
+  },
+  "max_sec": 6,
+  "shots": [
+    {
+      "id": 1,
+      "narration": {
+        "fr": "Un jour de pluie, Jules plia une feuille et fabriqua un petit bateau. Il l'appela Pli.",
+        "en": "One rainy day, Jamie folded a little paper boat. He named him Flip."
+      },
+      "visual": "wide shot, a cosy kitchen table by a rainy window, a little boy folding a sheet of paper into the boat, raindrops running down the glass, soft grey light",
+      "camera": "slow push in",
+      "continuity": "cut"
+    },
+    {
+      "id": 2,
+      "narration": {
+        "fr": "Il le posa dans le ruisseau, au bout du jardin. Et Pli partit !",
+        "en": "He set him on the little garden stream. Off went Flip!"
+      },
+      "visual": "medium shot, the boy in a yellow raincoat kneeling at a small stream at the end of a green garden, placing the boat gently on the water",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 3,
+      "narration": {
+        "fr": "Il passa sous un pont de bois, entre deux grenouilles étonnées.",
+        "en": "He sailed under a bridge, past two startled frogs."
+      },
+      "visual": "wide shot, the boat sailing under a small wooden footbridge over the stream, two green frogs on mossy stones watching it with wide eyes",
+      "camera": "slow pan left",
+      "continuity": "cut"
+    },
+    {
+      "id": 4,
+      "narration": {
+        "fr": "Puis l'eau devint plus forte. Pli tanguait, tanguait… « Au secours ! »",
+        "en": "The water grew rough. Flip rocked and rocked. \"Help!\""
+      },
+      "visual": "close-up, the boat rocking on choppy little waves in a faster part of the stream, splashes and water droplets flying around it",
+      "camera": "slow drift right",
+      "continuity": "cut"
+    },
+    {
+      "id": 5,
+      "narration": {
+        "fr": "Une petite branche flottait près de lui. Pli s'y appuya, tout doucement.",
+        "en": "A twig floated by. Flip leaned on it, so gently."
+      },
+      "visual": "a small floating twig drifting up beside the boat on the choppy water, the boat leaning gently against it and steadying",
+      "camera": "static camera",
+      "continuity": "chain"
+    },
+    {
+      "id": 6,
+      "narration": {
+        "fr": "Le courant ralentit. Pli arriva dans une mare calme, pleine de nénuphars.",
+        "en": "The current slowed. Flip drifted into a calm lily pond."
+      },
+      "visual": "wide shot, the boat drifting into a calm round pond covered with green lily pads and pink water lilies, soft evening light",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    },
+    {
+      "id": 7,
+      "narration": {
+        "fr": "Là, il rencontra d'autres bateaux de papier, de toutes les couleurs.",
+        "en": "There he met other paper boats of every color."
+      },
+      "visual": "wide shot of the calm lily pond in soft evening light, the boat floating alone in the middle among the lily pads",
+      "camera": "static camera",
+      "continuity": "flf",
+      "end_visual": "same wide shot of the lily pond, now dotted with many small paper boats of every color floating around the boat"
+    },
+    {
+      "id": 8,
+      "narration": {
+        "fr": "Jules, qui avait suivi le ruisseau, le prit doucement dans ses mains.",
+        "en": "Jamie, who had followed the stream, gently picked him up."
+      },
+      "visual": "medium shot, the boy in his yellow raincoat crouching at the edge of the pond, lifting the boat out of the water with both hands, sunset light",
+      "camera": "static camera",
+      "continuity": "cut"
+    },
+    {
+      "id": 9,
+      "narration": {
+        "fr": "Ce soir-là, Pli sécha sur la fenêtre, la tête pleine de belles aventures.",
+        "en": "That night, Flip dried by the window, dreaming of big adventures."
+      },
+      "visual": "wide shot, a quiet bedroom window at night, the boat resting on the windowsill under the moon, the garden dark and calm outside",
+      "camera": "slow pull back",
+      "continuity": "cut"
+    }
+  ],
+  "youtube": {
+    "thumbnail_shot": 7,
+    "fr": {
+      "title": "Pli, le petit bateau de papier ⛵",
+      "description": "Un jour de pluie, Jules plie une feuille et fabrique Pli, un petit bateau de papier. Lancé sur le ruisseau, Pli part pour une grande aventure jusqu'à la mare aux nénuphars. ⛵🌧️\nUne histoire du soir pleine de douceur et de voyages.\n\n#shorts #histoirepourenfant #contedusoir #aventure",
+      "tags": [
+        "histoire pour enfant",
+        "conte du soir",
+        "bateau en papier",
+        "aventure",
+        "pluie",
+        "histoire du soir"
+      ]
+    },
+    "en": {
+      "title": "Flip, the Little Paper Boat ⛵",
+      "description": "On a rainy day, Jamie folds a sheet of paper into Flip, a little paper boat. Set on the stream, Flip sails off on a big adventure to the lily pond. ⛵🌧️\nA cosy bedtime story about small journeys and big dreams.\n\n#shorts #bedtimestory #kidsstory #paperboat",
+      "tags": [
+        "bedtime story for kids",
+        "paper boat",
+        "adventure story",
+        "rainy day",
+        "kids story",
+        "story for toddlers"
+      ]
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+ "title": "Lou et les mots magiques",
+ "slug": "lou-mots-magiques",
+ "style": "cartoon-pastel",
+ "subject": "a small round red ladybug with black spots",
+ "narration": {
+  "fr": "Lou était une petite coccinelle. Elle avait soif. « Donne-moi ta goutte ! » dit-elle à une feuille couverte de rosée. La feuille ne bougea pas. Lou ne comprenait pas. Un vieux scarabée lui chuchota : « Essaie avec les mots magiques. » Lou réfléchit. Puis elle demanda gentiment : « S'il te plaît, petite feuille, puis-je avoir une goutte ? » La feuille se pencha doucement. Et la goutte roula jusqu'à elle. « Merci ! » dit Lou. Depuis, Lou dit bonjour, s'il te plaît et merci à tout le monde. Et tout le monde est content de la voir. Bonjour, s'il te plaît, merci : ce sont les mots magiques ! Tu les connais ?",
+  "en": "Lou was a little ladybug. She was thirsty. \"Give me your drop!\" she said to a dewy leaf. The leaf didn't move. Lou didn't understand. An old beetle whispered, \"Try the magic words.\" Lou thought hard. Then she asked kindly, \"Please, little leaf, may I have a drop?\" The leaf bowed gently. The drop rolled down to her. \"Thank you!\" said Lou. Now Lou says hello, please and thank you to everyone. And everyone is happy to see her. Hello, please, thank you: these are the magic words! Do you know them?"
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Lou était une petite coccinelle. Elle avait soif.",
+    "en": "Lou was a little ladybug. She was thirsty."
+   },
+   "visual": "wide shot, a green garden in the early morning, dew on the grass, the ladybug on a tall stem",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "« Donne-moi ta goutte ! » dit-elle à une feuille couverte de rosée. La feuille ne bougea pas.",
+    "en": "\"Give me your drop!\" she said to a dewy leaf. The leaf didn't move."
+   },
+   "visual": "close-up of the ladybug in front of a big green leaf holding a shiny dew drop, looking demanding",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Lou ne comprenait pas. Un vieux scarabée lui chuchota : « Essaie avec les mots magiques. »",
+    "en": "Lou didn't understand. An old beetle whispered, \"Try the magic words.\""
+   },
+   "visual": "medium shot, an old beetle with a kind face whispering to the ladybug on a twig",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Lou réfléchit. Puis elle demanda gentiment : « S'il te plaît, petite feuille, puis-je avoir une goutte ? »",
+    "en": "Lou thought hard. Then she asked kindly, \"Please, little leaf, may I have a drop?\""
+   },
+   "visual": "close-up of the ladybug smiling and asking politely in front of the leaf with the dew drop",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "La feuille se pencha doucement. Et la goutte roula jusqu'à elle.",
+    "en": "The leaf bowed gently. The drop rolled down to her."
+   },
+   "visual": "close-up of a shiny dew drop rolling down a bending green leaf toward the ladybug",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "« Merci ! » dit Lou.",
+    "en": "\"Thank you!\" said Lou."
+   },
+   "visual": "the ladybug drinks from the dew drop and smiles happily",
+   "camera": "static camera",
+   "continuity": "chain"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Depuis, Lou dit bonjour, s'il te plaît et merci à tout le monde.",
+    "en": "Now Lou says hello, please and thank you to everyone."
+   },
+   "visual": "wide shot, the ladybug in the garden greeting a snail, a bee and a butterfly",
+   "camera": "slow pan right",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Et tout le monde est content de la voir.",
+    "en": "And everyone is happy to see her."
+   },
+   "visual": "the snail, the bee and the butterfly smile back and gather around the ladybug",
+   "camera": "static camera",
+   "continuity": "chain"
+  },
+  {
+   "id": 9,
+   "narration": {
+    "fr": "Bonjour, s'il te plaît, merci : ce sont les mots magiques ! Tu les connais ?",
+    "en": "Hello, please, thank you: these are the magic words! Do you know them?"
+   },
+   "visual": "close-up of the ladybug sitting on a flower in the sunshine, happy and calm",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 5,
+  "fr": {
+   "title": "Lou et les mots magiques 🐞 S'il te plaît et merci",
+   "description": "Lou la coccinelle a soif… mais la feuille ne veut pas lui donner sa goutte de rosée ! Il lui manque quelque chose : les mots magiques. ✨\nUne histoire pour apprendre la politesse aux tout-petits.\n\n#shorts #politesse #motsmagiques #histoirepourenfant",
+   "tags": [
+    "politesse enfant",
+    "mots magiques",
+    "s'il te plaît merci",
+    "coccinelle",
+    "tout-petit",
+    "histoire pour enfant"
+   ]
+  },
+  "en": {
+   "title": "Lou and the Magic Words 🐞",
+   "description": "Lou the little ladybug is thirsty, but the leaf won't share its drop… until she learns the magic words! ✨\nA sweet bedtime story about politeness and kindness.\n\n#shorts #bedtimestory #kidsstory #manners",
+   "tags": [
+    "bedtime story for kids",
+    "magic words",
+    "please and thank you",
+    "ladybug story",
+    "manners for kids",
+    "kids story"
+   ]
+  }
+ }
+}

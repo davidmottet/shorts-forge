@@ -1,0 +1,120 @@
+{
+ "title": "Louloup, le petit loup qui chantait à la lune",
+ "slug": "louloup-le-petit-loup",
+ "style": "cartoon-pastel",
+ "subject": "a small fluffy grey wolf cub with big blue eyes and a white belly",
+ "narration": {
+  "fr": "Chaque nuit de pleine lune, les loups hurlent tous ensemble : « Aouuuh ! » Mais Louloup, le plus petit, n’arrivait pas à hurler. Quand il ouvrait la bouche, ça faisait une petite chanson ! Les grands loups soupiraient. Louloup partit tout seul dans la forêt. Le soir d’Halloween, il trouva des enfants perdus qui avaient peur du noir. Louloup s’assit près d’eux et chanta sa douce chanson. Les enfants se calmèrent et le suivirent jusqu’au village. Louloup ne hurlait pas comme les autres. Mais sa chanson ramenait tout le monde à la maison.",
+  "en": "Every full moon night, the wolves all howl together: \"Awoooo!\" But Louloup, the smallest one, couldn't howl. When he opened his mouth, out came a little song! The big wolves sighed. Louloup went off alone into the forest. On Halloween night, he found lost children who were afraid of the dark. Louloup sat beside them and sang his gentle song. Calmer now, the children followed him to the village. Louloup didn't howl like the others. But his song brought everyone home."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Chaque nuit de pleine lune, les loups hurlent tous ensemble : « Aouuuh ! »",
+    "en": "Every full moon night, the wolves all howl together: \"Awoooo!\""
+   },
+   "visual": "wide shot, a hill under a huge full moon, a pack of wolves howling, the wolf cub among them",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Mais Louloup, le plus petit, n’arrivait pas à hurler.",
+    "en": "But Louloup, the smallest one, couldn't howl."
+   },
+   "visual": "medium shot, the wolf cub among bigger wolves, trying hard to howl",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Quand il ouvrait la bouche, ça faisait une petite chanson !",
+    "en": "When he opened his mouth, out came a little song!"
+   },
+   "visual": "close-up, the wolf cub singing, little musical notes floating out",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Les grands loups soupiraient. Louloup partit tout seul dans la forêt.",
+    "en": "The big wolves sighed. Louloup went off alone into the forest."
+   },
+   "visual": "wide shot, the wolf cub walking alone in a moonlit forest, ears down",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Le soir d’Halloween, il trouva des enfants perdus qui avaient peur du noir.",
+    "en": "On Halloween night, he found lost children who were afraid of the dark."
+   },
+   "visual": "medium shot, children in costumes huddled under a tree in a dark forest with a small lantern",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Louloup s’assit près d’eux et chanta sa douce chanson.",
+    "en": "Louloup sat beside them and sang his gentle song."
+   },
+   "visual": "medium shot, the wolf cub singing beside the children, musical notes floating, children calming down",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Les enfants se calmèrent et le suivirent jusqu’au village.",
+    "en": "Calmer now, the children followed him to the village."
+   },
+   "visual": "wide shot, the wolf cub leading the children along a path toward warm village lights",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Louloup ne hurlait pas comme les autres. Mais sa chanson ramenait tout le monde à la maison.",
+    "en": "Louloup didn't howl like the others. But his song brought everyone home."
+   },
+   "visual": "close-up, the wolf cub smiling under the full moon, village lights behind",
+   "camera": "static camera",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 7,
+  "fr": {
+   "title": "Louloup, le petit loup qui chantait à la lune 🐺🌕",
+   "description": "Tous les loups hurlent à la lune… sauf Louloup, qui chante ! Le soir d'Halloween, sa petite chanson va sauver des enfants perdus. 🎶\nUne histoire sur la différence et le courage.\n\n#shorts #halloween #petitloup #histoirepourenfant",
+   "tags": [
+    "petit loup",
+    "halloween enfant",
+    "différence",
+    "courage",
+    "conte pour enfant",
+    "histoire du soir"
+   ]
+  },
+  "en": {
+   "title": "Louloup, the Little Wolf Who Sang to the Moon 🐺🌕",
+   "description": "All the wolves howl at the full moon… except Louloup, who can only sing a little song. On Halloween night, his gentle song is exactly what lost children need. 🎶\nA tender bedtime story about being different.\n\n#shorts #bedtimestory #kidsstory #halloween #wolf",
+   "tags": [
+    "wolf story for kids",
+    "halloween story for kids",
+    "being different",
+    "bedtime story",
+    "full moon story",
+    "kids story"
+   ]
+  }
+ }
+}

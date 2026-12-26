@@ -1,0 +1,120 @@
+{
+ "title": "Timo, la tortue timide",
+ "slug": "timo-la-tortue",
+ "style": "papier-decoupe",
+ "subject": "a small green turtle with a round light-brown shell with hexagon patterns",
+ "narration": {
+  "fr": "Timo était une petite tortue très timide. Dès qu’il voyait quelqu’un, il rentrait la tête dans sa carapace. Là-dedans, il se sentait bien. Mais il ne voyait rien. Ni les fleurs. Ni les papillons. Ni le grand ciel bleu. Un matin, il entendit une musique très douce. C’était un oiseau qui chantait, juste à côté. Timo avait tellement envie de voir ! Alors, tout doucement, il sortit un œil. Puis le bout du nez. Puis toute la tête. L’oiseau lui sourit. Timo sourit aussi. Être timide, ce n’est pas grave. On peut sortir de sa carapace, un petit bout à la fois.",
+  "en": "Timo was a very shy little turtle. When he saw someone, he hid in his shell. Inside, he felt safe. But he couldn't see anything. Not the flowers. Not the butterflies. Not the big blue sky. One morning, he heard a soft little song. A bird was singing, right nearby. Timo wanted so much to see! So, very slowly, he peeked out one eye. Then his nose. Then his whole head. The bird smiled. Timo smiled too. Being shy is okay. You can come out of your shell, one little bit at a time."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Timo était une petite tortue très timide. Dès qu’il voyait quelqu’un, il rentrait la tête dans sa carapace.",
+    "en": "Timo was a very shy little turtle. When he saw someone, he hid in his shell."
+   },
+   "visual": "medium shot, the turtle in a sunny meadow pulling its head into its shell as a rabbit hops past",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Là-dedans, il se sentait bien. Mais il ne voyait rien.",
+    "en": "Inside, he felt safe. But he couldn't see anything."
+   },
+   "visual": "close-up of the closed shell, head fully hidden, only a small dark opening at the front",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Ni les fleurs. Ni les papillons. Ni le grand ciel bleu.",
+    "en": "Not the flowers. Not the butterflies. Not the big blue sky."
+   },
+   "visual": "wide shot, a meadow full of flowers and butterflies under a big blue sky, the closed shell small in the middle",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Un matin, il entendit une musique très douce. C’était un oiseau qui chantait, juste à côté.",
+    "en": "One morning, he heard a soft little song. A bird was singing, right nearby."
+   },
+   "visual": "medium shot, a small bluebird singing on a low twig right next to the closed shell, morning light",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Timo avait tellement envie de voir !",
+    "en": "Timo wanted so much to see!"
+   },
+   "visual": "close-up of the front opening of the shell, something stirring in the shadow inside",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Alors, tout doucement, il sortit un œil. Puis le bout du nez. Puis toute la tête.",
+    "en": "So, very slowly, he peeked out one eye. Then his nose. Then his whole head."
+   },
+   "visual": "the turtle's head slowly coming out of the shell opening, first an eye, then the nose, then the whole head",
+   "camera": "static camera",
+   "continuity": "chain"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "L’oiseau lui sourit. Timo sourit aussi.",
+    "en": "The bird smiled. Timo smiled too."
+   },
+   "visual": "medium shot, the turtle and the bluebird face to face in the grass, both smiling",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Être timide, ce n’est pas grave. On peut sortir de sa carapace, un petit bout à la fois.",
+    "en": "Being shy is okay. You can come out of your shell, one little bit at a time."
+   },
+   "visual": "wide shot, the turtle with its head out in a flowery meadow, the bluebird perched on its shell, butterflies, blue sky",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 8,
+  "fr": {
+   "title": "Timo, la tortue timide 🐢",
+   "description": "Timo est une petite tortue si timide qu'il se cache dans sa carapace dès qu'il voit quelqu'un. Mais un jour, un oiseau chante tout près… 🐦\nUne histoire douce pour les enfants timides.\n\n#shorts #timidite #histoirepourenfant #tortue",
+   "tags": [
+    "timidité",
+    "tortue",
+    "confiance en soi",
+    "conte pour enfant",
+    "histoire du soir",
+    "émotions enfant"
+   ]
+  },
+  "en": {
+   "title": "Timo, the Shy Little Turtle 🐢",
+   "description": "Timo is a little turtle so shy that he hides in his shell whenever he sees someone. But one day, a bird sings right nearby… 🐦\nA gentle story for shy children.\n\n#shorts #bedtimestory #kidsstory #shyness",
+   "tags": [
+    "bedtime story for kids",
+    "turtle story",
+    "shy kids",
+    "shyness",
+    "kids story",
+    "story for toddlers"
+   ]
+  }
+ }
+}

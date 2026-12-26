@@ -1,0 +1,121 @@
+{
+ "title": "Coco, la goutte d’eau voyageuse",
+ "slug": "coco-la-goutte",
+ "style": "papier-decoupe",
+ "subject": "a small round shiny blue water droplet with big friendly eyes",
+ "narration": {
+  "fr": "Coco était une petite goutte d’eau. Elle vivait dans la mer. Un jour, le soleil se mit à briller très fort. Coco devint toute légère. Elle s’envola dans le ciel ! Là-haut, elle retrouva des milliers d’autres gouttes. Ensemble, elles formèrent un gros nuage. Le vent les poussa jusqu’aux montagnes. Il faisait froid. Les gouttes se serrèrent. Et plic, ploc… Coco retomba en pluie. Elle glissa dans un ruisseau. Puis dans une rivière. La rivière l’emmena loin, très loin. Jusqu’à la mer. Coco était de retour chez elle. Et bientôt, son voyage allait recommencer.",
+  "en": "Coco was a tiny drop of water in the sea. One day, the sun shone very bright. Coco became so light. She floated up into the sky! Up there, she met thousands of drops. Together, they made a big cloud. The wind blew them to the cold mountains. The drops huddled close. And pitter-pat… Coco fell as rain. She slid into a stream, then into a river. The river carried her far, back to the sea. Coco was home. And soon, her journey would start again."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Coco était une petite goutte d’eau. Elle vivait dans la mer.",
+    "en": "Coco was a tiny drop of water in the sea."
+   },
+   "visual": "wide shot, a blue sea with gentle waves under a clear sky, one small shiny droplet on top of a wave",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Un jour, le soleil se mit à briller très fort. Coco devint toute légère. Elle s’envola dans le ciel !",
+    "en": "One day, the sun shone very bright. Coco became so light. She floated up into the sky!"
+   },
+   "visual": "medium shot, the droplet rising from the sea surface toward a big bright warm sun, light shimmering above the water",
+   "camera": "slow tilt up",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Là-haut, elle retrouva des milliers d’autres gouttes. Ensemble, elles formèrent un gros nuage.",
+    "en": "Up there, she met thousands of drops. Together, they made a big cloud."
+   },
+   "visual": "high in a blue sky, thousands of tiny droplets scattered and floating in the air",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same blue sky with one big round fluffy white cloud where the droplets were"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Le vent les poussa jusqu’aux montagnes. Il faisait froid. Les gouttes se serrèrent.",
+    "en": "The wind blew them to the cold mountains. The drops huddled close."
+   },
+   "visual": "wide shot, a big white cloud drifting over tall snowy mountains, cold blue light",
+   "camera": "slow pan right",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Et plic, ploc… Coco retomba en pluie.",
+    "en": "And pitter-pat… Coco fell as rain."
+   },
+   "visual": "medium shot, rain falling from a grey cloud onto a green mountain slope, one droplet among the raindrops",
+   "camera": "slow tilt down",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Elle glissa dans un ruisseau. Puis dans une rivière.",
+    "en": "She slid into a stream, then into a river."
+   },
+   "visual": "close-up of the droplet sliding along a small clear mountain stream between round pebbles",
+   "camera": "slow drift right",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "La rivière l’emmena loin, très loin. Jusqu’à la mer.",
+    "en": "The river carried her far, back to the sea."
+   },
+   "visual": "wide shot, a long blue river winding through green valleys and fields toward the sea on the horizon",
+   "camera": "slow pan right",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Coco était de retour chez elle. Et bientôt, son voyage allait recommencer.",
+    "en": "Coco was home. And soon, her journey would start again."
+   },
+   "visual": "the droplet floating happily on a calm sea wave, warm sun low on the horizon, peaceful",
+   "camera": "static camera",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 4,
+  "fr": {
+   "title": "Coco, la goutte d'eau voyageuse 💧",
+   "description": "Coco est une petite goutte d'eau qui vit dans la mer. Un jour, le soleil l'emporte pour un grand voyage… ☁️\nLe cycle de l'eau raconté aux enfants en une petite histoire.\n\n#shorts #cycledeleau #science #histoirepourenfant",
+   "tags": [
+    "cycle de l'eau",
+    "goutte d'eau",
+    "science enfant",
+    "conte pour enfant",
+    "nature",
+    "apprendre en s'amusant"
+   ]
+  },
+  "en": {
+   "title": "Coco, the Traveling Water Drop 💧",
+   "description": "Coco is a little drop of water who lives in the sea. One day, the sun lifts her up for a big journey… ☁️\nThe water cycle, told to children as a little story.\n\n#shorts #watercycle #kidsstory #science #bedtimestory",
+   "tags": [
+    "water cycle for kids",
+    "science for kids",
+    "bedtime story for kids",
+    "rain story",
+    "kids story",
+    "water drop"
+   ]
+  }
+ }
+}

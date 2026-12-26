@@ -1,0 +1,121 @@
+{
+ "title": "Grignote, la chauve-souris qui dormait la tête en bas",
+ "slug": "grignote-la-chauve-souris",
+ "style": "cartoon-pastel",
+ "subject": "a small fluffy brown bat with big round ears and soft wings",
+ "narration": {
+  "fr": "Dans une grotte vivait une petite chauve-souris. Elle s’appelait Grignote. Le jour, Grignote dormait, la tête en bas, accrochée par les pattes ! Quand le soleil se couchait, elle ouvrait les yeux. Et hop ! Elle s’envolait dans la nuit pour chercher son repas. Grignote ne mangeait pas de bonbons. Elle mangeait des moustiques et des petits insectes ! Pour les trouver dans le noir, elle poussait de petits cris et écoutait l’écho. Le soir d’Halloween, les enfants la virent passer devant la lune. « Bonne nuit, Grignote ! » Et toi, tu sais comment dorment les chauves-souris ?",
+  "en": "In a cave lived a little bat named Grignote. During the day, Grignote slept upside down, hanging by her feet! At sunset, she opened her eyes. And whoosh! She flew into the night to find dinner. Grignote didn't eat candy. She ate mosquitoes and little bugs! In the dark, she squeaked softly and listened for the echo. On Halloween, the children saw her fly past the moon. \"Good night, Grignote!\" And you, do you know how bats sleep?"
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Dans une grotte vivait une petite chauve-souris. Elle s’appelait Grignote.",
+    "en": "In a cave lived a little bat named Grignote."
+   },
+   "visual": "wide shot, a cozy cave entrance at sunset, the small bat hanging from the rock ceiling",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Le jour, Grignote dormait, la tête en bas, accrochée par les pattes !",
+    "en": "During the day, Grignote slept upside down, hanging by her feet!"
+   },
+   "visual": "close-up, the small bat sleeping upside down, wings wrapped around its body, soft light",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Quand le soleil se couchait, elle ouvrait les yeux.",
+    "en": "At sunset, she opened her eyes."
+   },
+   "visual": "close-up, the small bat sleeping upside down in the cave, golden daylight",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same small bat upside down with its eyes wide open, purple dusk light"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Et hop ! Elle s’envolait dans la nuit pour chercher son repas.",
+    "en": "And whoosh! She flew into the night to find dinner."
+   },
+   "visual": "wide shot, the small bat flying out of the cave into a starry night sky over a forest",
+   "camera": "slow tilt up",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Grignote ne mangeait pas de bonbons. Elle mangeait des moustiques et des petits insectes !",
+    "en": "Grignote didn't eat candy. She ate mosquitoes and little bugs!"
+   },
+   "visual": "medium shot, the small bat flying near a garden lamp with tiny moths around it",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Pour les trouver dans le noir, elle poussait de petits cris et écoutait l’écho.",
+    "en": "In the dark, she squeaked softly and listened for the echo."
+   },
+   "visual": "medium shot, the small bat flying in a dark forest with soft circular sound waves around it",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Le soir d’Halloween, les enfants la virent passer devant la lune.",
+    "en": "On Halloween, the children saw her fly past the moon."
+   },
+   "visual": "wide shot, children in costumes on a hill pointing at a big full moon, the small bat flying across it",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "« Bonne nuit, Grignote ! » Et toi, tu sais comment dorment les chauves-souris ?",
+    "en": "\"Good night, Grignote!\" And you, do you know how bats sleep?"
+   },
+   "visual": "close-up, the small bat back in the cave hanging upside down, smiling, dawn light",
+   "camera": "static camera",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 7,
+  "fr": {
+   "title": "Pourquoi les chauves-souris dorment la tête en bas ? 🦇",
+   "description": "Grignote dort le jour, la tête en bas, et part chasser les moustiques la nuit ! 🌙\nUne histoire d'Halloween pour découvrir la vie des chauves-souris.\n\n#shorts #halloween #chauvesouris #histoirepourenfant",
+   "tags": [
+    "chauve-souris",
+    "animaux de la nuit",
+    "halloween enfant",
+    "nature enfant",
+    "histoire pour enfant",
+    "maternelle"
+   ]
+  },
+  "en": {
+   "title": "Grignote, the Bat Who Slept Upside Down 🦇",
+   "description": "Grignote the little bat sleeps all day, upside down! At night she flies off to find her dinner in the dark. 🌙\nA cozy Halloween story to discover how bats live.\n\n#shorts #halloween #kidsstory #animalsforkids",
+   "tags": [
+    "bat story for kids",
+    "halloween story",
+    "animal facts for kids",
+    "bedtime story",
+    "kids story",
+    "upside down"
+   ]
+  }
+ }
+}

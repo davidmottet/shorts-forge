@@ -1,0 +1,120 @@
+{
+ "title": "Plume, la chouette de la nuit d’Halloween",
+ "slug": "plume-la-chouette",
+ "style": "cartoon-pastel",
+ "subject": "a small round fluffy grey owl with big orange eyes",
+ "narration": {
+  "fr": "Quand tout le monde va dormir, Plume la chouette se réveille. Ce soir, c’est Halloween. Plume part voir qui se promène dans la nuit. Là, sous les feuilles, un petit hérisson cherche des vers de terre. Plus loin, un renard roux trottine sans bruit. Dans le ciel, une chauve-souris fait des loopings autour de la lune. Et sur le chemin, des petits monstres avec des paniers pleins de bonbons ! Plume se pose sur une branche. « Hou hou ! » Les enfants lèvent la tête et lui font coucou. La nuit, c’est plein d’amis. Il suffit d’ouvrir grand les yeux, comme Plume !",
+  "en": "When everyone goes to sleep, Plume the owl wakes up. Tonight is Halloween. Plume flies off to see who's out in the night. There, under the leaves, a little hedgehog looks for worms. Further on, a red fox trots softly by. In the sky, a bat does loop-the-loops around the moon. And on the path, little monsters with baskets full of candy! Plume lands on a branch. \"Hoo hoo!\" The children look up and wave hello. The night is full of friends. Just open your eyes wide, like Plume!"
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Quand tout le monde va dormir, Plume la chouette se réveille.",
+    "en": "When everyone goes to sleep, Plume the owl wakes up."
+   },
+   "visual": "wide shot, a big old tree at dusk with a round hole, the small owl peeking out",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Ce soir, c’est Halloween. Plume part voir qui se promène dans la nuit.",
+    "en": "Tonight is Halloween. Plume flies off to see who's out in the night."
+   },
+   "visual": "wide shot, the small owl flying over a moonlit forest, pumpkins glowing far away",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "Là, sous les feuilles, un petit hérisson cherche des vers de terre.",
+    "en": "There, under the leaves, a little hedgehog looks for worms."
+   },
+   "visual": "medium shot, a small hedgehog sniffing among autumn leaves in moonlight",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Plus loin, un renard roux trottine sans bruit.",
+    "en": "Further on, a red fox trots softly by."
+   },
+   "visual": "medium shot, a red fox trotting quietly on a forest path at night",
+   "camera": "slow pan",
+   "continuity": "cut"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Dans le ciel, une chauve-souris fait des loopings autour de la lune.",
+    "en": "In the sky, a bat does loop-the-loops around the moon."
+   },
+   "visual": "wide shot, a small bat looping around a big full moon",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Et sur le chemin, des petits monstres avec des paniers pleins de bonbons !",
+    "en": "And on the path, little monsters with baskets full of candy!"
+   },
+   "visual": "wide shot, children in costumes with lanterns and candy baskets walking on a village path",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Plume se pose sur une branche. « Hou hou ! » Les enfants lèvent la tête et lui font coucou.",
+    "en": "Plume lands on a branch. \"Hoo hoo!\" The children look up and wave hello."
+   },
+   "visual": "medium shot, the small owl on a branch, children below waving at it",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "La nuit, c’est plein d’amis. Il suffit d’ouvrir grand les yeux, comme Plume !",
+    "en": "The night is full of friends. Just open your eyes wide, like Plume!"
+   },
+   "visual": "close-up, the small owl with huge round eyes, starry sky behind",
+   "camera": "static camera",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 7,
+  "fr": {
+   "title": "Qui se promène la nuit d'Halloween ? 🦉 Les animaux de la nuit",
+   "description": "Plume la chouette se réveille quand tout le monde dort. Ce soir d'Halloween, elle découvre qui se promène dans la nuit : hérisson, renard, chauve-souris… 🦔🦊🦇\nUne histoire pour découvrir les animaux nocturnes.\n\n#shorts #halloween #animauxdelanuit #histoirepourenfant",
+   "tags": [
+    "animaux de la nuit",
+    "chouette",
+    "animaux nocturnes",
+    "halloween enfant",
+    "nature enfant",
+    "maternelle"
+   ]
+  },
+  "en": {
+   "title": "Who's Out on Halloween Night? 🦉 Night Animals with Plume",
+   "description": "When everyone goes to sleep, Plume the owl wakes up. Fly with her on Halloween night to meet the hedgehog, the fox, the bat… and some very small monsters! 🌙\nA calm Halloween story to discover night animals.\n\n#shorts #bedtimestory #kidsstory #halloween #nightanimals",
+   "tags": [
+    "night animals for kids",
+    "owl story",
+    "halloween story for kids",
+    "bedtime story",
+    "animals for toddlers",
+    "kids story"
+   ]
+  }
+ }
+}

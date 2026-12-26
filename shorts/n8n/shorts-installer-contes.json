@@ -1,0 +1,97 @@
+{
+ "id": "ShortsInstallerContes",
+ "name": "Shorts : installer la table Contes (ponctuel)",
+ "active": false,
+ "settings": {
+  "executionOrder": "v1"
+ },
+ "nodes": [
+  {
+   "id": "i1",
+   "name": "Lancer à la main",
+   "type": "n8n-nodes-base.manualTrigger",
+   "typeVersion": 1,
+   "position": [
+    0,
+    0
+   ],
+   "parameters": {}
+  },
+  {
+   "id": "i2",
+   "name": "Créer la table",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    240,
+    0
+   ],
+   "parameters": {
+    "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/",
+    "options": {},
+    "method": "POST",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "{\"tables\": [{\"id\": \"Contes\", \"columns\": [{\"id\": \"Theme\", \"fields\": {\"label\": \"Thème\", \"type\": \"Text\"}}, {\"id\": \"Nombre\", \"fields\": {\"label\": \"Nombre\", \"type\": \"Int\"}}, {\"id\": \"Actif\", \"fields\": {\"label\": \"Actif\", \"type\": \"Bool\"}}, {\"id\": \"Modele\", \"fields\": {\"label\": \"Modèle\", \"type\": \"Text\"}}, {\"id\": \"Effort\", \"fields\": {\"label\": \"Effort\", \"type\": \"Text\"}}, {\"id\": \"Notes\", \"fields\": {\"label\": \"Notes\", \"type\": \"Text\"}}]}]}"
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "CRED_GRIST",
+     "name": "Grist"
+    }
+   }
+  },
+  {
+   "id": "i3",
+   "name": "Première ligne",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    480,
+    0
+   ],
+   "parameters": {
+    "url": "https://grist.lan.example.com/api/docs/GRIST_DOC_ID/tables/Contes/records",
+    "options": {},
+    "method": "POST",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "{\"records\": [{\"fields\": {\"Theme\": \"Noël\", \"Nombre\": 5, \"Actif\": true, \"Modele\": \"\", \"Effort\": \"\", \"Notes\": \"Une seule ligne active est lue chaque soir à 20 h par « Shorts : contes du jour ». Modèle vide = claude-opus-5-5, effort vide = high (medium coûte moins).\"}}]}"
+   },
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "CRED_GRIST",
+     "name": "Grist"
+    }
+   }
+  }
+ ],
+ "connections": {
+  "Lancer à la main": {
+   "main": [
+    [
+     {
+      "node": "Créer la table",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Créer la table": {
+   "main": [
+    [
+     {
+      "node": "Première ligne",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ }
+}

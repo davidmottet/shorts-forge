@@ -1,0 +1,121 @@
+{
+ "title": "Le vieux phare",
+ "slug": "le-vieux-phare-sb",
+ "style": "cartoon-pastel",
+ "subject": "an old white and red striped lighthouse on a rocky cliff",
+ "narration": {
+  "fr": "Au bout de la falaise vivait un vieux phare. Le jour, il ne faisait rien. Les mouettes passaient. Les bateaux passaient. Personne ne le regardait. « À quoi est-ce que je sers ? » se demandait-il. Une nuit, une grosse tempête arriva. Le vent soufflait. Les vagues étaient immenses. Au loin, un petit bateau était perdu. Il ne voyait plus la côte. Alors, le phare alluma sa grande lumière. Elle tourna, et tourna dans la nuit. Le bateau la vit. Il suivit la lumière et rentra au port, sain et sauf. Le phare comprit enfin. Chacun est utile, au bon moment.",
+  "en": "At the edge of the cliff stood an old lighthouse. By day, he did nothing. Seagulls passed by. Boats passed by. Nobody looked at him. \"What am I good for?\" he wondered. One night, a big storm came. The wind howled. The waves were huge. Far away, a little boat was lost. It couldn't see the shore. So the lighthouse lit his great light. It turned and turned in the night. The boat saw it. It followed the light back to the harbor, safe and sound. At last, the lighthouse understood. Everyone matters, in time."
+ },
+ "max_sec": 6,
+ "shots": [
+  {
+   "id": 1,
+   "narration": {
+    "fr": "Au bout de la falaise vivait un vieux phare. Le jour, il ne faisait rien.",
+    "en": "At the edge of the cliff stood an old lighthouse. By day, he did nothing."
+   },
+   "visual": "wide shot, the lighthouse on top of a rocky cliff on a calm sunny day, quiet blue sea below",
+   "camera": "slow push in",
+   "continuity": "cut"
+  },
+  {
+   "id": 2,
+   "narration": {
+    "fr": "Les mouettes passaient. Les bateaux passaient. Personne ne le regardait.",
+    "en": "Seagulls passed by. Boats passed by. Nobody looked at him."
+   },
+   "visual": "medium shot, seagulls flying past the lighthouse and a small sailboat passing far away on the sea",
+   "camera": "slow pan right",
+   "continuity": "cut"
+  },
+  {
+   "id": 3,
+   "narration": {
+    "fr": "« À quoi est-ce que je sers ? » se demandait-il.",
+    "en": "\"What am I good for?\" he wondered."
+   },
+   "visual": "close-up of the top of the lighthouse, the lamp room dark and empty, sunset sky behind, lonely",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 4,
+   "narration": {
+    "fr": "Une nuit, une grosse tempête arriva. Le vent soufflait. Les vagues étaient immenses.",
+    "en": "One night, a big storm came. The wind howled. The waves were huge."
+   },
+   "visual": "wide shot, the lighthouse on its cliff at dusk, calm grey sea, a few clouds",
+   "camera": "static camera",
+   "continuity": "flf",
+   "end_visual": "the same lighthouse at night in a storm, dark heavy clouds, rain, huge rolling waves below the cliff"
+  },
+  {
+   "id": 5,
+   "narration": {
+    "fr": "Au loin, un petit bateau était perdu. Il ne voyait plus la côte.",
+    "en": "Far away, a little boat was lost. It couldn't see the shore."
+   },
+   "visual": "medium shot, a small boat rocking on a dark stormy sea at night, rain, no coast in sight",
+   "camera": "slow drift left",
+   "continuity": "cut"
+  },
+  {
+   "id": 6,
+   "narration": {
+    "fr": "Alors, le phare alluma sa grande lumière. Elle tourna, et tourna dans la nuit.",
+    "en": "So the lighthouse lit his great light. It turned and turned in the night."
+   },
+   "visual": "wide shot, the lighthouse on its cliff at night, a bright beam of light sweeping across the storm and the rain",
+   "camera": "static camera",
+   "continuity": "cut"
+  },
+  {
+   "id": 7,
+   "narration": {
+    "fr": "Le bateau la vit. Il suivit la lumière et rentra au port, sain et sauf.",
+    "en": "The boat saw it. It followed the light back to the harbor, safe and sound."
+   },
+   "visual": "wide shot, the small boat following the lighthouse beam into a calm little harbor with lit houses",
+   "camera": "slow pan left",
+   "continuity": "cut"
+  },
+  {
+   "id": 8,
+   "narration": {
+    "fr": "Le phare comprit enfin. Chacun est utile, au bon moment.",
+    "en": "At last, the lighthouse understood. Everyone matters, in time."
+   },
+   "visual": "wide shot, the lighthouse at dawn after the storm, calm pink sea, seagulls, peaceful",
+   "camera": "slow pull back",
+   "continuity": "cut"
+  }
+ ],
+ "youtube": {
+  "thumbnail_shot": 6,
+  "fr": {
+   "title": "Le vieux phare qui se sentait inutile 🌊",
+   "description": "Toute la journée, le vieux phare se demande à quoi il sert. Mais une nuit de tempête, un petit bateau va avoir besoin de lui… ⛵\nUne histoire sur la confiance en soi : chacun est utile, à sa façon.\n\n#shorts #histoirepourenfant #confianceensoi #histoiredusoir",
+   "tags": [
+    "confiance en soi enfant",
+    "phare",
+    "tempête",
+    "conte pour enfant",
+    "histoire du soir",
+    "histoire courte enfant"
+   ]
+  },
+  "en": {
+   "title": "The Old Lighthouse Who Felt Useless 🌊",
+   "description": "Every day, the old lighthouse wonders what he is good for. Then, one stormy night, a little lost boat needs his light… 🌊💡\n\n#shorts #bedtimestory #kidsstory #lighthouse",
+   "tags": [
+    "bedtime story for kids",
+    "lighthouse story",
+    "feeling useful",
+    "self-worth",
+    "kids story",
+    "story for toddlers"
+   ]
+  }
+ }
+}
